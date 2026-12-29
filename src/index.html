@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ResearchRAG · 脑电文献检索</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f6f5;color:#192f36;font:16px/1.7 system-ui;margin:0}main{max-width:960px;padding:30px 5%;margin:auto}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #d4dfdc;padding-bottom:18px}strong{font-size:21px}small,a{color:#126e67}h1{font-size:clamp(25px,4vw,38px);letter-spacing:-1px;margin:40px 0 12px}section,form{border:1px solid #d6e2df;background:white;padding:22px;border-radius:16px;margin:16px 0}textarea,input,select,button{font:inherit;color:inherit;border:1px solid #ccd9d6;padding:9px;border-radius:8px;background:white}textarea,input{width:100%;margin-bottom:12px}textarea{font-size:18px;resize:vertical}button{cursor:pointer}button:hover{border-color:#007c73}button[type=submit]{float:right;background:#106d63;color:white;padding:10px 24px}button:disabled{opacity:.5}nav button{font-size:14px;margin:4px 5px 0 0}blockquote{border-left:3px solid #76b4aa;padding-left:16px;margin:14px 0;overflow-wrap:anywhere}p{overflow-wrap:anywhere}h3{margin:0}#status{color:#47666a;font-size:14px}form{display:flow-root}
+</style><main><header><strong>ResearchRAG</strong><small>● 本机运行 · EEG</small></header><h1>查论文，核对原文</h1>
+<nav><button>OpenBMI 和 Dreyer 的采样率分别是多少？</button><button>FLANet 的生成器包含哪些模块？</button></nav>
+<form><textarea id="q" maxlength="1000" required>OpenBMI 和 Dreyer 的采样率分别是多少？</textarea><input id="claim" maxlength="400" placeholder="选填待核验的英文断言，如 The sampling rate was 512 Hz."><select id="mode"><option value="">默认策略</option><option value="lexical">词法检索</option><option value="hybrid">混合检索</option><option value="rerank">混合 + 重排</option></select><button type="submit">查找证据</button></form>
+<p id="status">检索和核验均在本机完成。首次加载模型需要一些时间。</p><div id="out"></div>
+<script>
+const el=id=>document.getElementById(id),out=el('out'),statusLine=el('status')
+function add(parent,tag,text){let x=document.createElement(tag);x.textContent=text;parent.append(x);return x}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{el('q').value=b.textContent;el('claim').value=''})
+document.querySelector('form').onsubmit=async e=>{
+ e.preventDefault();out.replaceChildren();statusLine.textContent='正在查找文献并核对 PDF…';let btn=e.target.querySelector('button');btn.disabled=true
+ try{let r=await fetch('/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({q:el('q').value,claim:el('claim').value,mode:el('mode').value})})
+ if(!r.ok)throw Error(r.status===429?'当前有检索任务，请稍后再试':'请求失败 '+r.status)
+ let d=await r.json();statusLine.textContent=d.status+' · '+d.calls+' 次工具调用 · 图耗时 '+d.ms+' ms '+(d.fallback?'已回退到词法检索':'')
+ if(!d.answer)return
+ let box=add(out,'section','');add(box,'h3','回答')
+ for(let s of d.answer.summary)add(box,'p',s.replace(/\[([^\]]+)\]\(file:[^)]+\)/g,'$1'))
+ add(box,'small',d.answer.note)
+ for(let t of d.answer.targets){let b=add(out,'section','');add(b,'h3',t.name);if(t.missing.length)add(b,'p','缺少 '+t.missing.join(' / '))
+ for(let f of t.fields){let a=add(b,'a',f.label+' · '+f.source+' · PDF 第 '+f.page+' 页');a.href='/pdf/'+f.doc+'#page='+f.page;a.target='_blank';a.rel='noopener';add(b,'blockquote',f.quote);if(f.nli)add(b,'p',f.nli.claim+' · '+({support:'模型判断支持',review:'需人工复核',conflict:'模型判断冲突'})[f.nli.decision])}}
+ add(out,'p','本地报告目录 '+d.report)
+ }catch(err){statusLine.textContent=err.message}finally{btn.disabled=false}
+}
+</script></main></html>

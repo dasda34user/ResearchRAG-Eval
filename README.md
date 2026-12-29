@@ -1,0 +1,72 @@
+# ResearchRAG
+
+[![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Tests](https://img.shields.io/badge/pytest-passing-16a34a)](#verified-metrics)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0f2540.svg)](LICENSE)
+
+**Source-grounded scientific literature retrieval, multi-step verification & citation-guard Agent for EEG research.**
+
+Designed as the decoupled runtime companion to [AgentEval](https://github.com/dasda34user/AgentEval) (asynchronous evaluation, chaos fault drills, SSE trace replay, and read-only HTTP MCP gateway).
+
+---
+
+## Architecture
+
+```mermaid
+flowchart TD
+    Q["User Question"] --> P["plan (LangGraph 9-node graph)\nauthor/year disambiguation · 16-call budget"]
+    P --> W["wiki (structured evidence cards)\n14 core papers · SHA-256 quote check"]
+    W -->|"hit & verified"| A["answer_compose"]
+    W -->|"missing fields"| S["MCP read-only retrieval\nFTS5/BM25 + MiniLM (384d) + RRF k=60"]
+    S --> R["PDF passage supplement\npage/table coordinate extraction"]
+    R --> G["evidence_guard + local DeBERTa NLI\n(ONNX CPU · threshold 0.85 · unit rules)"]
+    G -->|"supported"| A
+    G -->|"conflict / ambiguous"| RV["review (keep verbatim quote)"]
+    G -->|"no evidence"| AB["abstain"]
+    P -.->|"OTLP metadata only"| OT["OpenTelemetry / Arize Phoenix"]
+```
+
+### Design Principles
+- **Evidence before fluency**: Every numeric claim binds to a verified PDF page and verbatim quote (`QUOTE_OK`).
+- **Same-unit confusion guard**: Combines numeric/unit context regex (`sampling rate` vs `low-pass cutoff` / `resample`) with quantized local **DeBERTa NLI** (`ONNX Runtime`, threshold `0.85`).
+- **Privacy-preserving observability**: OpenTelemetry/OpenInference exports run IDs, route tags, counts, and timings only — raw questions and copyrighted PDFs stay strictly local.
+- **Clean decoupling**: Heavy retrieval/NLI runtime lives in `ResearchRAG`; async scheduling, crash recovery, and replay live in [`AgentEval`](https://github.com/dasda34user/AgentEval).
+
+---
+
+## Verified Metrics (Local Corpus: 121 PDFs / 13,051 chunks)
+
+| Evaluation Set | Scope & Budget | Key Result |
+| --- | --- | --- |
+| **100-question dev set** | Candidate evidence hit rate (`summarize=False`, 80/100 specify target paper) | Hybrid baseline **49/100** (2.16 avg pages) · +Cross-Encoder rerank **49/100** (2.10 pages) · +PDF supplement **99/100** (6.13 pages) |
+| **52-question regression** | Lexical retrieval, 16-call budget (36 answerable + 16 unanswerable) | Target paper **21→33** · target page **16→26** · full phrases **12→21** · unanswerable abstention **16/16 (100%)** |
+| **10-question holdout (`blind10`)** | Shared corpus, strict verified-quote scoring | **10/10** (median 709 ms, 5.6 avg calls) |
+| **Unit & grounding suite** | Automated regression checks | **51 tests passing** locally; core guard CI runs on GitHub Actions |
+
+---
+
+## What's Excluded Intentionally
+To respect copyright, privacy, and repository size limits, this public release excludes:
+- Original research PDFs and SQLite catalog (`data/`, `*.pdf`, `*.sqlite3`)
+- Local model weights and dense index (`*.onnx`, `*.npz`, `runtime_nli/`, `nli/`, `vendor/`)
+- Personal query logs and telemetry traces (`runs/`, `telemetry/`, `test_traces/`)
+
+Configure your own corpus and optional model endpoints via `.env.example`.
+
+## Quickstart
+
+```bash
+cp .env.example .env
+pip install pytest numpy pydantic
+python -m pytest -v
+```
+
+To evaluate `ResearchRAG` asynchronously with Transactional Outbox, Redis Streams, CAS locking, and SSE replay, use the subprocess bridge inside [`AgentEval`](https://github.com/dasda34user/AgentEval):
+
+```bash
+python scripts/run_real_eval.py
+```
+
+## License
+
+MIT — see [LICENSE](LICENSE).

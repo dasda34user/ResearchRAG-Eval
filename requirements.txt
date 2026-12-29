@@ -1,0 +1,13 @@
+# Core runtime
+numpy>=1.26.0
+pydantic>=2.7.0
+pytest>=8.0.0
+
+# Optional retrieval / NLI / tracing extras
+# torch>=2.2.0
+# onnxruntime>=1.18.0
+# tokenizers>=0.19.0
+# pymupdf>=1.24.0
+# opentelemetry-sdk==1.39.1
+# opentelemetry-exporter-otlp-proto-common==1.39.1
+# opentelemetry-proto==1.39.1
