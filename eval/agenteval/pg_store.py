@@ -85,11 +85,11 @@ class PostgresStore:
                 rows = conn.execute(
                     """SELECT outbox_id, run_id, item_id, stream_name, payload_json, attempts
                        FROM outbox_events
-                       WHERE status = 'pending'
+                       WHERE status = 'pending' AND stream_name = %s
                        ORDER BY outbox_id ASC
                        LIMIT %s
                        FOR UPDATE SKIP LOCKED""",
-                    (limit,),
+                    (self.stream_name, limit),
                 ).fetchall()
         return [
             {
@@ -112,6 +112,11 @@ class PostgresStore:
                 (outbox_id,),
             )
             conn.commit()
+
+    def is_terminal(self, item_id: str) -> bool:
+        with self._connect() as conn:
+            row = conn.execute("SELECT status FROM eval_items WHERE item_id = %s", (item_id,)).fetchone()
+            return row is not None and row["status"] in ("completed", "dead_letter")
 
     def claim_item(self, item_id: str, worker_id: str, lease_seconds: int = 30) -> dict[str, Any] | None:
         now = _utcnow()
@@ -281,6 +286,7 @@ class PostgresStore:
                 return True
 
     def _refresh_run_tx(self, conn: Any, run_id: str) -> None:
+        conn.execute("SELECT run_id FROM eval_runs WHERE run_id = %s FOR UPDATE", (run_id,))
         items = conn.execute("SELECT status, result_json FROM eval_items WHERE run_id = %s", (run_id,)).fetchall()
         total = len(items)
         completed = [r for r in items if r["status"] == ItemStatus.COMPLETED.value]

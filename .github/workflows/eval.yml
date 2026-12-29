@@ -1,0 +1,32 @@
+name: AgentEval
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+defaults:
+  run:
+    working-directory: eval
+
+jobs:
+  test-and-chaos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install test dependencies
+        run: python -m pip install --upgrade pip pydantic pytest
+
+      - name: Syntax check
+        run: python -m compileall -q agenteval scripts tests
+
+      - name: Run unit, chaos, and MCP HTTP contract tests
+        run: python -m pytest -v
+
+      - name: Run fault-injection report
+        run: python scripts/run_chaos.py

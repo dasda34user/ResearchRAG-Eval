@@ -65,7 +65,7 @@ byid={i:(i,d,p,b) for group in blocks.values() for i,d,p,b in group}
 for row in byid.values():
     digest.update(json.dumps(row,ensure_ascii=False).encode())
 signature=digest.hexdigest()
-path=Path(__file__).resolve().parent/'v4_dense.npz'
+path=Path(os.environ.get('RAG_DENSE_INDEX',Path(__file__).resolve().parent/'v4_dense.npz'))
 if '--build' in sys.argv:
     jobs=[]
     for i,d,p,b in byid.values():

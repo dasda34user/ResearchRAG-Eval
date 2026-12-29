@@ -110,7 +110,9 @@ class EvalWorker:
         item_id = msg.payload["item_id"]
         claimed = self.store.claim_item(item_id, self.worker_id, lease_seconds=self.lease_seconds)
         if claimed is None:
-            # Already completed, dead-lettered, or actively leased by another worker.
+            # Keep pending messages recoverable while the owner holds a live lease.
+            if not self.store.is_terminal(item_id):
+                return "leased"
             self.stats["dedup_skipped"] += 1
             self.broker.xack(self.stream_name, self.group_name, msg.message_id)
             return "skipped"
@@ -172,6 +174,8 @@ class EvalWorker:
             )
             if not committed:
                 self.stats["cas_rejected"] += 1
+                if not self.store.is_terminal(item_id):
+                    return "cas_rejected"
                 self.broker.xack(self.stream_name, self.group_name, msg.message_id)
                 return "cas_rejected"
 
@@ -187,7 +191,8 @@ class EvalWorker:
         except WorkerCrashError:
             # Leave message unacked in PEL and leave DB row claimed until lease expiry.
             if attempt >= max_attempts:
-                self.store.dead_letter_item_cas(item_id, version, "max attempts exceeded after crash")
+                if not self.store.dead_letter_item_cas(item_id, version, "max attempts exceeded after crash"):
+                    return "cas_rejected"
                 self.broker.send_to_dlq(self.stream_name, msg.payload, "max_attempts_exceeded")
                 self.broker.xack(self.stream_name, self.group_name, msg.message_id)
                 self.stats["dlq"] += 1
@@ -196,7 +201,8 @@ class EvalWorker:
 
         except Exception as exc:
             if attempt >= max_attempts:
-                self.store.dead_letter_item_cas(item_id, version, f"{type(exc).__name__}: {exc}")
+                if not self.store.dead_letter_item_cas(item_id, version, f"{type(exc).__name__}: {exc}"):
+                    return "cas_rejected"
                 self.broker.send_to_dlq(self.stream_name, msg.payload, str(exc))
                 self.broker.xack(self.stream_name, self.group_name, msg.message_id)
                 self.stats["dlq"] += 1

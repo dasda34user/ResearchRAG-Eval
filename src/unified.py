@@ -93,7 +93,7 @@ class Unified(Agent):
             if check!='QUOTE_OK':continue
             parts=extract(f['text'],need)
             if not parts:continue
-            a['proof'].append(dict(doc=a['doc'],page=f['page'],uri=(Path(os.getenv('RAG_ORIGINALS_DIR', './data/originals'))/(a['doc']+'.pdf')).as_uri()+'#page='+str(f['page']),chunk=0,quotes=parts,source='wiki'))
+            a['proof'].append(dict(doc=a['doc'],page=f['page'],uri=(Path(os.getenv('RAG_ORIGINALS_DIR', './data/originals'))/(a['doc']+'.pdf')).resolve().as_uri()+'#page='+str(f['page']),chunk=0,quotes=parts,source='wiki'))
             a['wiki_hits'].append(dict(page=f['page'],quote=f['text'],query=query))
             a['missing']=[w for w in a['missing'] if w not in parts]
         a['wiki_best']=bool(a['wiki_hits'])
@@ -162,17 +162,21 @@ class Unified(Agent):
             coverage=len(extract(h.get('text',''),[(w,rx) for w,rx in need if w in a['missing']]))
             return (coverage,item[0])
         ranked=sorted(((data['rrf'],data) for data in gathered.values()),key=lambda item:(-score(item)[0],-item[0]))
+        effective='lexical'
         if self.retriever in ('hybrid','rerank'):
             from ranking import retrieve
             retrieve=wrap(retrieve,'ranking.fuse','RETRIEVER')
             try:
                 rows=retrieve(queries[0],a['doc'],[h['chunk_id'] for _,h in ranked],self.retriever)
                 if rows:
+                    effective=self.retriever
                     ranked=[(h['rrf'],h) for h in rows]
                     ranked.sort(key=lambda item:-score(item)[0])
                 self.events.append(dict(retriever=self.retriever,returned=len(rows),dense=sum('dense' in h['query_hits'] for h in rows),lexical=sum('lexical' in h['query_hits'] for h in rows)))
             except Exception as e:
                 self.events.append('ranking_fallback_'+type(e).__name__)
+        self.events.append(dict(kind='retrieval', requested=self.retriever,
+            effective=effective, candidates=len(ranked), round=a['round']))
         a['fusion_candidates']=[dict(doc=x[1].get('doc_id'),chunk=x[1].get('chunk_id'),ce=x[1].get('ce'),rank_score=round(x[0],6),query_hits=x[1]['query_hits']) for x in ranked]
         a['queue']=[item[1] for item in ranked if item[1].get('chunk_id') not in a['seen']][:2]
         return dict(next_node='read' if a['queue'] else 'judge',event='multi_query_fused' if len(queries)>1 else ('first_search' if a['round']==1 else 'retry_missing'))
@@ -275,7 +279,7 @@ class Unified(Agent):
                     if field in ('candidate','context'):
                         from grounded import complete_sentence
                         quote=complete_sentence(self.retrieval.v,proof['doc'],proof['page'],quote)
-                    canonical_uri=(Path(os.getenv('RAG_ORIGINALS_DIR', './data/originals'))/(proof['doc']+'.pdf')).as_uri()+'#page='+str(proof['page'])
+                    canonical_uri=(Path(os.getenv('RAG_ORIGINALS_DIR', './data/originals'))/(proof['doc']+'.pdf')).resolve().as_uri()+'#page='+str(proof['page'])
                     fields.append(dict(field=field,label=labels.get(field,field),quote=quote,
                         doc=proof['doc'],page=proof['page'],uri=canonical_uri,source=proof.get('source','rag'),verified=True))
             question=target_question(self.q,task['name'],[t['name'] for t in self.tasks])

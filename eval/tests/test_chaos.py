@@ -146,3 +146,16 @@ def test_dead_letter_after_max_attempts():
     assert len(broker.dlq) == 1
     assert store.list_items(run["run_id"])[0]["status"] == "dead_letter"
     assert store.get_run(run["run_id"])["status"] == "failed"
+def test_early_reclaim_does_not_drop_pending_message():
+    store=SqliteStore(":memory:")
+    broker=InMemoryStreamBroker()
+    run=store.create_run(CreateRunRequest(name="early-reclaim",cases=build_sample_cases()[:1]))
+    item=store.list_items(run["run_id"])[0]["item_id"]
+    worker=EvalWorker(worker_id="owner",store=store,broker=broker,runner=sample_agent_runner,
+                      fault=FaultConfig(crash_item_ids_once={item}))
+    OutboxRelay(store,broker).relay_once()
+    assert worker.run_once()==["crashed"]
+    assert worker.reclaim_and_run()==["leased"]
+    assert broker.pending_count(worker.stream_name,worker.group_name)==1
+    store.expire_lease_for_test(item)
+    assert worker.reclaim_and_run()==["completed"]

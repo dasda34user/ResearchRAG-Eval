@@ -1,13 +1,15 @@
 # AgentEval
 
+[Unified project](../README.md) · [Live verification](../EXPERIMENTS.md). Historical results below used separate environments.
+
 [![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Tests](https://img.shields.io/badge/pytest-12%2F12%20passing-16a34a)](#verified-results)
+[Evaluation tests](tests/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0f2540.svg)](LICENSE)
 [![Docker](https://img.shields.io/badge/Docker-Compose%20Ready-2496ED?logo=docker&logoColor=white)](docker-compose.yml)
 
 **Asynchronous AI Agent Evaluation, Trace Replay & Read-Only MCP Gateway Platform.**
 
-Built to eliminate synchronous batch-evaluation blocking, state loss on worker crashes, silent duplicate side effects, and hard-to-diagnose multi-step Agent failures. Pairs cleanly with [ResearchRAG](https://github.com/dasda34user) via a decoupled subprocess runner (`AGENT_RUNNER=researchrag`).
+Built to eliminate synchronous batch-evaluation blocking, state loss on worker crashes, silent duplicate side effects, and hard-to-diagnose multi-step Agent failures. Pairs cleanly with [ResearchRAG](../) via a decoupled subprocess runner (`AGENT_RUNNER=researchrag`).
 
 ---
 

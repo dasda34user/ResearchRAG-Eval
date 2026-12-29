@@ -15,7 +15,7 @@
     "avg_agent_score": 0.8889,
     "evidence_hit_rate": 1.0,
     "abstention_accuracy": 1.0,
-    "avg_latency_ms": 2238.49,
+    "avg_latency_ms": 2445.21,
     "total_tokens": 0,
     "deviation_breakdown": {
       "router": 1
@@ -42,8 +42,8 @@
       "agent_score": 0.6667,
       "first_deviation_step": "router",
       "first_deviation_reason": "路由偏差：期望 rag_hybrid，实际 rag_lexical",
-      "latency_ms": 3595.88,
-      "trace_id": "0df881d92e738620440e64b32a847da2"
+      "latency_ms": 3691.26,
+      "trace_id": "d537f7150db16100e8f95aa6a3843cf0"
     },
     {
       "case_id": "RR_OPENBMI",
@@ -59,14 +59,14 @@
       "agent_score": 1.0,
       "first_deviation_step": null,
       "first_deviation_reason": null,
-      "latency_ms": 2928.08,
-      "trace_id": "060eb7d153f6b54de1a3f29ddd936460"
+      "latency_ms": 3401.84,
+      "trace_id": "4ccd89a0167c2a1e7fd93ba3d2b898bd"
     },
     {
       "case_id": "RR_UNANSWERABLE",
       "status": "completed",
       "decision": "abstain",
-      "actual_route": "rag_lexical",
+      "actual_route": "locate_not_found",
       "tool_calls": 1,
       "pages": [],
       "passed": true,
@@ -74,8 +74,8 @@
       "agent_score": 1.0,
       "first_deviation_step": null,
       "first_deviation_reason": null,
-      "latency_ms": 191.52,
-      "trace_id": "f8ad15140b85d00e93aba56b6cda7547"
+      "latency_ms": 242.52,
+      "trace_id": "53add7ab618d67c19b1c1db20eeb4bf7"
     }
   ]
 }

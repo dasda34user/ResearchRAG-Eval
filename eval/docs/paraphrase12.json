@@ -1,0 +1,62 @@
+[
+  {
+    "doc": "01aa0b7b37ab436d7374472b2b54db1d6307a531093282494ebd4dd6af9b22bb",
+    "page": 2,
+    "query": "Why is supervised artifact annotation impractical without auxiliary references?"
+  },
+  {
+    "doc": "3002cfefab071deda543865455243ca9d09b2ce16e54d995a365a61adb53e292",
+    "page": 4,
+    "query": "How were participants ordered when the training cohort was expanded?"
+  },
+  {
+    "doc": "4c0c26961732b18cf4ec07dd7fe8aa3e91fbb68ae4a3cd5ab308a3eeb2c74a8e",
+    "page": 2,
+    "query": "How many healthy volunteers contributed to the recordings?"
+  },
+  {
+    "doc": "559c60e3ee215e0a37b517a2dbb49d750f0d4a181db7655e58f8f7eb497344c3",
+    "page": 8,
+    "query": "Which EEG artifact removal benchmark by Zhang is cited?"
+  },
+  {
+    "doc": "7610104675aeb3c4c87eeae253be6a4b00823f5582529fd8b60c2f114dcb0b00",
+    "page": 2,
+    "query": "What dimension counts the electrode leads in the formulation?"
+  },
+  {
+    "doc": "82dfa98d25d545331a301136de7cc38f404b9cec43a98b993a4c04069997c587",
+    "page": 2,
+    "query": "Why is spectral filtering unsuitable for separating contamination from neural activity?"
+  },
+  {
+    "doc": "99b7d99f4a4d0b4ce3deda7437f9410eb6616397d260149131e9b546ad1456b7",
+    "page": 2,
+    "query": "Where on the scalp is muscle interference common and what is its spectral pattern?"
+  },
+  {
+    "doc": "b2bc1d9f7d2ad7b8d5d83cdb66f8abfc675e1d467b2155d2eeb09ab4a508a1bb",
+    "page": 9,
+    "query": "How were independent components labeled and divided into segments?"
+  },
+  {
+    "doc": "d3c581a4cb5840148a3f9e6c45acc446c7abd9fd1ff19a5f112120afa636f8ba",
+    "page": 3,
+    "query": "What guidance is given for electrically linked reference electrodes?"
+  },
+  {
+    "doc": "dea1dbb9bfbb42d49a3c573cf7c461aed8666808699d9e9f5e9c1492f488559f",
+    "page": 2,
+    "query": "How does the spatial extent of Rolandic rhythms change at higher frequencies?"
+  },
+  {
+    "doc": "e9ae338ce076f6249e1fffeb7c6125d6cfdc76f6d72fcb52849a7926a3b1a07a",
+    "page": 2,
+    "query": "How can the architecture represent short and long temporal patterns?"
+  },
+  {
+    "doc": "f2f58442d30331635262c3aef3d32148844c9aaa0626c3eb969fa75639ec053b",
+    "page": 3,
+    "query": "What information about momentary oscillations is extracted by the decomposition?"
+  }
+]

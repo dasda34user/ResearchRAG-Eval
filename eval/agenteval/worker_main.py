@@ -27,7 +27,7 @@ def main() -> None:
 
     if mode == "relay":
         relay = OutboxRelay(store, broker)
-        print(f"[relay] started ({redis_url})", flush=True)
+        print("[relay] started", flush=True)
         while True:
             n = relay.relay_once(batch_size=50)
             if n:
@@ -39,17 +39,17 @@ def main() -> None:
             store=store,
             broker=broker,
             runner=runner_fn,
-            lease_seconds=int(os.getenv("LEASE_SECONDS", "30")),
+            lease_seconds=max(150 if runner_name == "researchrag" else 1, int(os.getenv("LEASE_SECONDS", "30"))),
         )
         print(f"[worker] started ({worker_id})", flush=True)
         last_reclaim = 0.0
         while True:
-            outcomes = worker.run_once(count=5)
+            outcomes = worker.run_once(count=1)
             if outcomes:
                 print(f"[worker] processed: {outcomes}", flush=True)
             now = time.monotonic()
             if now - last_reclaim >= 5.0:
-                reclaimed = worker.reclaim_and_run(min_idle_seconds=30.0, count=5)
+                reclaimed = worker.reclaim_and_run(min_idle_seconds=worker.lease_seconds, count=1)
                 if reclaimed:
                     print(f"[worker] reclaimed: {reclaimed}", flush=True)
                 last_reclaim = now

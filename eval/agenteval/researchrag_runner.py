@@ -17,7 +17,7 @@ from typing import Any
 
 from .models import AgentExecution, EvalCase, StepTrace
 
-DEFAULT_V4_DIR = Path(os.getenv("RESEARCHRAG_V4_DIR", r"D:\FILE\简历\ResearchRAG_Agent_V4"))
+DEFAULT_V4_DIR = Path(os.getenv("RESEARCHRAG_V4_DIR", str(Path(__file__).resolve().parents[3] / "ResearchRAG_Agent_V4")))
 DEFAULT_V4_PY = Path(
     os.getenv("RESEARCHRAG_PYTHON", str(DEFAULT_V4_DIR / ".trace" / "Scripts" / "python.exe"))
 )
@@ -30,6 +30,15 @@ v4_dir = Path(sys.argv[1])
 payload = json.loads(sys.stdin.read())
 sys.path.insert(0, str(v4_dir))
 
+sys.path.insert(0, str(v4_dir / "evidence_wiki"))
+import importlib.util
+spec = importlib.util.spec_from_file_location("unified", Path(sys.argv[2]) / "unified.py")
+module = importlib.util.module_from_spec(spec)
+sys.modules["unified"] = module
+import agent  # Load the runtime's graph dependencies before optional site packages.
+if os.getenv("RAG_SITE_PACKAGES"):
+    sys.path.append(os.environ["RAG_SITE_PACKAGES"])
+spec.loader.exec_module(module)
 from unified import Unified
 from transport import MCP
 
@@ -50,6 +59,8 @@ with MCP(int(payload.get("timeout", 90))) as client:
         summarize=True,
     )
     res = agent.run()
+    if res.get("status") not in ("finished", "budget_or_timeout"):
+        raise RuntimeError("Graph failed: " + str(res.get("status")))
 
 ans = res.get("answer") or {}
 targets = ans.get("targets") or []
@@ -88,6 +99,8 @@ out = {
     "quotes": quotes[:6],
     "calls": calls,
     "node_events": node_events,
+    "retrieval": [e for e in res["events"] if isinstance(e, dict) and e.get("kind") == "retrieval"],
+    "evidence": [[f.get("doc"), f.get("page")] for t in targets for f in t.get("fields", [])],
     "usage": res.get("usage") or {},
 }
 print(json.dumps(out, ensure_ascii=False))
@@ -102,16 +115,18 @@ def researchrag_available(
     return (d / "unified.py").exists() and py.exists()
 
 
-def _infer_route(node_events: list[Any], calls: list[dict[str, Any]], doc_count: int) -> str:
-    ev_names = {e[0] for e in node_events if isinstance(e, list) and e}
-    ev_tags = {e[1] for e in node_events if isinstance(e, list) and len(e) > 1}
-    if doc_count > 1 or any(c.get("name") == "compare_papers" for c in calls):
-        return "multi_paper_compare"
-    if "wiki_covered" in ev_tags and not calls:
+def observed_route(events, retrieval):
+    modes = {e["effective"] for e in retrieval}
+    if len(modes) > 1:
+        return "rag_mixed"
+    if modes:
+        return "rag_" + next(iter(modes))
+    if any(e[1] == "wiki_covered" for e in events):
         return "wiki_card"
-    if calls or "search" in ev_names or "locate" in ev_names:
-        return "rag_hybrid" if any(c.get("name") == "search_deep" for c in calls) else "rag_lexical"
-    return "wiki_card" if "wiki" in ev_names else "unknown"
+    for event in events:
+        if event[1] in ("not_found", "ambiguous"):
+            return "locate_" + event[1]
+    return "unknown"
 
 
 def run_researchrag_case(
@@ -137,11 +152,11 @@ def run_researchrag_case(
     }
 
     t0 = time.perf_counter()
-    env = dict(os.environ)
+    env = {k: v for k, v in os.environ.items() if k not in {"DATABASE_URL", "PG_DSN", "REDIS_URL"}}
     env["RR4_TEST"] = "1"  # Disable external Phoenix upload during automated evals
     env["PYTHONUTF8"] = "1"
     proc = subprocess.run(
-        [str(py), "-B", "-c", _CHILD_SCRIPT, str(d)],
+        [str(py), "-B", "-c", _CHILD_SCRIPT, str(d), str(Path(__file__).resolve().parents[2] / "src")],
         input=json.dumps(req_payload, ensure_ascii=False),
         capture_output=True,
         text=True,
@@ -167,8 +182,8 @@ def run_researchrag_case(
     total_tokens = int(usage.get("input_tokens", 0)) + int(usage.get("output_tokens", 0))
 
     wall_ms = float(raw.get("wall_ms") or elapsed_ms)
-    per_step_ms = round(wall_ms / 4.0, 2)
-    actual_route = _infer_route(node_events, calls, len(docs))
+    per_step_ms = 0.0  # No synthetic per-node measurements.
+    actual_route = observed_route(node_events, raw["retrieval"])
     decision = raw.get("decision") or "review"
 
     steps = [
@@ -176,7 +191,7 @@ def run_researchrag_case(
             step_index=0,
             step_name="router",
             input_data={"q": case.question, "trace_id": raw.get("trace_id")},
-            output_data={"route": actual_route, "node_events": [e[:2] for e in node_events[:8]]},
+            output_data={"route": actual_route, "total_ms": wall_ms, "retrieval": raw["retrieval"], "node_events": [e[:2] for e in node_events[:8]]},
             latency_ms=per_step_ms,
             tokens=total_tokens,
             status="ok",
@@ -194,7 +209,7 @@ def run_researchrag_case(
             step_index=2,
             step_name="evidence_check",
             input_data={"docs": docs[:5], "pages": pages[:10]},
-            output_data={"decision": decision, "quote": " | ".join(quotes[:2])},
+            output_data={"decision": decision, "evidence": raw["evidence"], "quote": " | ".join(quotes[:2])},
             latency_ms=per_step_ms,
             tokens=0,
             status="ok" if decision in ("supported", "abstain") else "error",
@@ -211,7 +226,7 @@ def run_researchrag_case(
     ]
 
     return AgentExecution(
-        actual_route=actual_route,
+        actual_route=actual_route, wall_ms=wall_ms,
         tool_calls=[{"name": c.get("name"), "args": c.get("args") or {}} for c in calls],
         retrieved_docs=docs,
         retrieved_pages=pages,

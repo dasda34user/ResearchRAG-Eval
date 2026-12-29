@@ -9,6 +9,12 @@ def _norm(text: str) -> str:
     return " ".join(text.lower().split())
 
 
+def matches_slots(expected, execution):
+    pairs = [pair for step in execution.steps for pair in step.output_data.get("evidence", [])]
+    return all(any(str(doc).startswith(prefix) and page in pages for doc, page in pairs)
+               for prefix, pages in expected.evidence_slots)
+
+
 def detect_first_deviation(case: EvalCase, exec_res: AgentExecution) -> tuple[str | None, str | None]:
     """Locate the earliest step where execution diverged from expectation."""
     exp = case.expected
@@ -52,6 +58,8 @@ def detect_first_deviation(case: EvalCase, exec_res: AgentExecution) -> tuple[st
             )
         return None, None
 
+    if not matches_slots(exp, exec_res):
+        return "evidence_check", "missing paired document/page evidence"
     if exp.expected_doc is not None and exp.expected_doc not in exec_res.retrieved_docs:
         return (
             "evidence_check",
@@ -123,7 +131,7 @@ def score_item(case: EvalCase, exec_res: AgentExecution) -> DualScore:
         phrases_ok = (not exp.expected_phrases) or all(
             _norm(ph) in f"{norm_ans} {step_quotes}" for ph in exp.expected_phrases
         )
-        evidence_hit = 1.0 if (doc_ok and pages_ok and phrases_ok) else 0.0
+        evidence_hit = 1.0 if (doc_ok and pages_ok and phrases_ok and matches_slots(exp, exec_res)) else 0.0
         answer_correct = (
             1.0
             if (not exp.expected_answer_keywords)
@@ -135,7 +143,7 @@ def score_item(case: EvalCase, exec_res: AgentExecution) -> DualScore:
     first_step, first_reason = detect_first_deviation(case, exec_res)
     passed = business_score == 1.0 and agent_score == 1.0
 
-    total_latency_ms = round(sum(s.latency_ms for s in exec_res.steps), 2)
+    total_latency_ms = round(exec_res.wall_ms if exec_res.wall_ms is not None else sum(s.latency_ms for s in exec_res.steps), 2)
     total_tokens = sum(s.tokens for s in exec_res.steps)
 
     return DualScore(

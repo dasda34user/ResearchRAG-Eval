@@ -14,6 +14,7 @@ class RedisStreamBroker:
 
         self.client = redis.Redis.from_url(redis_url, decode_responses=True)
         self.dlq_stream = dlq_stream
+        self._claim_cursor = {}
 
     def ensure_group(self, stream: str, group: str) -> None:
         try:
@@ -47,10 +48,12 @@ class RedisStreamBroker:
         self, stream: str, group: str, consumer: str, min_idle_seconds: float, count: int = 10
     ) -> list[StreamMessage]:
         min_idle_ms = int(min_idle_seconds * 1000)
-        _next_id, messages, _deleted = self.client.xautoclaim(
-            stream, group, consumer, min_idle_time=min_idle_ms, start_id="0-0", count=count
+        key = (stream, group, consumer)
+        next_id, messages, _deleted = self.client.xautoclaim(
+            stream, group, consumer, min_idle_time=min_idle_ms, start_id=self._claim_cursor.get(key, "0-0"), count=count
         )
         out: list[StreamMessage] = []
+        self._claim_cursor[key] = next_id
         for msg_id, fields in messages or []:
             out.append(
                 StreamMessage(

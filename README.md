@@ -1,4 +1,6 @@
-# ResearchRAG
+# ResearchRAG-Eval
+
+科研文献检索、引用核验与异步评测。见 [实验记录与复现说明](EXPERIMENTS.md) · [检索引擎](src) · [评测后端](eval)
 
 [![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Tests](https://img.shields.io/badge/pytest-passing-16a34a)](#verified-metrics)
@@ -6,7 +8,7 @@
 
 **Source-grounded scientific literature retrieval, multi-step verification & citation-guard Agent for EEG research.**
 
-Designed as the decoupled runtime companion to [AgentEval](https://github.com/dasda34user/AgentEval) (asynchronous evaluation, chaos fault drills, SSE trace replay, and read-only HTTP MCP gateway).
+This repository includes [AgentEval](eval) (asynchronous evaluation, chaos fault drills, SSE trace replay, and read-only HTTP MCP gateway).
 
 ---
 
@@ -30,7 +32,7 @@ flowchart TD
 - **Evidence before fluency**: Every numeric claim binds to a verified PDF page and verbatim quote (`QUOTE_OK`).
 - **Same-unit confusion guard**: Combines numeric/unit context regex (`sampling rate` vs `low-pass cutoff` / `resample`) with quantized local **DeBERTa NLI** (`ONNX Runtime`, threshold `0.85`).
 - **Privacy-preserving observability**: OpenTelemetry/OpenInference exports run IDs, route tags, counts, and timings only — raw questions and copyrighted PDFs stay strictly local.
-- **Clean decoupling**: Heavy retrieval/NLI runtime lives in `ResearchRAG`; async scheduling, crash recovery, and replay live in [`AgentEval`](https://github.com/dasda34user/AgentEval).
+- **Clean decoupling**: Heavy retrieval/NLI runtime lives in `ResearchRAG`; async scheduling, crash recovery, and replay live in [`AgentEval`](eval).
 
 ---
 
@@ -58,12 +60,13 @@ Configure your own corpus and optional model endpoints via `.env.example`.
 ```bash
 cp .env.example .env
 pip install pytest numpy pydantic
-python -m pytest -v
+python -m pytest -v tests
 ```
 
-To evaluate `ResearchRAG` asynchronously with Transactional Outbox, Redis Streams, CAS locking, and SSE replay, use the subprocess bridge inside [`AgentEval`](https://github.com/dasda34user/AgentEval):
+To evaluate `ResearchRAG` asynchronously with Transactional Outbox, Redis Streams, CAS locking, and SSE replay, use the subprocess bridge inside [`AgentEval`](eval):
 
 ```bash
+cd eval
 python scripts/run_real_eval.py
 ```
 

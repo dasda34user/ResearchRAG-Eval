@@ -29,6 +29,7 @@ class ExpectedTrace(BaseModel):
     expected_tool: str | None = None
     required_tool_args: dict[str, Any] = Field(default_factory=dict)
     max_tool_calls: int | None = None
+    evidence_slots: list[tuple[str, list[int]]] = Field(default_factory=list)
     expected_doc: str | None = None
     expected_pages: list[int] = Field(default_factory=list)
     expected_phrases: list[str] = Field(default_factory=list)
@@ -64,6 +65,7 @@ class StepTrace(BaseModel):
 
 
 class AgentExecution(BaseModel):
+    wall_ms: float | None = None
     actual_route: str | None = None
     tool_calls: list[dict[str, Any]] = Field(default_factory=list)
     retrieved_docs: list[str] = Field(default_factory=list)

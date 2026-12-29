@@ -207,6 +207,11 @@ class SqliteStore:
         return int(row[0])
 
     # ── Optimistic Claim / Lease / Idempotent Step / Completion ──────────────
+    def is_terminal(self, item_id: str) -> bool:
+        with self._lock:
+            row = self._conn.execute("SELECT status FROM eval_items WHERE item_id = ?", (item_id,)).fetchone()
+            return row is not None and row["status"] in ("completed", "dead_letter")
+
     def claim_item(self, item_id: str, worker_id: str, lease_seconds: int = 30) -> dict[str, Any] | None:
         """Atomically claim a pending or lease-expired item and bump its version (CAS fence)."""
         now_dt = _utcnow()
