@@ -98,3 +98,9 @@ tool_timeout_sec = 160
 ```
 
 Restart clients after updating the environment. Run python check_fastmcp.py --codex to test discovery and real retrieval. HTTP clients share one long-running local service. No public access or TLS termination is configured.
+
+### Managed hosting profile
+
+In FastMCP Gateway select this repository, main branch, Python 3.12 and entry point hosted.py:mcp. Enable authentication. No private documents or Windows runtime are needed. Run python check_hosted.py for a local protocol smoke test.
+
+The hosted profile sends the supplied search keywords to Europe PMC. Use public queries only. It retrieves abstracts, ranks candidate sentences by lexical overlap, checks paired evidence and routing with AgentEval, and exposes sanitized evaluation examples. It cannot verify private PDF pages, run local NLI, or submit background jobs. The local profile remains separate.
