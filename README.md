@@ -84,3 +84,17 @@ Use Python 3.12 and install requirements-mcp.txt in a separate environment. This
 - Seven existing read-only literature tools are proxied. ask_researchrag runs the graph with a 16-call budget. Only supported answers are returned as conclusions. Local PDF links and excerpts may be included in tool results. Never expose this entry point on a public network.
 - Run python check_fastmcp.py with the reference corpus, or pass --codex to verify the researchrag entry in the default Codex config. This checks tool discovery, OpenBMI page 3 and an abstention case.
 - This entry does not publish the evaluation database, job submission or replay API.
+
+### Streamable HTTP (local desktop)
+
+Set RR_MCP_TOKEN to a randomly generated secret of at least 32 characters in the user environment. Keep it out of version control. With the same corpus settings as above run Python on serve_http.py. The endpoint binds only to 127.0.0.1:18763, rejects browser origins and requires Bearer authentication. Configure the following in Codex instead of the stdio entry:
+
+```toml
+[mcp_servers.researchrag]
+url = "http://127.0.0.1:18763/mcp"
+bearer_token_env_var = "RR_MCP_TOKEN"
+startup_timeout_sec = 90
+tool_timeout_sec = 160
+```
+
+Restart clients after updating the environment. Run python check_fastmcp.py --codex to test discovery and real retrieval. HTTP clients share one long-running local service. No public access or TLS termination is configured.

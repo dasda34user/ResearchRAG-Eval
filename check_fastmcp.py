@@ -21,9 +21,16 @@ async def main():
         config = tomllib.loads(
             (Path.home() / ".codex/config.toml").read_text(encoding="utf8")
         )["mcp_servers"]["researchrag"]
-        transport = StdioTransport(
-            config["command"], config["args"], env=config.get("env", {})
-        )
+        if "url" in config:
+            from fastmcp.client.transports import StreamableHttpTransport
+
+            transport = StreamableHttpTransport(
+                config["url"], auth=os.environ[config["bearer_token_env_var"]]
+            )
+        else:
+            transport = StdioTransport(
+                config["command"], config["args"], env=config.get("env", {})
+            )
     async with Client(transport, timeout=160) as client:
         tools = {t.name for t in await client.list_tools()}
         print(sorted(tools), flush=True)
