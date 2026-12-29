@@ -1,0 +1,74 @@
+# P2 cloud deployment blueprint (Render.com)
+# Note: Connect your GitHub repository on Render and set secrets via the dashboard.
+services:
+  - type: web
+    name: agenteval-api
+    env: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /healthz
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: agenteval-pg
+          property: connectionString
+      - key: REDIS_URL
+        fromService:
+          type: redis
+          name: agenteval-redis
+          property: connectionString
+
+  - type: worker
+    name: agenteval-relay
+    env: docker
+    dockerfilePath: ./Dockerfile
+    dockerCommand: python -m agenteval.worker_main relay
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: agenteval-pg
+          property: connectionString
+      - key: REDIS_URL
+        fromService:
+          type: redis
+          name: agenteval-redis
+          property: connectionString
+
+  - type: worker
+    name: agenteval-worker
+    env: docker
+    dockerfilePath: ./Dockerfile
+    dockerCommand: python -m agenteval.worker_main worker
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: agenteval-pg
+          property: connectionString
+      - key: REDIS_URL
+        fromService:
+          type: redis
+          name: agenteval-redis
+          property: connectionString
+      - key: AGENT_RUNNER
+        value: sample
+
+  - type: web
+    name: researchrag-mcp-http
+    env: docker
+    dockerfilePath: ./Dockerfile.mcp
+    healthCheckPath: /healthz
+    envVars:
+      - key: MCP_API_TOKEN
+        generateValue: true
+      - key: MCP_RATE_LIMIT_PER_MIN
+        value: "60"
+
+  - type: redis
+    name: agenteval-redis
+    plan: free
+    ipAllowList: []
+
+databases:
+  - name: agenteval-pg
+    plan: free
+    databaseName: agenteval
+    user: agenteval

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AgentEval · 异步评测与执行轨迹回放</title>
+<style>
+  :root {
+    --bg: #f8fafc; --card: #ffffff; --line: #e2e8f0;
+    --navy: #0f2540; --blue: #1d4ed8; --muted: #64748b;
+    --ok: #15803d; --ok-bg: #f0fdf4; --err: #b91c1c; --err-bg: #fef2f2;
+    --warn: #b45309; --warn-bg: #fffbeb;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; background: var(--bg); color: #1f2937; padding: 20px; }
+  .wrap { max-width: 1120px; margin: 0 auto; }
+  header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; border-bottom: 2px solid var(--navy); padding-bottom: 10px; }
+  header h1 { font-size: 20px; color: var(--navy); }
+  header p { font-size: 12px; color: var(--muted); }
+  button { background: var(--blue); color: #fff; border: none; padding: 8px 14px; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 13px; }
+  button:hover { background: #1e40af; }
+  button.secondary { background: #fff; color: var(--navy); border: 1px solid var(--line); }
+  .grid { display: grid; grid-template-columns: 320px 1fr; gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px; margin-bottom: 14px; }
+  .card h2 { font-size: 14px; color: var(--navy); margin-bottom: 10px; }
+  .run-item { padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px; margin-bottom: 8px; cursor: pointer; font-size: 12.5px; }
+  .run-item.active { border-color: var(--blue); background: #eff6ff; }
+  .badge { display: inline-block; padding: 1px 6px; border-radius: 4px; font-size: 11px; font-weight: 600; }
+  .badge.ok { background: var(--ok-bg); color: var(--ok); }
+  .badge.err { background: var(--err-bg); color: var(--err); }
+  .badge.warn { background: var(--warn-bg); color: var(--warn); }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 12px; }
+  .kpi { background: #f8fafc; border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; }
+  .kpi .lbl { font-size: 11px; color: var(--muted); }
+  .kpi .val { font-size: 18px; font-weight: 700; color: var(--navy); margin-top: 2px; }
+  .stream-box { background: #0f172a; color: #e2e8f0; font-family: Consolas, monospace; font-size: 11.5px; padding: 10px; border-radius: 6px; max-height: 150px; overflow-y: auto; line-height: 1.5; }
+  .case-card { border: 1px solid var(--line); border-radius: 6px; padding: 10px; margin-bottom: 10px; }
+  .case-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+  .step-row { display: grid; grid-template-columns: 110px 90px 1fr; gap: 8px; font-size: 12px; padding: 5px 8px; border-radius: 4px; background: #f8fafc; margin-bottom: 4px; border-left: 3px solid #cbd5e1; }
+  .step-row.err { background: var(--err-bg); border-left-color: var(--err); }
+  .step-row.ok { border-left-color: var(--ok); }
+  .dev-note { font-size: 12px; color: var(--err); background: var(--err-bg); padding: 4px 8px; border-radius: 4px; margin: 5px 0; }
+  code { background: #f1f5f9; padding: 0 3px; border-radius: 3px; font-family: Consolas, monospace; font-size: 11px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>AgentEval · 异步评测与执行轨迹回放平台</h1>
+      <p>Transactional Outbox · Redis Streams 消费组 · 幂等去重 &amp; CAS 乐观锁 · SSE Last-Event-ID 断点续传 · 首偏节点定位</p>
+    </div>
+    <div>
+      <button onclick="submitSampleRun()">提交 ResearchRAG 样例批次 (6 题)</button>
+    </div>
+  </header>
+
+  <div class="grid">
+    <div>
+      <div class="card">
+        <h2>评测批次记录</h2>
+        <div id="runsList"><p style="color:#64748b;font-size:12px;">暂无任务，点击右上角提交。</p></div>
+      </div>
+      <div class="card">
+        <h2>SSE 实时进度流</h2>
+        <p style="font-size:11px;color:#64748b;margin-bottom:6px;">当前游标 <code>Last-Event-ID</code>：<strong id="cursorLabel">0</strong></p>
+        <div class="stream-box" id="streamBox">等待任务...</div>
+      </div>
+    </div>
+
+    <div>
+      <div class="card">
+        <h2>双维评测概览（业务结果 + Agent 节点）</h2>
+        <div class="kpis" id="kpis">
+          <div class="kpi"><div class="lbl">通过率</div><div class="val">-</div></div>
+          <div class="kpi"><div class="lbl">业务均分</div><div class="val">-</div></div>
+          <div class="kpi"><div class="lbl">Agent 均分</div><div class="val">-</div></div>
+          <div class="kpi"><div class="lbl">拒答准确</div><div class="val">-</div></div>
+        </div>
+        <div id="deviationBar" style="font-size:12px;color:#475569;"></div>
+      </div>
+
+      <div class="card">
+        <h2>用例单步轨迹回放与首偏定位</h2>
+        <div id="replayBox"><p style="color:#64748b;font-size:12px;">选择一个评测批次查看节点级回放。</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+let activeRun = null;
+let es = null;
+let lastEventId = 0;
+
+async function refreshRuns() {
+  const res = await fetch('/api/runs');
+  const runs = await res.json();
+  const el = document.getElementById('runsList');
+  if (!runs.length) return;
+  el.innerHTML = runs.map(r => `
+    <div class="run-item ${activeRun === r.run_id ? 'active' : ''}" onclick="selectRun('${r.run_id}')">
+      <div style="display:flex;justify-content:space-between;">
+        <strong>${r.name}</strong>
+        <span class="badge ${r.status === 'completed' ? 'ok' : r.status === 'failed' ? 'err' : 'warn'}">${r.status}</span>
+      </div>
+      <div style="color:#64748b;font-size:11px;margin-top:3px;">${r.run_id} · ${r.done_items}/${r.total_items} 完成 · 通过 ${r.passed_items}</div>
+    </div>
+  `).join('');
+}
+
+async function submitSampleRun() {
+  const cases = await (await fetch('/api/sample-cases')).json();
+  const run = await (await fetch('/api/runs', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({name: 'ResearchRAG 回归批次', baseline_tag: 'v3', candidate_tag: 'v4', max_attempts: 3, cases})
+  })).json();
+  await refreshRuns();
+  selectRun(run.run_id);
+}
+
+function selectRun(runId) {
+  activeRun = runId;
+  lastEventId = 0;
+  document.getElementById('cursorLabel').textContent = '0';
+  document.getElementById('streamBox').textContent = '';
+  if (es) es.close();
+  refreshRuns();
+  loadReplay(runId);
+  es = new EventSource(`/api/runs/${runId}/stream?last_event_id=0`);
+  ['run_created','item_claimed','step_done','item_done','item_dlq','run_completed'].forEach(evName => {
+    es.addEventListener(evName, e => {
+      lastEventId = e.lastEventId || lastEventId;
+      document.getElementById('cursorLabel').textContent = lastEventId;
+      const box = document.getElementById('streamBox');
+      box.textContent += `[id=${lastEventId}] ${evName} ${e.data.slice(0, 120)}\n`;
+      box.scrollTop = box.scrollHeight;
+      if (evName === 'item_done' || evName === 'run_completed') {
+        refreshRuns();
+        loadReplay(runId);
+      }
+      if (evName === 'run_completed') es.close();
+    });
+  });
+}
+
+async function loadReplay(runId) {
+  const data = await (await fetch(`/api/runs/${runId}/replay`)).json();
+  const s = data.run.summary;
+  if (s) {
+    document.getElementById('kpis').innerHTML = `
+      <div class="kpi"><div class="lbl">通过率</div><div class="val">${(s.pass_rate*100).toFixed(0)}%</div></div>
+      <div class="kpi"><div class="lbl">业务均分</div><div class="val">${s.avg_business_score.toFixed(2)}</div></div>
+      <div class="kpi"><div class="lbl">Agent 均分</div><div class="val">${s.avg_agent_score.toFixed(2)}</div></div>
+      <div class="kpi"><div class="lbl">拒答准确</div><div class="val">${(s.abstention_accuracy*100).toFixed(0)}%</div></div>
+    `;
+    const devs = Object.entries(s.deviation_breakdown || {}).map(([k,v]) => `<code>${k}</code>: ${v} 题`).join(' · ');
+    document.getElementById('deviationBar').innerHTML = devs ? `首偏节点统计：${devs} · 总 Token ${s.total_tokens}` : `全部通过 · 总 Token ${s.total_tokens}`;
+  }
+  document.getElementById('replayBox').innerHTML = data.items.map(it => {
+    const sc = it.result ? it.result.score : null;
+    const cls = sc ? (sc.passed ? 'ok' : 'err') : 'warn';
+    const label = sc ? (sc.passed ? 'PASS' : 'FAIL') : it.status;
+    const dev = sc && sc.first_deviation_step ? `<div class="dev-note">首偏节点：<strong>${sc.first_deviation_step}</strong> — ${sc.first_deviation_reason}</div>` : '';
+    const steps = (it.steps || []).map(st => `
+      <div class="step-row ${st.step_name === (sc && sc.first_deviation_step) ? 'err' : (st.status === 'ok' ? 'ok' : 'err')}">
+        <div><strong>#${st.step_index} ${st.step_name}</strong></div>
+        <div>${st.latency_ms.toFixed(1)} ms · ${st.tokens} tok</div>
+        <div><code>${JSON.stringify(st.output_data)}</code></div>
+      </div>
+    `).join('');
+    return `
+      <div class="case-card">
+        <div class="case-head">
+          <div><strong>${it.case_id}</strong> · ${it.case.question}</div>
+          <span class="badge ${cls}">${label} (v${it.version} · try ${it.attempt_count})</span>
+        </div>
+        ${dev}
+        ${steps || '<div style="font-size:12px;color:#64748b;">等待 Worker 执行...</div>'}
+      </div>
+    `;
+  }).join('');
+}
+
+refreshRuns();
+</script>
+</body>
+</html>

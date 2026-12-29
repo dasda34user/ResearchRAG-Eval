@@ -1,0 +1,81 @@
+{
+  "runner": "ResearchRAG_Agent_V4 (real subprocess)",
+  "outcomes": [
+    "completed",
+    "completed",
+    "completed"
+  ],
+  "summary": {
+    "total": 3,
+    "completed": 3,
+    "dead_letter": 0,
+    "passed": 2,
+    "pass_rate": 0.6667,
+    "avg_business_score": 0.8889,
+    "avg_agent_score": 0.8889,
+    "evidence_hit_rate": 1.0,
+    "abstention_accuracy": 1.0,
+    "avg_latency_ms": 2238.49,
+    "total_tokens": 0,
+    "deviation_breakdown": {
+      "router": 1
+    }
+  },
+  "items": [
+    {
+      "case_id": "RR_ISLAM_EOG",
+      "status": "completed",
+      "decision": "review",
+      "actual_route": "rag_lexical",
+      "tool_calls": 10,
+      "pages": [
+        9,
+        13,
+        14,
+        18,
+        20,
+        21,
+        22
+      ],
+      "passed": false,
+      "business_score": 0.6667,
+      "agent_score": 0.6667,
+      "first_deviation_step": "router",
+      "first_deviation_reason": "路由偏差：期望 rag_hybrid，实际 rag_lexical",
+      "latency_ms": 3595.88,
+      "trace_id": "0df881d92e738620440e64b32a847da2"
+    },
+    {
+      "case_id": "RR_OPENBMI",
+      "status": "completed",
+      "decision": "supported",
+      "actual_route": "wiki_card",
+      "tool_calls": 0,
+      "pages": [
+        3
+      ],
+      "passed": true,
+      "business_score": 1.0,
+      "agent_score": 1.0,
+      "first_deviation_step": null,
+      "first_deviation_reason": null,
+      "latency_ms": 2928.08,
+      "trace_id": "060eb7d153f6b54de1a3f29ddd936460"
+    },
+    {
+      "case_id": "RR_UNANSWERABLE",
+      "status": "completed",
+      "decision": "abstain",
+      "actual_route": "rag_lexical",
+      "tool_calls": 1,
+      "pages": [],
+      "passed": true,
+      "business_score": 1.0,
+      "agent_score": 1.0,
+      "first_deviation_step": null,
+      "first_deviation_reason": null,
+      "latency_ms": 191.52,
+      "trace_id": "f8ad15140b85d00e93aba56b6cda7547"
+    }
+  ]
+}
