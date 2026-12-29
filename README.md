@@ -73,3 +73,14 @@ python scripts/run_real_eval.py
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Local FastMCP release
+
+Use Python 3.12 and install requirements-mcp.txt in a separate environment. This local stdio adapter needs the existing read-only corpus service and V4 runtime described in EXPERIMENTS.md. No hosted endpoint or credentials are bundled.
+
+- Set RAG_ROOT to the absolute directory containing ResearchRAG_v2/.venv/Scripts/python.exe, ResearchRAG_v2/data/catalog.sqlite3 and ResearchRAG_release_20261217/deep_release_mcp.py.
+- Set RESEARCHRAG_V4_DIR and RESEARCHRAG_PYTHON if the runtime is not adjacent to the checkout. RAG_SITE_PACKAGES optionally supplies additional dependencies to that interpreter.
+- Launch the absolute path to serve_fastmcp.py with the dedicated Python executable. Use stdio, a 90 s startup timeout and 160 s tool timeout.
+- Seven existing read-only literature tools are proxied. ask_researchrag runs the graph with a 16-call budget. Only supported answers are returned as conclusions. Local PDF links and excerpts may be included in tool results. Never expose this entry point on a public network.
+- Run python check_fastmcp.py with the reference corpus, or pass --codex to verify the researchrag entry in the default Codex config. This checks tool discovery, OpenBMI page 3 and an abstention case.
+- This entry does not publish the evaluation database, job submission or replay API.
