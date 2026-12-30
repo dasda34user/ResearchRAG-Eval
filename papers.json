@@ -1,0 +1,3665 @@
+[
+ {
+  "pmcid": "PMC10089123",
+  "title": "Application of multi-task transfer learning: The combination of EA and optimized subband regularized CSP to classification of 8-channel EEG signals with small dataset.",
+  "doi": "10.3389/fnhum.2023.1143027",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Long T, Wan M, Jian W, Dai H, Nie W, Xu J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10089123/",
+  "paragraphs": 47
+ },
+ {
+  "pmcid": "PMC10098641",
+  "title": "Aluminum Thin Film Nanostructure Traces in Pediatric EEG Net for MRI and CT Artifact Reduction.",
+  "doi": "10.3390/s23073633",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Jeong H, Ntolkeras G, Warbrick T, Jaschke M, Gupta R, Lev MH, Peters JM, Grant PE, Bonmassar G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10098641/",
+  "paragraphs": 43
+ },
+ {
+  "pmcid": "PMC10130812",
+  "title": "Isolating sensory artifacts in the suprathreshold TMS-EEG signal over DLPFC.",
+  "doi": "10.1038/s41598-023-29920-2",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Poorganji M, Zomorrodi R, Hawco C, Hill AT, Hadas I, Zrenner C, Rajji TK, Chen R, Voineskos D, Blumberger DM, Daskalakis ZJ.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10130812/",
+  "paragraphs": 42
+ },
+ {
+  "pmcid": "PMC10196906",
+  "title": "High performance clean versus artifact dry electrode EEG data classification using Convolutional Neural Network transfer learning.",
+  "doi": "10.1016/j.cnp.2023.04.002",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "van Stigt MN, Groenendijk EA, Marquering HA, Coutinho JM, Potters WV.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10196906/",
+  "paragraphs": 18
+ },
+ {
+  "pmcid": "PMC10266210",
+  "title": "A regression method for EEG-based cross-dataset fatigue detection.",
+  "doi": "10.3389/fphys.2023.1196919",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yuan D, Yue J, Xiong X, Jiang Y, Zan P, Li C.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10266210/",
+  "paragraphs": 53
+ },
+ {
+  "pmcid": "PMC10272218",
+  "title": "EEG-based BCI Dataset of Semantic Concepts for Imagination and Perception Tasks.",
+  "doi": "10.1038/s41597-023-02287-9",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wilson H, Golbabaee M, Proulx MJ, Charles S, O'Neill E.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10272218/",
+  "paragraphs": 29
+ },
+ {
+  "pmcid": "PMC10400490",
+  "title": "An evaluation of transfer learning models in EEG-based authentication.",
+  "doi": "10.1186/s40708-023-00198-4",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yap HY, Choo YH, Mohd Yusoh ZI, Khoh WH.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10400490/",
+  "paragraphs": 50
+ },
+ {
+  "pmcid": "PMC10406266",
+  "title": "Evaluation and comparison of most prevalent artifact reduction methods for EEG acquired simultaneously with fMRI.",
+  "doi": "10.3389/fnimg.2022.968363",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kraljič A, Matkovič A, Purg N, Demšar J, Repovš G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10406266/",
+  "paragraphs": 99
+ },
+ {
+  "pmcid": "PMC10447527",
+  "title": "An open-access dataset of naturalistic viewing using simultaneous EEG-fMRI.",
+  "doi": "10.1038/s41597-023-02458-8",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Telesford QK, Gonzalez-Moreira E, Xu T, Tian Y, Colcombe SJ, Cloud J, Russ BE, Falchier A, Nentwich M, Madsen J, Parra LC, Schroeder CE, Milham MP, Franco AR.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10447527/",
+  "paragraphs": 43
+ },
+ {
+  "pmcid": "PMC10497617",
+  "title": "Open access dataset integrating EEG and fNIRS during Stroop tasks.",
+  "doi": "10.1038/s41597-023-02524-1",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Chen Z, Gao C, Li T, Ji X, Liu S, Xiao M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10497617/",
+  "paragraphs": 22
+ },
+ {
+  "pmcid": "PMC10505670",
+  "title": "MILimbEEG: A dataset of EEG signals related to upper and lower limb execution of motor and motor imagery tasks.",
+  "doi": "10.1016/j.dib.2023.109540",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Asanza V, Lorente-Leyva LL, Peluffo-Ordóñez DH, Montoya D, Gonzalez K.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505670/",
+  "paragraphs": 45
+ },
+ {
+  "pmcid": "PMC10526196",
+  "title": "Cross-Sensory EEG Emotion Recognition with Filter Bank Riemannian Feature and Adversarial Domain Adaptation.",
+  "doi": "10.3390/brainsci13091326",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Gao C, Uchitomi H, Miyake Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10526196/",
+  "paragraphs": 69
+ },
+ {
+  "pmcid": "PMC10536894",
+  "title": "Enhancing Cross-Subject Motor Imagery Classification in EEG-Based Brain-Computer Interfaces by Using Multi-Branch CNN.",
+  "doi": "10.3390/s23187908",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Chowdhury RR, Muhammad Y, Adeel U.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536894/",
+  "paragraphs": 59
+ },
+ {
+  "pmcid": "PMC10574843",
+  "title": "iCanClean Removes Motion, Muscle, Eye, and Line-Noise Artifacts from Phantom EEG.",
+  "doi": "10.3390/s23198214",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Downey RJ, Ferris DP.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10574843/",
+  "paragraphs": 43
+ },
+ {
+  "pmcid": "PMC10600242",
+  "title": "A Large Finer-grained Affective Computing EEG Dataset.",
+  "doi": "10.1038/s41597-023-02650-w",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Chen J, Wang X, Huang C, Hu X, Shen X, Zhang D.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10600242/",
+  "paragraphs": 19
+ },
+ {
+  "pmcid": "PMC10687359",
+  "title": "Hybrid transfer learning strategy for cross-subject EEG emotion recognition.",
+  "doi": "10.3389/fnhum.2023.1280241",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Lu W, Liu H, Ma H, Tan TP, Xia L.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10687359/",
+  "paragraphs": 51
+ },
+ {
+  "pmcid": "PMC10696919",
+  "title": "Automated pipeline for EEG artifact reduction (APPEAR) recorded during fMRI.",
+  "doi": "10.1088/1741-2552/ac1037",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Mayeli A, Al Zoubi O, Henry K, Wong CK, White EJ, Luo Q, Zotev V, Refai H, Bodurka J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10696919/",
+  "paragraphs": 45
+ },
+ {
+  "pmcid": "PMC10701420",
+  "title": "Epileptic focus localization using transfer learning on multi-modal EEG.",
+  "doi": "10.3389/fncom.2023.1294770",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yang Y, Li F, Luo J, Qin X, Huang D.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10701420/",
+  "paragraphs": 50
+ },
+ {
+  "pmcid": "PMC10713791",
+  "title": "Cross-subject emotion EEG signal recognition based on source microstate analysis.",
+  "doi": "10.3389/fnins.2023.1288580",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhang L, Xiao D, Guo X, Li F, Liang W, Zhou B.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10713791/",
+  "paragraphs": 36
+ },
+ {
+  "pmcid": "PMC10713797",
+  "title": "Dual selections based knowledge transfer learning for cross-subject motor imagery EEG classification.",
+  "doi": "10.3389/fnins.2023.1274320",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Luo TJ.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10713797/",
+  "paragraphs": 106
+ },
+ {
+  "pmcid": "PMC10733112",
+  "title": "EEG dataset for energy data visualizations.",
+  "doi": "10.1016/j.dib.2023.109933",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kucukler OF, Amira A, Malekmohamadi H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10733112/",
+  "paragraphs": 29
+ },
+ {
+  "pmcid": "PMC10790876",
+  "title": "Denoising EEG Signals for Real-World BCI Applications Using GANs.",
+  "doi": "10.3389/fnrgo.2021.805573",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Brophy E, Redmond P, Fleury A, De Vos M, Boylan G, Ward T.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10790876/",
+  "paragraphs": 44
+ },
+ {
+  "pmcid": "PMC10796543",
+  "title": "Deep transfer learning for automated single-lead EEG sleep staging with channel and population mismatches.",
+  "doi": "10.3389/fphys.2023.1287342",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Van Der Aar JF, Van Den Ende DA, Fonseca P, Van Meulen FB, Overeem S, Van Gilst MM, Peri E.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10796543/",
+  "paragraphs": 57
+ },
+ {
+  "pmcid": "PMC10799379",
+  "title": "Brain computer interface training with motor imagery and functional electrical stimulation for patients with severe upper limb paresis after stroke: a randomized controlled pilot trial.",
+  "doi": "10.1186/s12984-024-01304-1",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Brunner I, Lundquist CB, Pedersen AR, Spaich EG, Dosen S, Savic A.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10799379/",
+  "paragraphs": 41
+ },
+ {
+  "pmcid": "PMC10811218",
+  "title": "An EEG motor imagery dataset for brain computer interface in acute stroke patients.",
+  "doi": "10.1038/s41597-023-02787-8",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Liu H, Wei P, Wang H, Lv X, Duan W, Li M, Zhao Y, Wang Q, Chen X, Shi G, Han B, Hao J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10811218/",
+  "paragraphs": 33
+ },
+ {
+  "pmcid": "PMC10839100",
+  "title": "EEG and EMG dataset for the detection of errors introduced by an active orthosis device.",
+  "doi": "10.3389/fnhum.2024.1304311",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kueper N, Chari K, Bütefür J, Habenicht J, Rossol T, Kim SK, Tabie M, Kirchner F, Kirchner EA.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10839100/",
+  "paragraphs": 41
+ },
+ {
+  "pmcid": "PMC10844293",
+  "title": "Minimizing artifact-induced false-alarms for seizure detection in wearable EEG devices with gradient-boosted tree classifiers.",
+  "doi": "10.1038/s41598-024-52551-0",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ingolfsson TM, Benatti S, Wang X, Bernini A, Ducouret P, Ryvlin P, Beniczky S, Benini L, Cossettini A.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10844293/",
+  "paragraphs": 70
+ },
+ {
+  "pmcid": "PMC10847297",
+  "title": "A general dual-pathway network for EEG denoising.",
+  "doi": "10.3389/fnins.2023.1258024",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Xiong W, Ma L, Li H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10847297/",
+  "paragraphs": 40
+ },
+ {
+  "pmcid": "PMC10869477",
+  "title": "Domain adaptation for EEG-based, cross-subject epileptic seizure prediction.",
+  "doi": "10.3389/fninf.2024.1303380",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Jemal I, Abou-Abbas L, Henni K, Mitiche A, Mezghani N.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10869477/",
+  "paragraphs": 41
+ },
+ {
+  "pmcid": "PMC10891818",
+  "title": "EEG Dataset Collection for Mental Workload Predictions in Flight-Deck Environment.",
+  "doi": "10.3390/s24041174",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Hernández-Sabaté A, Yauri J, Folch P, Álvarez D, Gil D.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10891818/",
+  "paragraphs": 60
+ },
+ {
+  "pmcid": "PMC10998040",
+  "title": "Increasing accessibility to a large brain-computer interface dataset: Curation of physionet EEG motor movement/imagery dataset for decoding and classification.",
+  "doi": "10.1016/j.dib.2024.110181",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Shuqfa Z, Lakas A, Belkacem AN.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10998040/",
+  "paragraphs": 16
+ },
+ {
+  "pmcid": "PMC11016104",
+  "title": "Open access EEG dataset of repeated measurements from a single subject for microstate analysis.",
+  "doi": "10.1038/s41597-024-03241-z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Liu Q, Jia S, Tu N, Zhao T, Lyu Q, Liu Y, Song X, Wang S, Zhang W, Xiong F, Zhang H, Guo Y, Wang G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11016104/",
+  "paragraphs": 19
+ },
+ {
+  "pmcid": "PMC11021485",
+  "title": "An EEG Dataset of Neural Signatures in a Competitive Two-Player Game Encouraging Deceptive Behavior.",
+  "doi": "10.1038/s41597-024-03234-y",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Chen Y, Fazli S, Wallraven C.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11021485/",
+  "paragraphs": 27
+ },
+ {
+  "pmcid": "PMC11043390",
+  "title": "A resting-state EEG dataset for sleep deprivation.",
+  "doi": "10.1038/s41597-024-03268-2",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Xiang C, Fan X, Bai D, Lv K, Lei X.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11043390/",
+  "paragraphs": 23
+ },
+ {
+  "pmcid": "PMC11100860",
+  "title": "From Scalp to Ear-EEG: A Generalizable Transfer Learning Model for Automatic Sleep Scoring in Older People.",
+  "doi": "10.1109/jtehm.2024.3388852",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Hammour G, Davies H, Atzori G, Della Monica C, Ravindran KKG, Revell V, Dijk DJ, Mandic DP.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11100860/",
+  "paragraphs": 33
+ },
+ {
+  "pmcid": "PMC11137001",
+  "title": "ChineseEEG: A Chinese Linguistic Corpora EEG Dataset for Semantic Alignment and Neural Decoding.",
+  "doi": "10.1038/s41597-024-03398-7",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Mou X, He C, Tan L, Yu J, Liang H, Zhang J, Tian Y, Yang YF, Xu T, Wang Q, Cao M, Chen Z, Hu CP, Wang X, Liu Q, Wu H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11137001/",
+  "paragraphs": 46
+ },
+ {
+  "pmcid": "PMC11169813",
+  "title": "Riemannian transfer learning based on log-Euclidean metric for EEG classification.",
+  "doi": "10.3389/fnins.2024.1381572",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhuo F, Zhang X, Tang F, Yu Y, Liu L.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11169813/",
+  "paragraphs": 87
+ },
+ {
+  "pmcid": "PMC11188399",
+  "title": "Visuo-haptic prediction errors: a multimodal dataset (EEG, motion) in BIDS format indexing mismatches in haptic interaction.",
+  "doi": "10.3389/fnrgo.2024.1411305",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Gehrke L, Terfurth L, Akman S, Gramann K.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11188399/",
+  "paragraphs": 45
+ },
+ {
+  "pmcid": "PMC11193709",
+  "title": "An EEG &amp; eye-tracking dataset of ALS patients &amp; healthy people during eye-tracking-based spelling system usage.",
+  "doi": "10.1038/s41597-024-03501-y",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ngo TD, Kieu HD, Nguyen MH, Nguyen TH, Can VM, Nguyen BH, Le TH.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193709/",
+  "paragraphs": 34
+ },
+ {
+  "pmcid": "PMC11224467",
+  "title": "Neural correlates of motor imagery and execution in real-world dynamic behavior: evidence for similarities and differences.",
+  "doi": "10.3389/fnhum.2024.1412307",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Mustile M, Kourtis D, Edwards MG, Donaldson DI, Ietswaart M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11224467/",
+  "paragraphs": 34
+ },
+ {
+  "pmcid": "PMC11233536",
+  "title": "Shredding artifacts: extracting brain activity in EEG from extreme artifacts during skateboarding using ASR and ICA.",
+  "doi": "10.3389/fnrgo.2024.1358660",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Callan DE, Torre-Tresols JJ, Laguerta J, Ishii S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11233536/",
+  "paragraphs": 33
+ },
+ {
+  "pmcid": "PMC11257361",
+  "title": "Conservative method for vertical electrooculogram attenuation based on local suppression of ongoing EEG artifact templates.",
+  "doi": "10.1371/journal.pone.0305902",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Marques Abramov D, Galhanone PR, Lazarev VV, Ferreira Leite Miranda de Sá AM.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11257361/",
+  "paragraphs": 34
+ },
+ {
+  "pmcid": "PMC11271642",
+  "title": "Avoidance of specific calibration sessions in motor intention recognition for exoskeleton-supported rehabilitation through transfer learning on EEG data.",
+  "doi": "10.1038/s41598-024-65910-8",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kueper N, Kim SK, Kirchner EA.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11271642/",
+  "paragraphs": 40
+ },
+ {
+  "pmcid": "PMC11358557",
+  "title": "Cross subject emotion identification from multichannel EEG sub-bands using Tsallis entropy feature and KNN classifier.",
+  "doi": "10.1186/s40708-024-00220-3",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Patel P, Balasubramanian S, Annavarapu RN.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11358557/",
+  "paragraphs": 44
+ },
+ {
+  "pmcid": "PMC11359383",
+  "title": "MOVING: A Multi-Modal Dataset of EEG Signals and Virtual Glove Hand Tracking.",
+  "doi": "10.3390/s24165207",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Mattei E, Mattei E, Lozzi D, Di Matteo A, Cipriani A, Manes C, Placidi G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11359383/",
+  "paragraphs": 15
+ },
+ {
+  "pmcid": "PMC11364810",
+  "title": "CTNet: a convolutional transformer network for EEG-based motor imagery classification.",
+  "doi": "10.1038/s41598-024-71118-7",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhao W, Jiang X, Zhang B, Xiao S, Weng S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11364810/",
+  "paragraphs": 63
+ },
+ {
+  "pmcid": "PMC11464549",
+  "title": "DERCo: A Dataset for Human Behaviour in Reading Comprehension Using EEG.",
+  "doi": "10.1038/s41597-024-03915-8",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Quach BM, Gurrin C, Healy G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11464549/",
+  "paragraphs": 53
+ },
+ {
+  "pmcid": "PMC11479364",
+  "title": "Motion Artifacts in Dynamic EEG Recordings: Experimental Observations, Electrical Modelling, and Design Considerations.",
+  "doi": "10.3390/s24196363",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Giangrande A, Botter A, Piitulainen H, Cerone GL.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11479364/",
+  "paragraphs": 34
+ },
+ {
+  "pmcid": "PMC11484783",
+  "title": "AnEEG: leveraging deep learning for effective artifact removal in EEG data.",
+  "doi": "10.1038/s41598-024-75091-z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kalita B, Deb N, Das D.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11484783/",
+  "paragraphs": 92
+ },
+ {
+  "pmcid": "PMC11505294",
+  "title": "Optimizing EEG Signal Integrity: A Comprehensive Guide to Ocular Artifact Correction.",
+  "doi": "10.3390/bioengineering11101018",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ronca V, Capotorto R, Di Flumeri G, Giorgi A, Vozzi A, Germano D, Virgilio VD, Borghini G, Cartocci G, Rossi D, Inguscio BMS, Babiloni F, Aricò P.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11505294/",
+  "paragraphs": 36
+ },
+ {
+  "pmcid": "PMC11548574",
+  "title": "A Cross-Attention-Based Class Alignment Network for Cross-Subject EEG Classification in a Heterogeneous Space.",
+  "doi": "10.3390/s24217080",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ma S, Zhang D.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11548574/",
+  "paragraphs": 63
+ },
+ {
+  "pmcid": "PMC11560783",
+  "title": "Multi-source domain adaptation for EEG emotion recognition based on inter-domain sample hybridization.",
+  "doi": "10.3389/fnhum.2024.1464431",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wu X, Ju X, Dai S, Li X, Li M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11560783/",
+  "paragraphs": 70
+ },
+ {
+  "pmcid": "PMC11579365",
+  "title": "A continuous pursuit dataset for online deep learning-based EEG brain-computer interface.",
+  "doi": "10.1038/s41597-024-04090-6",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Forenzo D, Zhu H, He B.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11579365/",
+  "paragraphs": 39
+ },
+ {
+  "pmcid": "PMC11634953",
+  "title": "Adapted Beamforming: A Robust and Flexible Approach for Removing Various Types of Artifacts from TMS-EEG Data.",
+  "doi": "10.1007/s10548-024-01044-4",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Metsomaa J, Song Y, Mutanen TP, Gordon PC, Ziemann U, Zrenner C, Hernandez-Pavon JC.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11634953/",
+  "paragraphs": 107
+ },
+ {
+  "pmcid": "PMC11644907",
+  "title": "An Empirical Model-Based Algorithm for Removing Motion-Caused Artifacts in Motor Imagery EEG Data for Classification Using an Optimized CNN Model.",
+  "doi": "10.3390/s24237690",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Megalingam RK, Sankardas KS, Manoharan SK.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11644907/",
+  "paragraphs": 46
+ },
+ {
+  "pmcid": "PMC11685119",
+  "title": "Domain adaptation spatial feature perception neural network for cross-subject EEG emotion recognition.",
+  "doi": "10.3389/fnhum.2024.1471634",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Lu W, Zhang X, Xia L, Ma H, Tan TP.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11685119/",
+  "paragraphs": 52
+ },
+ {
+  "pmcid": "PMC11687361",
+  "title": "Detection of Movement and Lead-Popping Artifacts in Polysomnography EEG Data.",
+  "doi": "10.3390/signals5040038",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Anandanadarajah N, Talukder A, Yeung D, Li Y, Umbach DM, Fan Z, Li L.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11687361/",
+  "paragraphs": 41
+ },
+ {
+  "pmcid": "PMC11723164",
+  "title": "Exploring Task-Related EEG for Cross-Subject Early Alzheimer's Disease Susceptibility Prediction in Middle-Aged Adults Using Multitaper Spectral Analysis.",
+  "doi": "10.3390/s25010052",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Li Z, Wang H, Song J, Gong J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723164/",
+  "paragraphs": 39
+ },
+ {
+  "pmcid": "PMC11751225",
+  "title": "ID3RSNet: cross-subject driver drowsiness detection from raw single-channel EEG with an interpretable residual shrinkage network.",
+  "doi": "10.3389/fnins.2024.1508747",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Feng X, Guo Z, Kwong S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11751225/",
+  "paragraphs": 54
+ },
+ {
+  "pmcid": "PMC11846862",
+  "title": "Iranian 6-11 years age population-based EEG, ERP, and cognition dataset.",
+  "doi": "10.1038/s41597-025-04624-6",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Nazari MA, Abbasi S, Rezaeian M, Heysieattalab S, Safakheil H, Nasrabadi AM, Barzegar Z, Joghataei MT, Asgharian Z, Ghobadzadeh F, Alizadeh M, Amini Yeganeh P, Khayyat Naghadehi A, Azizi K, Alizadeh Chakharlou M, Nasiri A, Davoudkhani M, Rezaeian M, Safakheil M, Katebi A, Hasanzadeh Tahraband M, Delkhahi S, Soltani H, Shahrabi Farahani V, Ghasemkhani K, Nazari E, Farkhondeh Tale Navi F.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11846862/",
+  "paragraphs": 55
+ },
+ {
+  "pmcid": "PMC11893357",
+  "title": "Dataset of 37-subject EEG recordings using a low-cost mobile EEG headset during a semantic relatedness judgment task.",
+  "doi": "10.1016/j.dib.2025.111390",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Hayes HB, Magne CL.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11893357/",
+  "paragraphs": 20
+ },
+ {
+  "pmcid": "PMC11902326",
+  "title": "Transformers in EEG Analysis: A Review of Architectures and Applications in Motor Imagery, Seizure, and Emotion Classification.",
+  "doi": "10.3390/s25051293",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Vafaei E, Hosseini M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11902326/",
+  "paragraphs": 69
+ },
+ {
+  "pmcid": "PMC11930978",
+  "title": "A multi-day and high-quality EEG dataset for motor imagery brain-computer interface.",
+  "doi": "10.1038/s41597-025-04826-y",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yang B, Rong F, Xie Y, Li D, Zhang J, Li F, Shi G, Gao X.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11930978/",
+  "paragraphs": 52
+ },
+ {
+  "pmcid": "PMC11946828",
+  "title": "Enhancing EEG-Based Emotion Detection with Hybrid Models: Insights from DEAP Dataset Applications.",
+  "doi": "10.3390/s25061827",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Mouazen B, Benali A, Chebchoub NT, Abdelwahed EH, De Marco G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11946828/",
+  "paragraphs": 71
+ },
+ {
+  "pmcid": "PMC11993157",
+  "title": "Cognitive load assessment through EEG: A dataset from arithmetic and Stroop tasks.",
+  "doi": "10.1016/j.dib.2025.111477",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Nirabi A, Rahman FA, Habaebi MH, Sidek KA, Yusoff S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11993157/",
+  "paragraphs": 32
+ },
+ {
+  "pmcid": "PMC12014663",
+  "title": "Recognition of MI-EEG signals using extended-LSR-based inductive transfer learning.",
+  "doi": "10.3389/fninf.2025.1559335",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Jiang Z, Hu K, Qu J, Bian Z, Yu D, Zhou J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12014663/",
+  "paragraphs": 68
+ },
+ {
+  "pmcid": "PMC12024946",
+  "title": "A Capsule Decision Neural Network Based on Transfer Learning for EEG Signal Classification.",
+  "doi": "10.3390/biomimetics10040225",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhang W, Tang X, Dang X, Wang M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12024946/",
+  "paragraphs": 55
+ },
+ {
+  "pmcid": "PMC12089060",
+  "title": "Adversarial denoising of EEG signals: a comparative analysis of standard GAN and WGAN-GP approaches.",
+  "doi": "10.3389/fnhum.2025.1583342",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Tibermacine IE, Russo S, Citeroni F, Mancini G, Rabehi A, Alharbi AH, El-Kenawy EM, Napoli C.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12089060/",
+  "paragraphs": 78
+ },
+ {
+  "pmcid": "PMC12102372",
+  "title": "A large-scale MEG and EEG dataset for object recognition in naturalistic scenes.",
+  "doi": "10.1038/s41597-025-05174-7",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhang G, Zhou M, Zhen S, Tang S, Li Z, Zhen Z.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12102372/",
+  "paragraphs": 23
+ },
+ {
+  "pmcid": "PMC12111688",
+  "title": "Research on emotion recognition using sparse EEG channels and cross-subject modeling based on CNN-KAN-[Formula: see text] model.",
+  "doi": "10.1371/journal.pone.0322583",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Xiong F, Fan M, Yang X, Wang C, Zhou J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12111688/",
+  "paragraphs": 78
+ },
+ {
+  "pmcid": "PMC12173745",
+  "title": "Dataset on quantitative behavioral and EEG of lateral cerebellar nucleus (LCN) electrical stimulation in PTZ-kindled rats.",
+  "doi": "10.1016/j.dib.2025.111704",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Godlevsky LS, Pervak MP, Yehorenko OS, Marchenko SV.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12173745/",
+  "paragraphs": 30
+ },
+ {
+  "pmcid": "PMC12174370",
+  "title": "An open-access EEG dataset for speech decoding: Exploring the role of articulation and coarticulation.",
+  "doi": "10.1038/s41597-025-05187-2",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Moreira JPC, Carvalho VR, Mendes EMAM, Fallah A, Sejnowski TJ, Lainscsek C, Comstock L.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12174370/",
+  "paragraphs": 37
+ },
+ {
+  "pmcid": "PMC12189518",
+  "title": "Channel-Dependent Multilayer EEG Time-Frequency Representations Combined with Transfer Learning-Based Deep CNN Framework for Few-Channel MI EEG Classification.",
+  "doi": "10.3390/bioengineering12060645",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Liu Z, Fan K, Gu Q, Ruan Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12189518/",
+  "paragraphs": 43
+ },
+ {
+  "pmcid": "PMC12209182",
+  "title": "UET175: EEG dataset of motor imagery tasks in Vietnamese stroke patients.",
+  "doi": "10.3389/fnins.2025.1580931",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ma Thi C, Nguyen The HA, Nguyen Minh K, Vu Thanh L, Nguyen Dinh H, Huynh Thi NY, Ha Thi TH, Hoang Tien TN, Au Dao DT, Nguyen Hoang KL, Huynh Kha V, Le Hoang TL.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12209182/",
+  "paragraphs": 22
+ },
+ {
+  "pmcid": "PMC12223101",
+  "title": "EEG dataset from playing Multiplayer Online Battle Arena games in natural settings.",
+  "doi": "10.1038/s41597-025-05435-5",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Li HZ, Yang JJ, Lv Z, Wan LY, Wang W, Li DQ, Zhou DD, Kuang L.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12223101/",
+  "paragraphs": 30
+ },
+ {
+  "pmcid": "PMC12247144",
+  "title": "Combination of spatial and temporal de-noising and artifact reduction techniques in multi-channel dry EEG.",
+  "doi": "10.3389/fnins.2025.1576954",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Komosar M, Tamburro G, Graichen U, Comani S, Haueisen J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12247144/",
+  "paragraphs": 43
+ },
+ {
+  "pmcid": "PMC12349273",
+  "title": "A Comparison of Approaches for Motion Artifact Removal from Wireless Mobile EEG During Overground Running.",
+  "doi": "10.3390/s25154810",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ledwidge PS, McPherson CN, Faulkenberg L, Morgan A, Baylis GC.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12349273/",
+  "paragraphs": 50
+ },
+ {
+  "pmcid": "PMC12397257",
+  "title": "ArEEG: an Open-Access Arabic Inner Speech EEG Dataset.",
+  "doi": "10.1038/s41597-025-05387-w",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Metwalli D, Kiroles AE, Radwan YA, Mohamed EA, Barakat M, Ahmed A, Omar AM, Selim S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12397257/",
+  "paragraphs": 43
+ },
+ {
+  "pmcid": "PMC12469024",
+  "title": "Cross-Subject EEG Emotion Recognition Using SSA-EMS Algorithm for Feature Extraction.",
+  "doi": "10.3390/e27090986",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Lu Y, Chen J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12469024/",
+  "paragraphs": 57
+ },
+ {
+  "pmcid": "PMC12539671",
+  "title": "Artifact-reference multivariate backward regression (ARMBR): a novel method for EEG blink artifact removal with minimal data requirements.",
+  "doi": "10.1088/1741-2552/ade566",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Alkhoury L, Scanavini G, Louviot S, Radanovic A, Shah SA, Hill NJ.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12539671/",
+  "paragraphs": 73
+ },
+ {
+  "pmcid": "PMC12559029",
+  "title": "LRR-UNet: A Deep Unfolding Network With Low-Rank Recovery for EEG Signal Denoising.",
+  "doi": "10.1111/cns.70632",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yue X, Lu L, Liu H, Zang Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559029/",
+  "paragraphs": 61
+ },
+ {
+  "pmcid": "PMC12631896",
+  "title": "A Novel Transfer Learning-Based Hybrid EEG-fNIRS Brain-Computer Interface for Intracerebral Hemorrhage Rehabilitation.",
+  "doi": "10.1002/advs.202505426",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Chen D, Shi J, Tao B, Zhao X, Zhao Z, Li S, Xu Y, Ding T, Zhang P, Ye Q, Chen K, Wu Z, Tang Y, Jiang W, Shu K, Huang L, You Z, Zhang P, Tang Z.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631896/",
+  "paragraphs": 47
+ },
+ {
+  "pmcid": "PMC12655990",
+  "title": "Enhancing Signal and Network Integrity: Evaluating BCG Artifact Removal Techniques in Simultaneous EEG-fMRI Data.",
+  "doi": "10.3390/s25227036",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Gülhan PG, Özmen G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12655990/",
+  "paragraphs": 72
+ },
+ {
+  "pmcid": "PMC12666356",
+  "title": "Enhancing detection of epileptic seizures using transfer learning and EEG brain activity signals.",
+  "doi": "10.1016/j.csbj.2025.10.054",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kına E, Raza A, Are PC, Rodriguez Velasco CL, Ballester JB, Diez IT, Butt NA, Ashraf I.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12666356/",
+  "paragraphs": 63
+ },
+ {
+  "pmcid": "PMC12675506",
+  "title": "An EEG Dataset on Aesthetic and Creative Judgments of Brief Structured Poetry.",
+  "doi": "10.1038/s41597-025-06189-w",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Chaudhuri S, Bhattacharya J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12675506/",
+  "paragraphs": 42
+ },
+ {
+  "pmcid": "PMC12682862",
+  "title": "TCPL: task-conditioned prompt learning for few-shot cross-subject motor imagery EEG decoding.",
+  "doi": "10.3389/fnins.2025.1689286",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wang P, Xie T, Zhou Y, Gong P, Chan RHM.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12682862/",
+  "paragraphs": 75
+ },
+ {
+  "pmcid": "PMC12685955",
+  "title": "An EEG dataset to study neural correlates of audiovisual long-term memory retrieval.",
+  "doi": "10.1038/s41597-025-06203-1",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Matran-Fernandez A, Halder S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12685955/",
+  "paragraphs": 57
+ },
+ {
+  "pmcid": "PMC12693886",
+  "title": "Traditional Machine Learning Outperforms EEGNet for Consumer-Grade EEG Emotion Recognition: A Comprehensive Evaluation with Cross-Dataset Validation.",
+  "doi": "10.3390/s25237262",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Paredes Ocaranza CR, Yun B, Paredes Ocaranza ED.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12693886/",
+  "paragraphs": 118
+ },
+ {
+  "pmcid": "PMC12696706",
+  "title": "Motor imagery-based brain-computer interface for differential diagnosis in prolonged disorders of consciousness.",
+  "doi": "10.3389/fnhum.2025.1695730",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Liu P, Ge Q, Dong L, Jiao L, Han S, Kang X, Wang H, He J, Zhang H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12696706/",
+  "paragraphs": 31
+ },
+ {
+  "pmcid": "PMC12730602",
+  "title": "Robust Motor Imagery-Brain-Computer Interface Classification in Signal Degradation: A Multi-Window Ensemble Approach.",
+  "doi": "10.3390/biomimetics10120832",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Lee DG, Lee SB.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12730602/",
+  "paragraphs": 36
+ },
+ {
+  "pmcid": "PMC12731104",
+  "title": "LPGGNet: Learning from Local-Partition-Global Graph Representations for Motor Imagery EEG Recognition.",
+  "doi": "10.3390/brainsci15121257",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhang N, Jian H, Li X, Jiang G, Tang X.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12731104/",
+  "paragraphs": 114
+ },
+ {
+  "pmcid": "PMC12737006",
+  "title": "A Multidimensional Benchmark of Public EEG Datasets for Driver State Monitoring in Brain-Computer Interfaces.",
+  "doi": "10.3390/s25247426",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ammar S, Triki N, Karray M, Ksantini M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12737006/",
+  "paragraphs": 66
+ },
+ {
+  "pmcid": "PMC12739163",
+  "title": "Tactile-evoked EEG Dataset for Natural Perception Using an Integrated Stimulation-Recording Framework.",
+  "doi": "10.1038/s41597-025-06250-8",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Mao L, Liu P, Li J, Wang X, Su H, Zhang X, Sun J, Li T.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12739163/",
+  "paragraphs": 21
+ },
+ {
+  "pmcid": "PMC12740934",
+  "title": "A hybrid Spiking Neural Network-Transformer architecture for motor imagery and sleep apnea detection.",
+  "doi": "10.3389/fnins.2025.1716204",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Pham DT, Titkanlou MK, Mouček R.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12740934/",
+  "paragraphs": 54
+ },
+ {
+  "pmcid": "PMC12745444",
+  "title": "Real-world evaluation of deep learning decoders for motor imagery EEG-based BCIs.",
+  "doi": "10.3389/fnsys.2025.1718390",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Sedi Nzakuna P, D'Auria E, Paciello V, Gallo V, Kamavuako EN, Lay-Ekuakille A, Kyamakya K.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12745444/",
+  "paragraphs": 71
+ },
+ {
+  "pmcid": "PMC12788358",
+  "title": "Gaussian Connectivity-Driven EEG Imaging for Deep Learning-Based Motor Imagery Classification.",
+  "doi": "10.3390/s26010227",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Gomez-Rivera A, Collazos-Huertas DF, Cárdenas-Peña D, Álvarez-Meza AM, Castellanos-Dominguez G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12788358/",
+  "paragraphs": 97
+ },
+ {
+  "pmcid": "PMC12808263",
+  "title": "3M-CPSEED, An EEG-based Dataset for Chinese Pinyin Production in Overt, Mouthed, and Imagined Speech.",
+  "doi": "10.1038/s41597-025-06346-1",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ma X, Jiang Y, Jiang N.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12808263/",
+  "paragraphs": 34
+ },
+ {
+  "pmcid": "PMC12808372",
+  "title": "Transfer learning for subject-independent motor imagery EEG classification using convolutional relational networks.",
+  "doi": "10.3389/fnins.2025.1691929",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Otarbay Z, Kyzyrkanov A.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12808372/",
+  "paragraphs": 111
+ },
+ {
+  "pmcid": "PMC12813457",
+  "title": "High-resolution EEG dataset during resting and localized visual stimulation in the lower-left visual field.",
+  "doi": "10.1016/j.dib.2025.112400",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Onojima T, Kitajo K.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12813457/",
+  "paragraphs": 20
+ },
+ {
+  "pmcid": "PMC12827673",
+  "title": "AMANet: a data-augmented multi-scale temporal attention convolutional network for motor imagery classification.",
+  "doi": "10.3389/fnbot.2025.1704111",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wang S, Wang R, Chang L, Wu J, Hu L.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12827673/",
+  "paragraphs": 41
+ },
+ {
+  "pmcid": "PMC12838899",
+  "title": "Near-Real-Time Epileptic Seizure Detection with Reduced EEG Electrodes: A BiLSTM-Wavelet Approach on the EPILEPSIAE Dataset.",
+  "doi": "10.3390/brainsci16010119",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Afsari K, El Barachi M, Ritz C.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12838899/",
+  "paragraphs": 73
+ },
+ {
+  "pmcid": "PMC12839289",
+  "title": "Hybrid Spike-Encoded Spiking Neural Networks for Real-Time EEG Seizure Detection: A Comparative Benchmark.",
+  "doi": "10.3390/biomimetics11010075",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Mehrabi A, Sreenivasan N, Gunawardana U, Gargiulo G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12839289/",
+  "paragraphs": 61
+ },
+ {
+  "pmcid": "PMC12885490",
+  "title": "Deep Learning-Based Decoding and Feature Visualization of Motor Imagery Speeds From EEG Signals.",
+  "doi": "10.1109/ojemb.2025.3645617",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Todoroki S, Phunruangsakao C, Goto K, Kutsuzawa K, Owaki D, Hayashibe M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12885490/",
+  "paragraphs": 33
+ },
+ {
+  "pmcid": "PMC12887888",
+  "title": "Electroencephalography signatures of motor error and stimulus-driven attention in electrical muscle stimulation-induced wrist movements under motor imagery.",
+  "doi": "10.3389/fnhum.2025.1713908",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Suemitsu K, Nambu I.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12887888/",
+  "paragraphs": 69
+ },
+ {
+  "pmcid": "PMC12899023",
+  "title": "Improved SSVEP Classification Through EEG Artifact Reduction Using Auxiliary Sensors.",
+  "doi": "10.3390/s26030917",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kołodziej M, Majkowski A, Wiszniewski P.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12899023/",
+  "paragraphs": 64
+ },
+ {
+  "pmcid": "PMC12909217",
+  "title": "Effects of visually induced motor imagery-based brain-computer interface training on motor function in patients with incomplete spinal cord injury: a small-sample exploratory trial.",
+  "doi": "10.3389/fneur.2026.1700249",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhao Y, Sun C, Bi Y, Zhang Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12909217/",
+  "paragraphs": 47
+ },
+ {
+  "pmcid": "PMC12938223",
+  "title": "Maximizing Single-Feature Separability for Improving Transfer Learning in Motor Imagery EEG Decoding.",
+  "doi": "10.3390/brainsci16020230",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Xu Z, Yu Z.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12938223/",
+  "paragraphs": 63
+ },
+ {
+  "pmcid": "PMC12938281",
+  "title": "EEG Feature Extraction and Classification for Upper Limb Flexion and Extension Motor Imagery Based on Discriminative Filter Bank Common Spatial Pattern.",
+  "doi": "10.3390/brainsci16020217",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhang Y, Shen X.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12938281/",
+  "paragraphs": 48
+ },
+ {
+  "pmcid": "PMC12938332",
+  "title": "A Cross-Subject Band-Power Complexity Metric for Detecting Mental Fatigue Through EEG.",
+  "doi": "10.3390/brainsci16020199",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Li A, Wang Z, Xu T, Zhou T, Zhao X, Hu H, Van Hulle MM.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12938332/",
+  "paragraphs": 63
+ },
+ {
+  "pmcid": "PMC12938391",
+  "title": "EEG-fNIRS Cross-Subject Emotion Recognition Based on Attention Graph Isomorphism Network and Contrastive Learning.",
+  "doi": "10.3390/brainsci16020145",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yu B, Zhang X, Chen G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12938391/",
+  "paragraphs": 68
+ },
+ {
+  "pmcid": "PMC12938601",
+  "title": "A Neurophysiological Stratification Framework for Intermediate Motor Imagery-BCI Users Based on Independent Event-Related Brain Dynamics.",
+  "doi": "10.3390/brainsci16020202",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Duan X, Xie S, Cui Y, Ji T, Yan H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12938601/",
+  "paragraphs": 46
+ },
+ {
+  "pmcid": "PMC12938918",
+  "title": "Leveraging Cross-Subject Transfer Learning and Signal Augmentation for Enhanced RGB Color Decoding from EEG Data.",
+  "doi": "10.3390/brainsci16020195",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Öztürk MK, Göksel Duru D.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12938918/",
+  "paragraphs": 62
+ },
+ {
+  "pmcid": "PMC12939908",
+  "title": "Multi-Entropy Feature Concatenation for Data-Efficient Cross-Subject Classification of Alzheimer's Disease and Frontotemporal Dementia from Single-Channel EEG.",
+  "doi": "10.3390/e28020212",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Li J, Ling C, Zhang W, Lv J, Hu X, Lin K, Yuan J, Zhang S, Chen R.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12939908/",
+  "paragraphs": 41
+ },
+ {
+  "pmcid": "PMC12943892",
+  "title": "Enhanced EEG Emotion Recognition Using MIMO-Based Denoising and Band-Wise Attention Graph Neural Network.",
+  "doi": "10.3390/s26041133",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ji Y, Kim DH, Hong J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12943892/",
+  "paragraphs": 43
+ },
+ {
+  "pmcid": "PMC12944423",
+  "title": "Influence of EEG Signal Augmentation Methods on Classification Accuracy of Motor Imagery Events.",
+  "doi": "10.3390/s26041258",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Sztyler B, Królak A, Strumiłło P.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12944423/",
+  "paragraphs": 60
+ },
+ {
+  "pmcid": "PMC12950237",
+  "title": "Automatic EEG artifact detection using a local-global feature fusion network in time and time-frequency domains.",
+  "doi": "10.1186/s42494-026-00248-4",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yu Q, Lin C, Wang W, Feng Z, Wen M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12950237/",
+  "paragraphs": 54
+ },
+ {
+  "pmcid": "PMC12957252",
+  "title": "DSP-MCF: dual stream pre-training and multi-view consistency fine-tuning for cross-subject EEG emotion recognition.",
+  "doi": "10.3389/fnhum.2026.1723907",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Li J, Liu X, Wu X, Wang Y, Huang X.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12957252/",
+  "paragraphs": 54
+ },
+ {
+  "pmcid": "PMC12966342",
+  "title": "An EEG dataset for handwriting imagery decoding of Chinese character strokes and Pinyin single vowels.",
+  "doi": "10.1038/s41597-026-06708-3",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wang F, Chen Y, Wang P, Gong A, Xu J, Fu Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12966342/",
+  "paragraphs": 30
+ },
+ {
+  "pmcid": "PMC12986890",
+  "title": "SFE-GAT: Structure-Feature Evolution Graph Attention Network for Motor Imagery Decoding.",
+  "doi": "10.3390/s26051730",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Gao X, Cao G, Ma G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12986890/",
+  "paragraphs": 77
+ },
+ {
+  "pmcid": "PMC12994612",
+  "title": "Processed EEG Artifacts and Pitfalls: A Narrative Review and a Troubleshooting Mnemonic.",
+  "doi": "10.7759/cureus.103656",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Pinheiro A, Katerenchuk V, Calçada AM, Regufe R, Batista AC, Ferreira I.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12994612/",
+  "paragraphs": 72
+ },
+ {
+  "pmcid": "PMC12996120",
+  "title": "Golden ratio organization in human EEG is associated with theta-alpha frequency convergence: a multi-dataset validation study.",
+  "doi": "10.3389/fnhum.2026.1781338",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ursachi A.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12996120/",
+  "paragraphs": 40
+ },
+ {
+  "pmcid": "PMC12996159",
+  "title": "Dynamic graph based attention spectral network for motor imagery-brain computer interface.",
+  "doi": "10.3389/fnhum.2026.1755549",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Shao Z, Gu Z, Che L, Yu Z, Li Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12996159/",
+  "paragraphs": 74
+ },
+ {
+  "pmcid": "PMC13023433",
+  "title": "EEG-TriNet++: A Transformer-Guided Meta-Learning Framework for Robust and Generalizable Motor Imagery Classification.",
+  "doi": "10.3390/bioengineering13030307",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Tibermacine A, Naidji I, Tibermacine IE, Mamen L, Rabehi A, Habib M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13023433/",
+  "paragraphs": 114
+ },
+ {
+  "pmcid": "PMC13026056",
+  "title": "Entropy-Based Dual-Teacher Distillation for Efficient Motor Imagery EEG Classification.",
+  "doi": "10.3390/e28030310",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Xu Z, Yu Z.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13026056/",
+  "paragraphs": 56
+ },
+ {
+  "pmcid": "PMC13088499",
+  "title": "Improving motor imagery decoding methods for an EEG-based mobile brain-computer interface in the context of the 2024 Cybathlon.",
+  "doi": "10.1186/s12984-026-01969-w",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Tscherniak IW, Thiemann NC, McWhinnie-Fernández A, Curcean I, Jokinen LLJ, Hodzic S, Huber TE, Pavlov D, Methasani M, Marcolongo P, Krafczyk GV, Rivera OOS, Le T, Pallotti F, Fazzi EA, neuroTUM e.V..",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13088499/",
+  "paragraphs": 56
+ },
+ {
+  "pmcid": "PMC13102224",
+  "title": "RMETNet: A cross-subject motor imagery EEG signal classification model based on TSLANet and riemannian geometry features.",
+  "doi": "10.1371/journal.pone.0347671",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhao Y, He D, Ren F, Xia Q, Xu L, Xie G, Zhang X, Yang R, Zou S, Jiang B.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13102224/",
+  "paragraphs": 66
+ },
+ {
+  "pmcid": "PMC13102652",
+  "title": "MCFANet: a multi-class fusion attention network for motor imagery EEG classification.",
+  "doi": "10.3389/fnhum.2026.1811759",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhao P, Liang T, Jia H, Dayan A, Dinarès-Ferran J, Solé-Casals J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13102652/",
+  "paragraphs": 66
+ },
+ {
+  "pmcid": "PMC13115380",
+  "title": "A Band-Aware Riemannian Network with Domain Adaptation for Motor Imagery EEG Signal Decoding.",
+  "doi": "10.3390/brainsci16040363",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wang Z, Ma Y, Du Y, She Q.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13115380/",
+  "paragraphs": 57
+ },
+ {
+  "pmcid": "PMC13121547",
+  "title": "A lower-limb motor imagery BCI using virtual reality and novel calibration strategy in post-stroke patients.",
+  "doi": "10.1007/s11517-025-03497-6",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Silva L, Lima J, Delisle-Rodriguez D, Bastos-Filho T.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13121547/",
+  "paragraphs": 45
+ },
+ {
+  "pmcid": "PMC13133280",
+  "title": "A human EEG dataset to study cognitive flexibility during auditory discrimination under real-world distractors.",
+  "doi": "10.1038/s41597-026-07041-5",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ghosh P, Saluja K, Banerjee A.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13133280/",
+  "paragraphs": 20
+ },
+ {
+  "pmcid": "PMC13161341",
+  "title": "Advantages and artifacts of high-speed OLED monitors for vision, eye-tracking, and EEG research.",
+  "doi": "10.3758/s13428-026-03034-9",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Dimigen O, Stein A.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13161341/",
+  "paragraphs": 103
+ },
+ {
+  "pmcid": "PMC13184051",
+  "title": "The AHEPA EEG benchmark: setting the standard for machine learning in dementia diagnosis, a scoping review.",
+  "doi": "10.1007/s11571-026-10464-w",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Miltiadous A, Ntetska A, Aspiotis V, Moustakli E, Tsipouras MG, Tzallas AT, Giannakeas N, Glavas E, Angelidis P, Tzimourta KD.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13184051/",
+  "paragraphs": 96
+ },
+ {
+  "pmcid": "PMC13194392",
+  "title": "Dataset of chronic intracranial EEG of epilepsy patients via responsive neurostimulation system.",
+  "doi": "10.3389/fnins.2026.1815732",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Feng C, Ni H, Zhu Z, Jiang H, Zheng Z, Ming W, Wang S, Xu K, Zhu J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13194392/",
+  "paragraphs": 22
+ },
+ {
+  "pmcid": "PMC13203728",
+  "title": "Continual-Learning-Enhanced CNN-Transformer Framework for Real-Time Motor-Imagery BCI in Virtual Environments.",
+  "doi": "10.3390/bioengineering13050536",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Huang CJ, Cao CF, Shyu KK, Lee TM, Lee PL.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13203728/",
+  "paragraphs": 106
+ },
+ {
+  "pmcid": "PMC13203743",
+  "title": "EEG-ShuffleFormer: A Multi-View Hybrid Network Integrating Time-Frequency and Raw Signal Representations for Few-Channel Motor Imagery EEG Classification.",
+  "doi": "10.3390/bioengineering13050578",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Fan K, Gu Q, Ruan Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13203743/",
+  "paragraphs": 42
+ },
+ {
+  "pmcid": "PMC13204291",
+  "title": "EEG Cross-Subject Taste Classification Method: A Meta-Learning Wavelet Graph Convolutional Neural Network Under Sweet and Bitter Stimuli.",
+  "doi": "10.3390/bios16050295",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wang H, Men H, Shi Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13204291/",
+  "paragraphs": 85
+ },
+ {
+  "pmcid": "PMC13204693",
+  "title": "Bi-Hemispheric Adversarial Domain Adaptation Neural Network for EEG-Based Emotion Recognition.",
+  "doi": "10.3390/brainsci16050507",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Chen Y, Meng M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13204693/",
+  "paragraphs": 102
+ },
+ {
+  "pmcid": "PMC13221470",
+  "title": "An open multi-center MEG-EEG dataset for studying conscious visual perception.",
+  "doi": "10.1038/s41597-026-07350-9",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Liu L, Ferrante O, Ghafari T, Hetenyi D, Yang S, Hirschhorn R, Gorska-Klimowska U, Sripad P, Taheriyan F, Brown T, Das D, Kahraman K, Bonacchi N, Pitts M, Mudrik L, Jensen O, Luo H, Melloni L.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221470/",
+  "paragraphs": 43
+ },
+ {
+  "pmcid": "PMC13223081",
+  "title": "Effects of motor imagery brain-computer interface task on quantitative EEG features in patients with prolonged disorders of consciousness.",
+  "doi": "10.3389/fnins.2026.1815881",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Gao Z, Zhu Z, Wang S, Wu Y, Song Z, Guo Y, Wang H, Mao YJ.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13223081/",
+  "paragraphs": 26
+ },
+ {
+  "pmcid": "PMC13232936",
+  "title": "Assessing the impact of artifact correction and artifact rejection on the performance of SVM- and LDA-based decoding of EEG signals.",
+  "doi": "10.1016/j.neuroimage.2025.121304",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhang G, Luck SJ.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13232936/",
+  "paragraphs": 68
+ },
+ {
+  "pmcid": "PMC13233495",
+  "title": "EEG-based monitoring of mental fatigue during virtual-reality motor imagery tasks.",
+  "doi": "10.3389/fnbeh.2026.1810723",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Evetović N, Rosipal R, Polyanskaya A, Rošťáková Z, Dvornák K, Vankó M, Korečko Š, Trejo LJ.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13233495/",
+  "paragraphs": 103
+ },
+ {
+  "pmcid": "PMC13243609",
+  "title": "Multimodal EEG, ECG, and video dataset of yoga practitioners during concentration and mind-wandering tasks.",
+  "doi": "10.1038/s41597-026-07209-z",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kashevnik A, Glekler E, Artemenko E, Brak I, Shoshina I, Romaniuk V.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13243609/",
+  "paragraphs": 42
+ },
+ {
+  "pmcid": "PMC13258918",
+  "title": "DO-PI-EATCNet: Efficient-Attention- and Dream-Optimization-Based Channel Selection for EEG Motor Imagery Classification.",
+  "doi": "10.3390/s26113336",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Shen X, Zhong H, Gu Y, Han R.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13258918/",
+  "paragraphs": 96
+ },
+ {
+  "pmcid": "PMC13259246",
+  "title": "A Robust Multi-Branch CNN-LSTM Architecture for Cross-Subject Motor Imagery Classification.",
+  "doi": "10.3390/s26113310",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zini S, Bidone F, Napoletano P.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13259246/",
+  "paragraphs": 44
+ },
+ {
+  "pmcid": "PMC13264121",
+  "title": "BIDS-formatted resting-state and loudness dependence of auditory evoked potentials (LDAEP) EEG dataset from healthy women.",
+  "doi": "10.1016/j.dib.2026.112940",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Normannseth H, Andersson S, Hatlestad-Hall C.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13264121/",
+  "paragraphs": 18
+ },
+ {
+  "pmcid": "PMC13265510",
+  "title": "Domain-aware domain-class adaptation network for motor execution to motor imagery EEG classification.",
+  "doi": "10.3389/fnins.2026.1851006",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wang J, Xu G, Du C, Li Z, Li H, Chen S, Han C, Zhang S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13265510/",
+  "paragraphs": 64
+ },
+ {
+  "pmcid": "PMC13269405",
+  "title": "Bridging cognition and control through passive eye movement integration in motor imagery brain-computer interfaces.",
+  "doi": "10.3389/fnhum.2026.1849674",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "D'Aquino A, Schack T.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13269405/",
+  "paragraphs": 56
+ },
+ {
+  "pmcid": "PMC13270978",
+  "title": "EEG-based dataset explicitly targets the transitions between sitting and standing for exploring neural activation patterns in motor imagery and execution.",
+  "doi": "10.1093/gigascience/giag065",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Uengsawapak B, Kongwudhikunakorn S, Kiatthaveephong S, Polpakdee W, Chaisaen R, Chuenchit C, Manoonpong P, Bhakdisongkhram G, Wilaiprasitporn T.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13270978/",
+  "paragraphs": 58
+ },
+ {
+  "pmcid": "PMC13272298",
+  "title": "A weighted multi-scale attention-enhanced temporal convolutional network for motor imagery EEG decoding in brain-computer interfaces.",
+  "doi": "10.3389/fbioe.2026.1842610",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Song Z, Zhang X.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13272298/",
+  "paragraphs": 76
+ },
+ {
+  "pmcid": "PMC13287794",
+  "title": "Intention-Action Conflict EEG-Hand Kinematics Dataset for Unimanual Control under Congruent and Incongruent Conditions.",
+  "doi": "10.1038/s41597-026-07146-x",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Cai M, Fu R, Wang Y, Lu B, Guo S, Xu F.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13287794/",
+  "paragraphs": 44
+ },
+ {
+  "pmcid": "PMC13290899",
+  "title": "EEG-based emotion recognition using phase-space reconstruction with Poincaré sections: a study on the AMIGOS dataset.",
+  "doi": "10.3389/fnhum.2026.1660402",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Mirzaee M, Azarnoosh M, Kobravi HR.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13290899/",
+  "paragraphs": 43
+ },
+ {
+  "pmcid": "PMC13294087",
+  "title": "Transfer learning for EEG-based BCIs: a comparative evaluation and optimization of data alignment methods.",
+  "doi": "10.3389/fnsys.2026.1840121",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ahmed SG, Ambali Parambil MM, Damseh R, Bouktif S, Alnajjar F, Belkacem AN.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13294087/",
+  "paragraphs": 79
+ },
+ {
+  "pmcid": "PMC13295592",
+  "title": "Unified Temporal-Spectral-Spatial Modeling for Robust and Generalizable Motor Imagery Brain-Computer Interfaces.",
+  "doi": "10.3390/bioengineering13060612",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Muksimova S, Iskhakova N, Cho YI.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13295592/",
+  "paragraphs": 71
+ },
+ {
+  "pmcid": "PMC13296447",
+  "title": "Self-Rectifying Integrate-and-Fire Neuron and Collaborative Trim Training Framework for SNN-Based EEG Motor Imagery Classification",
+  "doi": "",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": null,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13296447/",
+  "paragraphs": 58
+ },
+ {
+  "pmcid": "PMC13297571",
+  "title": "PG-MCTFormer: A Prior-Guided Multi-Scale Convolutional Transformer for Interpretable Motor Imagery EEG Classification.",
+  "doi": "10.3390/biomimetics11060377",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yuan J, Zhang R, Zhao Y, Zhou W, Tian L, Liu G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13297571/",
+  "paragraphs": 55
+ },
+ {
+  "pmcid": "PMC13341537",
+  "title": "Closed-loop motor imagery brain-computer interface-assisted training for upper limb rehabilitation after subacute stroke: clinical and electroencephalographic outcomes from a randomized pilot trial.",
+  "doi": "10.3389/fneur.2026.1880696",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Jin W, Niu X, Liu Y, Zhu Z, Gao Z, Wang S, Meng D, Zhu X, Wang H, Wang L, Xu G, Mao Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13341537/",
+  "paragraphs": 44
+ },
+ {
+  "pmcid": "PMC13350081",
+  "title": "A dataset of EEG and ECG recordings around the onset of NREM sleep from infancy to adolescence.",
+  "doi": "10.1038/s41597-026-07356-3",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Stevenson NJ, Iyer KK, Roberts JA, Ahtola E, Lauronen L, Vanhatalo S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13350081/",
+  "paragraphs": 24
+ },
+ {
+  "pmcid": "PMC13364447",
+  "title": "A Dual-Branch Spatiotemporal Framework with Dynamic Weighted Permutation Entropy for Short-Window Motor Imagery EEG Decoding.",
+  "doi": "10.3390/s26134101",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wang J, Yang H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13364447/",
+  "paragraphs": 99
+ },
+ {
+  "pmcid": "PMC13374031",
+  "title": "Cross-subject generalization for EEG emotion recognition: a review of methods, challenges, and future trends.",
+  "doi": "10.3389/fncom.2026.1865513",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Li Z, Wu X, Hao Y, Wang L, Li X, Duo H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13374031/",
+  "paragraphs": 92
+ },
+ {
+  "pmcid": "PMC13385361",
+  "title": "Prototypical graph based deep label propagation with semantic augmentation for cross-subject and cross-session EEG emotion recognition.",
+  "doi": "10.3389/fnins.2026.1846592",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Dan Y, Zhu L, Zhou D.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13385361/",
+  "paragraphs": 147
+ },
+ {
+  "pmcid": "PMC13390764",
+  "title": "A Privacy-Preserving Markov Chain-Based Framework for Robust Motor Imagery EEG Classification in Brain-Computer Interfaces.",
+  "doi": "10.1049/htl2.70093",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Khanam T, Siuly S, Wang H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13390764/",
+  "paragraphs": 49
+ },
+ {
+  "pmcid": "PMC13401820",
+  "title": "EEG-based AI-BCI wheelchair advancement: Transformer-based learning with motor imagery for brain computer interface.",
+  "doi": "10.1093/biomethods/bpag039",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Thapa B, Paneru B, Paneru B, Poudyal KN.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13401820/",
+  "paragraphs": 69
+ },
+ {
+  "pmcid": "PMC13402445",
+  "title": "Cognitive load gating system in motor imagery BCIs: a dual-task EEG study with differential entropy-based reliability estimation.",
+  "doi": "10.3389/frai.2026.1859963",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Haridharan H, Dhanasekar G, Nageswaran S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13402445/",
+  "paragraphs": 70
+ },
+ {
+  "pmcid": "PMC13403001",
+  "title": "Mirror therapy combined with defecation motor imagery and repetitive transcranial magnetic stimulation improves post-stroke constipation: a retrospective study with EEG biomarker analysis.",
+  "doi": "10.3389/fneur.2026.1818303",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yu J, Lin J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13403001/",
+  "paragraphs": 39
+ },
+ {
+  "pmcid": "PMC13412573",
+  "title": "Motor Imagery Brain-Computer Interface (MI-BCI)-Assisted Upper Limb Neurorehabilitation for Acute Stroke During Inpatient Rehabilitation: A Prospective Feasibility Study with Economic Evaluation Protocol.",
+  "doi": "10.3390/jcm15145692",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Shankar R, Lo YT, Fong CL, Keong N, Chua KSG.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13412573/",
+  "paragraphs": 56
+ },
+ {
+  "pmcid": "PMC13427532",
+  "title": "A reproducible EEG hyperscanning dataset for triadic social decision-making during an iterated 3-player Prisoner's Dilemma.",
+  "doi": "10.1016/j.dib.2026.113064",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kim H, Jun SC, Nam CS.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13427532/",
+  "paragraphs": 55
+ },
+ {
+  "pmcid": "PMC13429416",
+  "title": "EEGDecoder-x: an explainable deep learning framework for cross-subject EEG-based detection of Alzheimer's and Creutzfeldt-Jakob disease.",
+  "doi": "10.3389/fneur.2026.1851752",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Suffian M, Mammone N, Ieracitano C, Tripodi GG, Pascarella A, Ferlazzo E, Morabito FC.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13429416/",
+  "paragraphs": 63
+ },
+ {
+  "pmcid": "PMC13429724",
+  "title": "Architecture-data matching for EEG-EMG decoding: compact deep models match classical spectral decoders on the WAY-EEG-GAL grasp-and-lift dataset.",
+  "doi": "10.3389/fnins.2026.1874302",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Pinto Neto O.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13429724/",
+  "paragraphs": 73
+ },
+ {
+  "pmcid": "PMC13453738",
+  "title": "Decoding Chinese speech across multiple neural conditions via EEG: dataset construction and interpretability driven spatial optimization.",
+  "doi": "10.3389/fpsyg.2026.1833448",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wang H, Zhang G, Xie X, Qin Y, Zheng T, Zhou C, Huang J, Tian F, Wei S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13453738/",
+  "paragraphs": 55
+ },
+ {
+  "pmcid": "PMC13458765",
+  "title": "A Multimodal fNIRS-EEG Dataset for Unilateral Limb Motor Imagery.",
+  "doi": "10.1038/s41597-026-07807-x",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Feng L, Xu B, Zhang H, Lin B, Deng Z, Tao S, Liu C, Jia S, Duan L, Jia Z.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13458765/",
+  "paragraphs": 43
+ },
+ {
+  "pmcid": "PMC13473372",
+  "title": "ICA-S&lt;sup&gt;3&lt;/sup&gt;M: switching state-space model guided automatic EEG artifact removal from independent components.",
+  "doi": "10.3389/fnins.2026.1865301",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Tou SLJ, He M, Oshiro SY, Das P, Purdon PL.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13473372/",
+  "paragraphs": 78
+ },
+ {
+  "pmcid": "PMC13493378",
+  "title": "EEG coherence signatures of sport-specific motor imagery in elite freestyle skiing aerials athletes.",
+  "doi": "10.3389/fnins.2026.1879345",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Liu J, Jiang Z, Zhou C, Wang W.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13493378/",
+  "paragraphs": 56
+ },
+ {
+  "pmcid": "PMC13497277",
+  "title": "Improved motor imagery BCI performance via task-unaware compression in the BELT Bayesian Edge-Cloud architecture.",
+  "doi": "10.1371/journal.pone.0354976",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Danayi A, Soltanian-Zadeh H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13497277/",
+  "paragraphs": 122
+ },
+ {
+  "pmcid": "PMC13511235",
+  "title": "Evaluating Validation Strategies in Motor Imagery EEG: A Full-Cohort GAF-PLV Analysis and Matched Sensitivity Study.",
+  "doi": "10.3390/brainsci16080873",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Chang W, Akbari H, Sadiq MT, Lv R, Nawaz R.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13511235/",
+  "paragraphs": 64
+ },
+ {
+  "pmcid": "PMC13517966",
+  "title": "A Comprehensive Review of Sequence and Generative Models in Motor Imagery (MI) Classification for Brain-Computer Interfaces (BCIs).",
+  "doi": "10.3390/s26165097",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Abbasi MA, Abbasi HF, Arsalan M, Khan D, Annuk A, Yu X.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13517966/",
+  "paragraphs": 103
+ },
+ {
+  "pmcid": "PMC13524925",
+  "title": "A multimodal speech-production dataset with time-aligned articulography, EEG, audio, and vocal-tract anatomy.",
+  "doi": "10.1038/s41597-026-07704-3",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Friedrichs D, Vyshnevetska V, Lancheros M, Bolt E, Dellwo V, Moran S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13524925/",
+  "paragraphs": 63
+ },
+ {
+  "pmcid": "PMC13541493",
+  "title": "Differential modulation of sensorimotor alpha rhythms by motor imagery, electrical stimulation, and mirror visual feedback following peripheral nerve reconstruction: an EEG study.",
+  "doi": "10.3389/fneur.2026.1836039",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Chen YH, Chen SH, Lin CH.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13541493/",
+  "paragraphs": 37
+ },
+ {
+  "pmcid": "PMC13567918",
+  "title": "Dataset Fragmentation, Cognitive Variability, and Reproducibility Challenges in EEG-Based Brain-Computer Interfaces: A PRISMA-Based Systematic Review.",
+  "doi": "10.3390/s26175562",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Peksa J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13567918/",
+  "paragraphs": 162
+ },
+ {
+  "pmcid": "PMC13568198",
+  "title": "KTU-MEDAFE: A Newly Developed Multimodal Dataset for Emotion Recognition Using EEG-Speech Decision-Level Fusion.",
+  "doi": "10.3390/s26175608",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yilmaz BH, Mumcu B, Ozkellekci B.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13568198/",
+  "paragraphs": 92
+ },
+ {
+  "pmcid": "PMC13568374",
+  "title": "Motor Imagery Acquisition and Classification Using a Low-Cost 8-Channel EEG System in a VR ADHD Serious Game Environment: A Case Study.",
+  "doi": "10.3390/s26175576",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Röhrling L, Breuer S, Arnberger C, Aigner C, Grechenig T, Baranyi R.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13568374/",
+  "paragraphs": 57
+ },
+ {
+  "pmcid": "PMC13568455",
+  "title": "EEG vs. Hybrid EEG-fNIRS BCI for FES Control in Healthy Subjects: A Blind Randomized Study and an Open Dataset.",
+  "doi": "10.3390/s26175617",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Mokienko O, Lukyanov E, Kim L, Isaev M, Gabuzov G, Bobrov D, Lyukmanov R, Suponeva N, Ustinova K, Bobrov P.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13568455/",
+  "paragraphs": 62
+ },
+ {
+  "pmcid": "PMC13595434",
+  "title": "Cross-variability decoding for motor imagery EEG signals: a comprehensive review.",
+  "doi": "10.3389/fnins.2026.1899645",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wang L, Zhou Y, Wang P, Ma X, Zhou S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13595434/",
+  "paragraphs": 72
+ },
+ {
+  "pmcid": "PMC13601235",
+  "title": "A dynamic multi-branch EEG decoding network for motor imagery classification with preliminary clinical validation.",
+  "doi": "10.3389/fnins.2026.1918072",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Cai J, Gao M, Li G, Zhao X, Xu C, Chen L, Xu F, Hu F.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13601235/",
+  "paragraphs": 101
+ },
+ {
+  "pmcid": "PMC13604176",
+  "title": "Multi-Domain Feature Fusion and Channel Attention in an Inception-Based Architecture for Motor Imagery EEG Decoding.",
+  "doi": "10.3390/brainsci16090910",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Liu S, Zhang G, Wu C, Li W, Zhang Y, Wei B, Ma Y, Wang H, Huang X.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13604176/",
+  "paragraphs": 80
+ },
+ {
+  "pmcid": "PMC13610994",
+  "title": "Design and Decoding of a Novel Steering Motor Imagery Paradigm for Driving Brain-Computer Interfaces.",
+  "doi": "10.3390/s26185810",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Mi P, Liu Z, Yang Y, Qin G, Chen X, He J, Li F, Yan F, Yan L.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13610994/",
+  "paragraphs": 78
+ },
+ {
+  "pmcid": "PMC13611534",
+  "title": "Task-Oriented Semantic Feature Transmission for Robust EEG Motor Imagery Decoding Under Additive White Gaussian Noise.",
+  "doi": "10.3390/s26185728",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ahmadi H, Mesin L.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13611534/",
+  "paragraphs": 92
+ },
+ {
+  "pmcid": "PMC13646087",
+  "title": "PADA: perturbation-aware differential Riemannian attention for robust motor imagery decoding.",
+  "doi": "10.3389/fnins.2026.1943934",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Li J, Sha L, Yan X, Wang C, Shi J, Qiao H, Wang C, Wei Y, Gong C.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13646087/",
+  "paragraphs": 65
+ },
+ {
+  "pmcid": "PMC13672498",
+  "title": "A sliding window and Fourier decomposition method based 1D-CNN framework for motor imagery EEG classification",
+  "doi": "",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Tejesh B, Bhaskar K, Sivaji M, Dakupati R, Ram S, Sanki P, Ramakrishnan M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13672498/",
+  "paragraphs": 59
+ },
+ {
+  "pmcid": "PMC13683666",
+  "title": "Neural oscillatory activity during guided and self-generated motor imagery: a comparative case study of a six-time World Cup skateboarder champion and an experienced recreational surfer.",
+  "doi": "10.3389/fnhum.2026.1964730",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Moscaleski LA, Moreira A.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13683666/",
+  "paragraphs": 57
+ },
+ {
+  "pmcid": "PMC13693885",
+  "title": "Decoding motor imagery EEG signals by a deep learning network integrating multiscale filtering and temporal-channel attention mechanisms.",
+  "doi": "10.1371/journal.pone.0361026",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhu Y, Shi Y, Wu J, Wei Q.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13693885/",
+  "paragraphs": 49
+ },
+ {
+  "pmcid": "PMC13702282",
+  "title": "Association Between EEG Activity and Motor Imagery Ability in Single-Joint Movements: A Pilot Study.",
+  "doi": "10.3390/brainsci16101008",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Inamoto T, Ueda M, Ueno K, Ishii R, Naito Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13702282/",
+  "paragraphs": 45
+ },
+ {
+  "pmcid": "PMC13702287",
+  "title": "EOG Artifact Removal from EEG Using a Gated WGAN with Multi-Scale and Multi-Domain Feature Extraction.",
+  "doi": "10.3390/brainsci16101124",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Xie S, Liu X, Wang X, Xie X, Tang H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13702287/",
+  "paragraphs": 56
+ },
+ {
+  "pmcid": "PMC13702724",
+  "title": "A Complementary Dual-Branch Receptive Field Network for Cross-Channel-Density Motor Imagery EEG Decoding.",
+  "doi": "10.3390/biomimetics11100690",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhu M, Li K, Zhu J, Chen Y, Cao H, Xiao J, Rao Z.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13702724/",
+  "paragraphs": 51
+ },
+ {
+  "pmcid": "PMC13702759",
+  "title": "STDR-Net: A Spatio-Temporal Dependency Refinement Network for Motor Imagery EEG Decoding.",
+  "doi": "10.3390/brainsci16101051",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhao W, Dai J, Pan Y, Xiao S, Xie T, Li Y, Yu Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13702759/",
+  "paragraphs": 45
+ },
+ {
+  "pmcid": "PMC13713322",
+  "title": "Style transfer mapping with ensemble learning for cross-subject EEG-based neuropsychiatric disease recognition.",
+  "doi": "10.3389/fphys.2026.1947840",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ding X, Guo Y, Ge S, Yang S, Su J, Xu M, Wang X, Chang H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13713322/",
+  "paragraphs": 67
+ },
+ {
+  "pmcid": "PMC13735544",
+  "title": "CEP-MI: a novel cue-execution dual-stage motor imagery paradigm with PGCANet decoding architecture.",
+  "doi": "10.3389/fnhum.2026.1908608",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Li J, Yu P, Qiao H, Zheng Z, Wang C, Weng Z, Gong C.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13735544/",
+  "paragraphs": 54
+ },
+ {
+  "pmcid": "PMC13754650",
+  "title": "A unified fixed-wavelet transformer decodes eight EEG classes across motor imagery, P300, and SSVEP paradigms.",
+  "doi": "10.3389/fnhum.2026.1973838",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Choi WS, Yeom HG.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13754650/",
+  "paragraphs": 58
+ },
+ {
+  "pmcid": "PMC13759786",
+  "title": "Cross-subject EEG driving fatigue detection: early personal spectral reference and causal long-sequence residual encoding.",
+  "doi": "10.3389/fnins.2026.1997832",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Gao S, Lv L.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13759786/",
+  "paragraphs": 83
+ },
+ {
+  "pmcid": "PMC13771241",
+  "title": "Evidence for decoder-label-regime-dependent effects of complementary leaky integrate-and-fire temporal-state decoding in motor-imagery EEG.",
+  "doi": "10.3389/fnins.2026.1966366",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Sha Y, Xu J, An F, Kong X, Zhang D.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13771241/",
+  "paragraphs": 76
+ },
+ {
+  "pmcid": "PMC13794353",
+  "title": "Preprocessing and feature extraction co-optimization for low-power EEG-based neurodegenerative disease detection: a benchmark on STM32 embedded platforms.",
+  "doi": "10.1186/s12883-026-05315-4",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Fatimazahra J, Abdelati R, Widad J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13794353/",
+  "paragraphs": 77
+ },
+ {
+  "pmcid": "PMC13796520",
+  "title": "Cross-subject EEG emotion recognition network based on moment channel attention.",
+  "doi": "10.3389/fpsyt.2026.1992929",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yang S, Han M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13796520/",
+  "paragraphs": 71
+ },
+ {
+  "pmcid": "PMC13799345",
+  "title": "Cross-Subject Generalization and Few-Calibration Learning for Fine Motor Imagery BCIs: Evidence Boundaries, Evaluation Recommendations, and a Research Agenda.",
+  "doi": "10.3390/bioengineering13111390",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhang Y, Wang D, Chen J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13799345/",
+  "paragraphs": 148
+ },
+ {
+  "pmcid": "PMC13807303",
+  "title": "Physiology-Guided Spiking Neural Networks for EEG Motor-Imagery Recognition.",
+  "doi": "10.3390/s26227259",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Sun J, Wu X, Zheng Y, Wu Y, Zhang A, Gao Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807303/",
+  "paragraphs": 104
+ },
+ {
+  "pmcid": "PMC13807533",
+  "title": "Motor Imagery Decoding with Common Spatial Filters and Compact CNNs: A Controlled Study of Hybrid CSP-FBCSP.",
+  "doi": "10.3390/s26227280",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Alidostdargah F, Abolghasemi V.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807533/",
+  "paragraphs": 98
+ },
+ {
+  "pmcid": "PMC13814908",
+  "title": "A large dataset of human EEG responses to short naturalistic videos for studying dynamic audio-visual event processing.",
+  "doi": "10.1038/s41597-026-08751-6",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Gifford AT, Oyarzo P, Zonneveld AW, Sartzetaki C, Groen IIA, Cichy RM.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13814908/",
+  "paragraphs": 46
+ },
+ {
+  "pmcid": "PMC13861097",
+  "title": "An EEG Dataset of Overt and Covert Speech Recorded with Tripolar Concentric Ring Electrodes.",
+  "doi": "10.3390/s26237497",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Memon PQ, Memon S, Besio W, Anderson CW.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13861097/",
+  "paragraphs": 42
+ },
+ {
+  "pmcid": "PMC13861541",
+  "title": "EEG Classification of Visually Cued Archery Motor Imagery Stages.",
+  "doi": "10.3390/s26237414",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yu H, Yao H, Cai Y, Xu X.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13861541/",
+  "paragraphs": 84
+ },
+ {
+  "pmcid": "PMC13861883",
+  "title": "Cortical, Muscular, and Kinematic Signatures of Healthy Aging During Visuomotor Wrist Pointing: A Secondary Analysis of an Open EEG-EMG-Kinematics Dataset.",
+  "doi": "10.3390/s26237466",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Akçay S, Dinç Yavaş A.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13861883/",
+  "paragraphs": 55
+ },
+ {
+  "pmcid": "PMC13862153",
+  "title": "Unsupervised Outlier Detection for Low-Cost EEG Signals: A Fault-Injection Benchmark of Broadband Statistics, Density-Based Detectors and Dimensionality Reduction.",
+  "doi": "10.3390/s26237664",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Martinez-Perez S, Jiménez E, Avila-Pereira HJ.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862153/",
+  "paragraphs": 46
+ },
+ {
+  "pmcid": "PMC13864492",
+  "title": "Clinical transportability of motor-imagery EEG in knee pain: external pretraining and patient-specific calibration.",
+  "doi": "10.3389/fmolb.2026.2034600",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Chen Q, Tang Z, Wang J, Zang F, Wang H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13864492/",
+  "paragraphs": 50
+ },
+ {
+  "pmcid": "PMC13889298",
+  "title": "Quantifying the impact of mixed reality on EEG signal quality and motor imagery decoding in portable brain-computer interfaces.",
+  "doi": "10.1016/j.ynirp.2026.100442",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Bouallagui H, Chniter H, Ghaffari F, Romain O.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13889298/",
+  "paragraphs": 50
+ },
+ {
+  "pmcid": "PMC13896529",
+  "title": "Additive spatiotemporal-spectral deep learning for cross-subject EEG decoding of poststroke gait tasks with exploratory analysis of age-related performance.",
+  "doi": "10.3389/fmed.2026.2014713",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Huang Y, Guo Z, Liu F, Wang G, Xiao N.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13896529/",
+  "paragraphs": 54
+ },
+ {
+  "pmcid": "PMC13916004",
+  "title": "Domain adaptation for EEG-based emotion recognition: a survey.",
+  "doi": "10.3389/fnins.2026.1977018",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Bai M, Wang M, Xiao Y, Zhang Y, Zhao G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13916004/",
+  "paragraphs": 108
+ },
+ {
+  "pmcid": "PMC2676319",
+  "title": "Discrimination of motor imagery-induced EEG patterns in patients with complete spinal cord injury.",
+  "doi": "10.1155/2009/104180",
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "authors": "Pfurtscheller G, Linortner P, Winkler R, Korisek G, Müller-Putz G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2676319/",
+  "paragraphs": 19
+ },
+ {
+  "pmcid": "PMC3017056",
+  "title": "Applying a brain-computer interface to support motor imagery practice in people with stroke for upper limb recovery: a feasibility study.",
+  "doi": "10.1186/1743-0003-7-60",
+  "license": "http://creativecommons.org/licenses/by/2.0</url>),",
+  "authors": "Prasad G, Herman P, Coyle D, McDonough S, Crosbie J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3017056/",
+  "paragraphs": 50
+ },
+ {
+  "pmcid": "PMC3175453",
+  "title": "Automatic classification of artifactual ICA-components for artifact removal in EEG signals.",
+  "doi": "10.1186/1744-9081-7-30",
+  "license": "http://creativecommons.org/licenses/by/2.0",
+  "authors": "Winkler I, Haufe S, Tangermann M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3175453/",
+  "paragraphs": 83
+ },
+ {
+  "pmcid": "PMC3202533",
+  "title": "Continuous three-dimensional control of a virtual helicopter using a motor imagery based brain-computer interface.",
+  "doi": "10.1371/journal.pone.0026322",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Doud AJ, Lucas JP, Pisansky MT, He B.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3202533/",
+  "paragraphs": 40
+ },
+ {
+  "pmcid": "PMC3362620",
+  "title": "Translation of EEG spatial filters from resting to motor imagery using independent component analysis.",
+  "doi": "10.1371/journal.pone.0037665",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wang Y, Wang YT, Jung TP.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3362620/",
+  "paragraphs": 39
+ },
+ {
+  "pmcid": "PMC3437214",
+  "title": "The correlation between motor impairments and event-related desynchronization during motor imagery in ALS patients.",
+  "doi": "10.1186/1471-2202-13-66",
+  "license": "http://creativecommons.org/licenses/by/2.0",
+  "authors": "Kasahara T, Terasaki K, Ogawa Y, Ushiba J, Aramaki H, Masakado Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3437214/",
+  "paragraphs": 50
+ },
+ {
+  "pmcid": "PMC3488562",
+  "title": "Weighted phase lag index stability as an artifact resistant measure to detect cognitive EEG activity during locomotion.",
+  "doi": "10.1186/1743-0003-9-47",
+  "license": "http://creativecommons.org/licenses/by/2.0",
+  "authors": "Lau TM, Gwin JT, McDowell KG, Ferris DP.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3488562/",
+  "paragraphs": 36
+ },
+ {
+  "pmcid": "PMC3674333",
+  "title": "Je pense donc je fais: transcranial direct current stimulation modulates brain oscillations associated with motor imagery and movement observation.",
+  "doi": "10.3389/fnhum.2013.00256",
+  "license": "http://creativecommons.org/licenses/by/3.0/",
+  "authors": "Lapenta OM, Minati L, Fregni F, Boggio PS.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3674333/",
+  "paragraphs": 33
+ },
+ {
+  "pmcid": "PMC3726939",
+  "title": "Brisk heart rate and EEG changes during execution and withholding of cue-paced foot motor imagery.",
+  "doi": "10.3389/fnhum.2013.00379",
+  "license": "http://creativecommons.org/licenses/by/3.0/",
+  "authors": "Pfurtscheller G, Solis-Escalante T, Barry RJ, Klobassa DS, Neuper C, Müller-Putz GR.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3726939/",
+  "paragraphs": 34
+ },
+ {
+  "pmcid": "PMC3728758",
+  "title": "Wavelet-based artifact identification and separation technique for EEG signals during galvanic vestibular stimulation.",
+  "doi": "10.1155/2013/167069",
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "authors": "Adib M, Cretu E.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3728758/",
+  "paragraphs": 58
+ },
+ {
+  "pmcid": "PMC3839976",
+  "title": "Comparison of EEG-features and classification methods for motor imagery in patients with disorders of consciousness.",
+  "doi": "10.1371/journal.pone.0080479",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Höller Y, Bergmann J, Thomschewski A, Kronbichler M, Höller P, Crone JS, Schmid EV, Butz K, Butz K, Nardone R, Trinka E.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3839976/",
+  "paragraphs": 75
+ },
+ {
+  "pmcid": "PMC3840732",
+  "title": "FACET - a \"Flexible Artifact Correction and Evaluation Toolbox\" for concurrently recorded EEG/fMRI data.",
+  "doi": "10.1186/1471-2202-14-138",
+  "license": "http://creativecommons.org/licenses/by/2.0",
+  "authors": "Glaser J, Beisteiner R, Bauer H, Fischmeister FP.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3840732/",
+  "paragraphs": 107
+ },
+ {
+  "pmcid": "PMC3853015",
+  "title": "EEG feature comparison and classification of simple and compound limb motor imagery.",
+  "doi": "10.1186/1743-0003-10-106",
+  "license": "http://creativecommons.org/licenses/by/2.0",
+  "authors": "Yi W, Qiu S, Qi H, Zhang L, Wan B, Ming D.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3853015/",
+  "paragraphs": 46
+ },
+ {
+  "pmcid": "PMC3871096",
+  "title": "EOG artifact correction from EEG recording using stationary subspace analysis and empirical mode decomposition.",
+  "doi": "10.3390/s131114839",
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "authors": "Zeng H, Song A, Yan R, Yan R, Qin H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3871096/",
+  "paragraphs": 35
+ },
+ {
+  "pmcid": "PMC3914441",
+  "title": "Removal of EOG artifacts from EEG recordings using stationary subspace analysis.",
+  "doi": "10.1155/2014/259121",
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "authors": "Zeng H, Song A.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3914441/",
+  "paragraphs": 32
+ },
+ {
+  "pmcid": "PMC4114198",
+  "title": "Removing ballistocardiogram (BCG) artifact from full-scalp EEG acquired inside the MR scanner with Orthogonal Matching Pursuit (OMP).",
+  "doi": "10.3389/fnins.2014.00218",
+  "license": "http://creativecommons.org/licenses/by/3.0/",
+  "authors": "Xia H, Ruan D, Cohen MS.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4114198/",
+  "paragraphs": 47
+ },
+ {
+  "pmcid": "PMC4146550",
+  "title": "Motor imagery for severely motor-impaired patients: evidence for brain-computer interfacing as superior control solution.",
+  "doi": "10.1371/journal.pone.0104854",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Höhne J, Holz E, Staiger-Sälzer P, Müller KR, Kübler A, Tangermann M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4146550/",
+  "paragraphs": 50
+ },
+ {
+  "pmcid": "PMC4239950",
+  "title": "A preliminary study of muscular artifact cancellation in single-channel EEG.",
+  "doi": "10.3390/s141018370",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Chen X, Liu A, Peng H, Ward RK.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239950/",
+  "paragraphs": 45
+ },
+ {
+  "pmcid": "PMC4260914",
+  "title": "Evaluation of EEG oscillatory patterns and cognitive process during simple and compound limb motor imagery.",
+  "doi": "10.1371/journal.pone.0114853",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yi W, Qiu S, Wang K, Qi H, Zhang L, Zhou P, He F, Ming D.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4260914/",
+  "paragraphs": 31
+ },
+ {
+  "pmcid": "PMC4542583",
+  "title": "3D visualization of movements can amplify motor cortex activation during subsequent motor imagery.",
+  "doi": "10.3389/fnhum.2015.00463",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Sollfrank T, Hart D, Goodsell R, Foster J, Tan T.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4542583/",
+  "paragraphs": 15
+ },
+ {
+  "pmcid": "PMC4570302",
+  "title": "Towards Semi-Automatic Artifact Rejection for the Improvement of Alzheimer's Disease Screening from EEG Signals.",
+  "doi": "10.3390/s150817963",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Solé-Casals J, Vialatte FB.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4570302/",
+  "paragraphs": 30
+ },
+ {
+  "pmcid": "PMC4664645",
+  "title": "Independent Component Analysis of Gait-Related Movement Artifact Recorded using EEG Electrodes during Treadmill Walking.",
+  "doi": "10.3389/fnhum.2015.00639",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Snyder KL, Kline JE, Huang HJ, Ferris DP.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4664645/",
+  "paragraphs": 36
+ },
+ {
+  "pmcid": "PMC4710850",
+  "title": "Negligible Motion Artifacts in Scalp Electroencephalography (EEG) During Treadmill Walking.",
+  "doi": "10.3389/fnhum.2015.00708",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Nathan K, Contreras-Vidal JL.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4710850/",
+  "paragraphs": 31
+ },
+ {
+  "pmcid": "PMC4731999",
+  "title": "EEG oscillatory patterns and classification of sequential compound limb motor imagery.",
+  "doi": "10.1186/s12984-016-0119-8",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yi W, Qiu S, Wang K, Qi H, He F, Zhou P, Zhang L, Ming D.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4731999/",
+  "paragraphs": 37
+ },
+ {
+  "pmcid": "PMC4754632",
+  "title": "Phantom limb perception interferes with motor imagery after unilateral upper-limb amputation.",
+  "doi": "10.1038/srep21100",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Lyu Y, Guo X, Bekrater-Bodmann R, Flor H, Tong S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4754632/",
+  "paragraphs": 25
+ },
+ {
+  "pmcid": "PMC4801617",
+  "title": "Hybrid EEG--Eye Tracker: Automatic Identification and Removal of Eye Movement and Blink Artifacts from Electroencephalographic Signal.",
+  "doi": "10.3390/s16020241",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Mannan MM, Kim S, Jeong MY, Kamran MA.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4801617/",
+  "paragraphs": 48
+ },
+ {
+  "pmcid": "PMC4823701",
+  "title": "Quantifying the role of motor imagery in brain-machine interfaces.",
+  "doi": "10.1038/srep24076",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Marchesotti S, Bassolino M, Serino A, Bleuler H, Blanke O.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4823701/",
+  "paragraphs": 52
+ },
+ {
+  "pmcid": "PMC4904086",
+  "title": "Classification of Motor Imagery EEG Signals with Support Vector Machines and Particle Swarm Optimization.",
+  "doi": "10.1155/2016/4941235",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ma Y, Ding X, She Q, Luo Z, Potter T, Zhang Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4904086/",
+  "paragraphs": 39
+ },
+ {
+  "pmcid": "PMC4972935",
+  "title": "Comparing the Performance of Popular MEG/EEG Artifact Correction Methods in an Evoked-Response Study.",
+  "doi": "10.1155/2016/7489108",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Haumann NT, Parkkonen L, Kliuchko M, Vuust P, Brattico E.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4972935/",
+  "paragraphs": 28
+ },
+ {
+  "pmcid": "PMC4977849",
+  "title": "Motor priming in virtual reality can augment motor-imagery training efficacy in restorative brain-computer interaction: a within-subject analysis.",
+  "doi": "10.1186/s12984-016-0173-2",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Vourvopoulos A, Bermúdez I Badia S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4977849/",
+  "paragraphs": 38
+ },
+ {
+  "pmcid": "PMC5066028",
+  "title": "Motor Imagery Classification Using Mu and Beta Rhythms of EEG with Strong Uncorrelating Transform Based Complex Common Spatial Patterns.",
+  "doi": "10.1155/2016/1489692",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kim Y, Ryu J, Kim KK, Took CC, Mandic DP, Park C.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5066028/",
+  "paragraphs": 41
+ },
+ {
+  "pmcid": "PMC5282461",
+  "title": "A Removal of Eye Movement and Blink Artifacts from EEG Data Using Morphological Component Analysis.",
+  "doi": "10.1155/2017/1861645",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Singh B, Singh B, Wagatsuma H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5282461/",
+  "paragraphs": 35
+ },
+ {
+  "pmcid": "PMC5340035",
+  "title": "Experience-dependent modulation of alpha and beta during action observation and motor imagery.",
+  "doi": "10.1186/s12868-017-0349-0",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Di Nota PM, Chartrand JM, Levkov GR, Montefusco-Siegmund R, DeSouza JFX.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5340035/",
+  "paragraphs": 34
+ },
+ {
+  "pmcid": "PMC5385370",
+  "title": "Cross-Subject EEG Feature Selection for Emotion Recognition Using Transfer Recursive Feature Elimination.",
+  "doi": "10.3389/fnbot.2017.00019",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yin Z, Wang Y, Liu L, Zhang W, Zhang J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5385370/",
+  "paragraphs": 44
+ },
+ {
+  "pmcid": "PMC5387846",
+  "title": "Motor Imagery Impairment in Postacute Stroke Patients.",
+  "doi": "10.1155/2017/4653256",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Braun N, Kranczioch C, Liepert J, Dettmers C, Zich C, Büsching I, Debener S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5387846/",
+  "paragraphs": 40
+ },
+ {
+  "pmcid": "PMC5397479",
+  "title": "Unimodal Versus Bimodal EEG-fMRI Neurofeedback of a Motor Imagery Task.",
+  "doi": "10.3389/fnhum.2017.00193",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Perronnet L, Lécuyer A, Mano M, Bannier E, Lotte F, Clerc M, Barillot C.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5397479/",
+  "paragraphs": 42
+ },
+ {
+  "pmcid": "PMC5399961",
+  "title": "AR2, a novel automatic muscle artifact reduction software method for ictal EEG interpretation: Validation and comparison of performance with commercially available software.",
+  "doi": "10.12688/f1000research.10569.2",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Weiss SA, Asadi-Pooya AA, Vangala S, Moy S, Wyeth DH, Orosz I, Gibbs M, Schrader L, Lerner J, Cheng CK, Chang E, Rajaraman R, Keselman I, Churchman P, Bower-Baca C, Numis AL, Ho MG, Rao L, Bhat A, Suski J, Asadollahi M, Ambrose T, Fernandez A, Nei M, Skidmore C, Mintzer S, Eliashiv DS, Mathern GW, Nuwer MR, Sperling M, Engel J, Stern JM.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5399961/",
+  "paragraphs": 25
+ },
+ {
+  "pmcid": "PMC5405125",
+  "title": "A Channel Rejection Method for Attenuating Motion-Related Artifacts in EEG Recordings during Walking.",
+  "doi": "10.3389/fnins.2017.00225",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Oliveira AS, Schlink BR, Hairston WD, König P, Ferris DP.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5405125/",
+  "paragraphs": 49
+ },
+ {
+  "pmcid": "PMC5418541",
+  "title": "Complete Locked-in and Locked-in Patients: Command Following Assessment and Communication with Vibro-Tactile P300 and Motor Imagery Brain-Computer Interface Tools.",
+  "doi": "10.3389/fnins.2017.00251",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Guger C, Spataro R, Allison BZ, Heilinger A, Ortner R, Cho W, La Bella V.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5418541/",
+  "paragraphs": 42
+ },
+ {
+  "pmcid": "PMC5469537",
+  "title": "A Fast, Efficient Domain Adaptation Technique for Cross-Domain Electroencephalography(EEG)-Based Emotion Recognition.",
+  "doi": "10.3390/s17051014",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Chai X, Wang Q, Zhao Y, Li Y, Liu D, Liu X, Bai O.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5469537/",
+  "paragraphs": 57
+ },
+ {
+  "pmcid": "PMC5472725",
+  "title": "Inter-Rater Reliability of Preprocessing EEG Data: Impact of Subjective Artifact Removal on Associative Memory Task ERP Results.",
+  "doi": "10.3389/fnins.2017.00322",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Shirk SD, McLaren DG, Bloomfield JS, Powers A, Duffy A, Mitchell MB, Ezzati A, Ally BA, Atri A.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5472725/",
+  "paragraphs": 23
+ },
+ {
+  "pmcid": "PMC5486154",
+  "title": "Improving EEG-Based Emotion Classification Using Conditional Transfer Learning.",
+  "doi": "10.3389/fnhum.2017.00334",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Lin YP, Jung TP.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5486154/",
+  "paragraphs": 28
+ },
+ {
+  "pmcid": "PMC5492863",
+  "title": "Automatic Artifact Removal in EEG of Normal and Demented Individuals Using ICA-WT during Working Memory Tasks.",
+  "doi": "10.3390/s17061326",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Al-Qazzaz NK, Hamid Bin Mohd Ali S, Ahmad SA, Islam MS, Escudero J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5492863/",
+  "paragraphs": 70
+ },
+ {
+  "pmcid": "PMC5493744",
+  "title": "EEG datasets for motor imagery brain-computer interface.",
+  "doi": "10.1093/gigascience/gix034",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Cho H, Ahn M, Ahn S, Kwon M, Jun SC.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5493744/",
+  "paragraphs": 18
+ },
+ {
+  "pmcid": "PMC5517482",
+  "title": "Post-stroke Rehabilitation Training with a Motor-Imagery-Based Brain-Computer Interface (BCI)-Controlled Hand Exoskeleton: A Randomized Controlled Multicenter Trial.",
+  "doi": "10.3389/fnins.2017.00400",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Frolov AA, Mokienko O, Lyukmanov R, Biryukova E, Kotov S, Turbina L, Nadareyshvily G, Bushkova Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5517482/",
+  "paragraphs": 64
+ },
+ {
+  "pmcid": "PMC5553928",
+  "title": "Physiological artifacts in scalp EEG and ear-EEG.",
+  "doi": "10.1186/s12938-017-0391-2",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kappel SL, Looney D, Mandic DP, Kidmose P.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5553928/",
+  "paragraphs": 45
+ },
+ {
+  "pmcid": "PMC5651166",
+  "title": "Gaussian Elimination-Based Novel Canonical Correlation Analysis Method for EEG Motion Artifact Removal.",
+  "doi": "10.1155/2017/9674712",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Roy V, Shukla S, Shukla PK, Rawat P.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5651166/",
+  "paragraphs": 49
+ },
+ {
+  "pmcid": "PMC5725434",
+  "title": "Anodal Transcranial Direct Current Stimulation Increases Bilateral Directed Brain Connectivity during Motor-Imagery Based Brain-Computer Interface Control.",
+  "doi": "10.3389/fnins.2017.00691",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Baxter BS, Edelman BJ, Sohrabpour A, He B.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5725434/",
+  "paragraphs": 50
+ },
+ {
+  "pmcid": "PMC5733067",
+  "title": "EEG Spectral Generators Involved in Motor Imagery: A swLORETA Study.",
+  "doi": "10.3389/fpsyg.2017.02133",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Cebolla AM, Palmero-Soler E, Leroy A, Cheron G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5733067/",
+  "paragraphs": 31
+ },
+ {
+  "pmcid": "PMC5751568",
+  "title": "An improved discriminative filter bank selection approach for motor imagery EEG signal classification using mutual information.",
+  "doi": "10.1186/s12859-017-1964-6",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kumar S, Sharma A, Tsunoda T.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5751568/",
+  "paragraphs": 35
+ },
+ {
+  "pmcid": "PMC5764263",
+  "title": "Changes in network connectivity during motor imagery and execution.",
+  "doi": "10.1371/journal.pone.0190715",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kim YK, Park E, Lee A, Im CH, Kim YH.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5764263/",
+  "paragraphs": 27
+ },
+ {
+  "pmcid": "PMC5772120",
+  "title": "Online Reduction of Artifacts in EEG of Simultaneous EEG-fMRI Using Reference Layer Adaptive Filtering (RLAF).",
+  "doi": "10.1007/s10548-017-0606-7",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Steyrl D, Krausz G, Koschutnig K, Edlinger G, Müller-Putz GR.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5772120/",
+  "paragraphs": 63
+ },
+ {
+  "pmcid": "PMC5810421",
+  "title": "Simultaneous acquisition of EEG and NIRS during cognitive tasks for an open access dataset.",
+  "doi": "10.1038/sdata.2018.3",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Shin J, von Lühmann A, Kim DW, Mehnert J, Hwang HJ, Müller KR.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5810421/",
+  "paragraphs": 40
+ },
+ {
+  "pmcid": "PMC5816921",
+  "title": "Clustering-Constrained ICA for Ballistocardiogram Artifacts Removal in Simultaneous EEG-fMRI.",
+  "doi": "10.3389/fnins.2018.00059",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wang K, Li W, Dong L, Zou L, Wang C.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5816921/",
+  "paragraphs": 53
+ },
+ {
+  "pmcid": "PMC5826009",
+  "title": "A new ICA-based fingerprint method for the automatic removal of physiological artifacts from EEG recordings.",
+  "doi": "10.7717/peerj.4380",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Tamburro G, Fiedler P, Stone D, Haueisen J, Comani S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5826009/",
+  "paragraphs": 81
+ },
+ {
+  "pmcid": "PMC5829061",
+  "title": "A Ternary Hybrid EEG-NIRS Brain-Computer Interface for the Classification of Brain Activation Patterns during Mental Arithmetic, Motor Imagery, and Idle State.",
+  "doi": "10.3389/fninf.2018.00005",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Shin J, Kwon J, Im CH.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5829061/",
+  "paragraphs": 21
+ },
+ {
+  "pmcid": "PMC5867345",
+  "title": "Exploring EEG Features in Cross-Subject Emotion Recognition.",
+  "doi": "10.3389/fnins.2018.00162",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Li X, Song D, Zhang P, Zhang Y, Hou Y, Hu B.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5867345/",
+  "paragraphs": 43
+ },
+ {
+  "pmcid": "PMC5871683",
+  "title": "Automatic Removal of Physiological Artifacts in EEG: The Optimized Fingerprint Method for Sports Science Applications.",
+  "doi": "10.3389/fnhum.2018.00096",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Stone DB, Tamburro G, Fiedler P, Haueisen J, Comani S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5871683/",
+  "paragraphs": 75
+ },
+ {
+  "pmcid": "PMC5893498",
+  "title": "Removal of muscular artifacts in EEG signals: a comparison of linear decomposition methods.",
+  "doi": "10.1007/s40708-017-0074-6",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Frølich L, Dowding I.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5893498/",
+  "paragraphs": 45
+ },
+ {
+  "pmcid": "PMC5995381",
+  "title": "Time-varying MVAR algorithms for directed connectivity analysis: Critical comparison in simulations and benchmark EEG data.",
+  "doi": "10.1371/journal.pone.0198846",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Pagnotta MF, Plomp G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5995381/",
+  "paragraphs": 76
+ },
+ {
+  "pmcid": "PMC5995808",
+  "title": "Adaptive optimal basis set for BCG artifact removal in simultaneous EEG-fMRI.",
+  "doi": "10.1038/s41598-018-27187-6",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Marino M, Liu Q, Koudelka V, Porcaro C, Hlinka J, Wenderoth N, Mantini D.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5995808/",
+  "paragraphs": 28
+ },
+ {
+  "pmcid": "PMC6063435",
+  "title": "A quantitative physical model of the TMS-induced discharge artifacts in EEG.",
+  "doi": "10.1371/journal.pcbi.1006177",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Freche D, Naim-Feil J, Peled A, Levit-Binnun N, Moses E.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6063435/",
+  "paragraphs": 125
+ },
+ {
+  "pmcid": "PMC6079198",
+  "title": "Subjective Vividness of Kinesthetic Motor Imagery Is Associated With the Similarity in Magnitude of Sensorimotor Event-Related Desynchronization Between Motor Execution and Motor Imagery.",
+  "doi": "10.3389/fnhum.2018.00295",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Toriyama H, Ushiba J, Ushiyama J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6079198/",
+  "paragraphs": 34
+ },
+ {
+  "pmcid": "PMC6092991",
+  "title": "Decoding Motor Imagery through Common Spatial Pattern Filters at the EEG Source Space.",
+  "doi": "10.1155/2018/7957408",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Xygonakis I, Athanasiou A, Pandria N, Kugiumtzis D, Bamidis PD.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6092991/",
+  "paragraphs": 30
+ },
+ {
+  "pmcid": "PMC6162908",
+  "title": "Exploring spatial-frequency-sequential relationships for motor imagery classification with recurrent neural network.",
+  "doi": "10.1186/s12859-018-2365-1",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Luo TJ, Zhou CL, Chao F.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6162908/",
+  "paragraphs": 50
+ },
+ {
+  "pmcid": "PMC6190745",
+  "title": "A large electroencephalographic motor imagery dataset for electroencephalographic brain computer interfaces.",
+  "doi": "10.1038/sdata.2018.211",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kaya M, Binli MK, Ozbay E, Yanar H, Mishchenko Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6190745/",
+  "paragraphs": 51
+ },
+ {
+  "pmcid": "PMC6209646",
+  "title": "Frequency Specific Cortical Dynamics During Motor Imagery Are Influenced by Prior Physical Activity.",
+  "doi": "10.3389/fpsyg.2018.01976",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wriessnegger SC, Brunner C, Müller-Putz GR.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6209646/",
+  "paragraphs": 32
+ },
+ {
+  "pmcid": "PMC6232268",
+  "title": "Most Popular Signal Processing Methods in Motor-Imagery BCI: A Review and Meta-Analysis.",
+  "doi": "10.3389/fninf.2018.00078",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wierzgała P, Zapała D, Wojcik GM, Masiak J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6232268/",
+  "paragraphs": 23
+ },
+ {
+  "pmcid": "PMC6327148",
+  "title": "Cross-subject network investigation of the EEG microstructure: A sleep spindles study.",
+  "doi": "10.1016/j.jneumeth.2018.11.001",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Sakellariou DF, Koutroumanidis M, Richardson MP, Kostopoulos GK.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6327148/",
+  "paragraphs": 54
+ },
+ {
+  "pmcid": "PMC6338892",
+  "title": "Validating Deep Neural Networks for Online Decoding of Motor Imagery Movements from EEG Signals.",
+  "doi": "10.3390/s19010210",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Tayeb Z, Fedjaev J, Ghaboosi N, Richter C, Everding L, Qu X, Wu Y, Cheng G, Conradt J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6338892/",
+  "paragraphs": 33
+ },
+ {
+  "pmcid": "PMC6338981",
+  "title": "Removal of Gross Artifacts of Transcranial Alternating Current Stimulation in Simultaneous EEG Monitoring.",
+  "doi": "10.3390/s19010190",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kohli S, Casson AJ.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6338981/",
+  "paragraphs": 60
+ },
+ {
+  "pmcid": "PMC6360593",
+  "title": "Motor Imagery EEG Classification Based on Decision Tree Framework and Riemannian Geometry.",
+  "doi": "10.1155/2019/5627156",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Guan S, Zhao K, Yang S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6360593/",
+  "paragraphs": 55
+ },
+ {
+  "pmcid": "PMC6371893",
+  "title": "A mind-brain-body dataset of MRI, EEG, cognition, emotion, and peripheral physiology in young and old adults.",
+  "doi": "10.1038/sdata.2018.308",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Babayan A, Erbey M, Kumral D, Reinelt JD, Reiter AMF, Röbbig J, Schaare HL, Uhlig M, Anwander A, Bazin PL, Horstmann A, Lampe L, Nikulin VV, Okon-Singer H, Preusser S, Pampel A, Rohr CS, Sacher J, Thöne-Otto A, Trapp S, Nierhaus T, Altmann D, Arelin K, Blöchl M, Bongartz E, Breig P, Cesnaite E, Chen S, Cozatl R, Czerwonatis S, Dambrauskaite G, Dreyer M, Enders J, Engelhardt M, Fischer MM, Forschack N, Golchert J, Golz L, Guran CA, Hedrich S, Hentschel N, Hoffmann DI, Huntenburg JM, Jost R, Kosatschek A, Kunzendorf S, Lammers H, Lauckner ME, Mahjoory K, Kanaan AS, Mendes N, Menger R, Morino E, Näthe K, Neubauer J, Noyan H, Oligschläger S, Panczyszyn-Trzewik P, Poehlchen D, Putzke N, Roski S, Schaller MC, Schieferbein A, Schlaak B, Schmidt R, Gorgolewski KJ, Schmidt HM, Schrimpf A, Stasch S, Voss M, Wiedemann A, Margulies DS, Gaebler M, Villringer A.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6371893/",
+  "paragraphs": 105
+ },
+ {
+  "pmcid": "PMC6387048",
+  "title": "An Unsupervised Multichannel Artifact Detection Method for Sleep EEG Based on Riemannian Geometry.",
+  "doi": "10.3390/s19030602",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Saifutdinova E, Congedo M, Dudysova D, Lhotska L, Koprivova J, Gerla V.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6387048/",
+  "paragraphs": 31
+ },
+ {
+  "pmcid": "PMC6387242",
+  "title": "EEG Classification of Motor Imagery Using a Novel Deep Learning Framework.",
+  "doi": "10.3390/s19030551",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Dai M, Zheng D, Na R, Wang S, Zhang S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6387242/",
+  "paragraphs": 45
+ },
+ {
+  "pmcid": "PMC6400100",
+  "title": "A dataset of neonatal EEG recordings with seizure annotations.",
+  "doi": "10.1038/sdata.2019.39",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Stevenson NJ, Tapani K, Lauronen L, Vanhatalo S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6400100/",
+  "paragraphs": 29
+ },
+ {
+  "pmcid": "PMC6427454",
+  "title": "Removal of Artifacts from EEG Signals: A Review.",
+  "doi": "10.3390/s19050987",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Jiang X, Bian GB, Tian Z.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6427454/",
+  "paragraphs": 39
+ },
+ {
+  "pmcid": "PMC6459786",
+  "title": "Intracerebral EEG Artifact Identification Using Convolutional Neural Networks.",
+  "doi": "10.1007/s12021-018-9397-6",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Nejedly P, Cimbalnik J, Klimes P, Plesinger F, Halamek J, Kremen V, Viscor I, Brinkmann BH, Pail M, Brazdil M, Worrell G, Jurak P.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6459786/",
+  "paragraphs": 23
+ },
+ {
+  "pmcid": "PMC6471241",
+  "title": "EEG-Based Brain-Computer Interfaces Using Motor-Imagery: Techniques and Challenges.",
+  "doi": "10.3390/s19061423",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Padfield N, Zabalza J, Zhao H, Masero V, Ren J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6471241/",
+  "paragraphs": 117
+ },
+ {
+  "pmcid": "PMC6535844",
+  "title": "An Optimized Channel Selection Method Based on Multifrequency CSP-Rank for Motor Imagery-Based BCI System.",
+  "doi": "10.1155/2019/8068357",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Feng JK, Jin J, Daly I, Zhou J, Niu Y, Wang X, Cichocki A.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6535844/",
+  "paragraphs": 26
+ },
+ {
+  "pmcid": "PMC6635558",
+  "title": "Simultaneous EEG-fMRI: Evaluating the Effect of the EEG Cap-Cabling Configuration on the Gradient Artifact.",
+  "doi": "10.3389/fnins.2019.00690",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Chowdhury MEH, Khandakar A, Mullinger KJ, Al-Emadi N, Bowtell R.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6635558/",
+  "paragraphs": 41
+ },
+ {
+  "pmcid": "PMC6637378",
+  "title": "Efficacy and Brain Imaging Correlates of an Immersive Motor Imagery BCI-Driven VR System for Upper Limb Motor Rehabilitation: A Clinical Case Report.",
+  "doi": "10.3389/fnhum.2019.00244",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Vourvopoulos A, Jorge C, Abreu R, Figueiredo P, Fernandes JC, Bermúdez I Badia S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6637378/",
+  "paragraphs": 64
+ },
+ {
+  "pmcid": "PMC6651225",
+  "title": "Motor Imagery EEG Classification Using Capsule Networks.",
+  "doi": "10.3390/s19132854",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ha KW, Jeong JW.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6651225/",
+  "paragraphs": 53
+ },
+ {
+  "pmcid": "PMC6714862",
+  "title": "Multi-method Fusion of Cross-Subject Emotion Recognition Based on High-Dimensional EEG Features.",
+  "doi": "10.3389/fncom.2019.00053",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yang F, Zhao X, Jiang W, Gao P, Liu G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6714862/",
+  "paragraphs": 17
+ },
+ {
+  "pmcid": "PMC6889828",
+  "title": "Optimization of Real-Time EEG Artifact Removal and Emotion Estimation for Human-Robot Interaction Applications.",
+  "doi": "10.3389/fncom.2019.00080",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Val-Calvo M, Álvarez-Sánchez JR, Ferrández-Vicente JM, Fernández E.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6889828/",
+  "paragraphs": 67
+ },
+ {
+  "pmcid": "PMC6901997",
+  "title": "A Parallel Multiscale Filter Bank Convolutional Neural Networks for Motor Imagery EEG Classification.",
+  "doi": "10.3389/fnins.2019.01275",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wu H, Niu Y, Li F, Li Y, Fu B, Shi G, Dong M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6901997/",
+  "paragraphs": 48
+ },
+ {
+  "pmcid": "PMC6943412",
+  "title": "EEG Artifact Removal in TMS Studies of Cortical Speech Areas.",
+  "doi": "10.1007/s10548-019-00724-w",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Salo KS, Mutanen TP, Vaalto SMI, Ilmoniemi RJ.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6943412/",
+  "paragraphs": 19
+ },
+ {
+  "pmcid": "PMC6955116",
+  "title": "Removal of EMG Artifacts from Multichannel EEG Signals Using Combined Singular Spectrum Analysis and Canonical Correlation Analysis.",
+  "doi": "10.1155/2019/4159676",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Liu Q, Liu A, Zhang X, Chen X, Qian R, Chen X.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6955116/",
+  "paragraphs": 37
+ },
+ {
+  "pmcid": "PMC6955994",
+  "title": "Peak Detection with Online Electroencephalography (EEG) Artifact Removal for Brain-Computer Interface (BCI) Purposes.",
+  "doi": "10.3390/brainsci9120347",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Benda M, Volosyak I.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6955994/",
+  "paragraphs": 77
+ },
+ {
+  "pmcid": "PMC6972902",
+  "title": "Dataset of human medial temporal lobe neurons, scalp and intracranial EEG during a verbal working memory task.",
+  "doi": "10.1038/s41597-020-0364-3",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Boran E, Fedele T, Steiner A, Hilfiker P, Stieglitz L, Grunwald T, Sarnthein J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6972902/",
+  "paragraphs": 12
+ },
+ {
+  "pmcid": "PMC7040168",
+  "title": "A Multi-Target Motor Imagery Training Using Bimodal EEG-fMRI Neurofeedback: A Pilot Study in Chronic Stroke Patients.",
+  "doi": "10.3389/fnhum.2020.00037",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Lioi G, Butet S, Fleury M, Bannier E, Lécuyer A, Bonan I, Barillot C.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7040168/",
+  "paragraphs": 48
+ },
+ {
+  "pmcid": "PMC7077852",
+  "title": "Mu-Beta event-related (de)synchronization and EEG classification of left-right foot dorsiflexion kinaesthetic motor imagery for BCI.",
+  "doi": "10.1371/journal.pone.0230184",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Tariq M, Trivailo PM, Simic M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7077852/",
+  "paragraphs": 44
+ },
+ {
+  "pmcid": "PMC7086459",
+  "title": "Covariate shift estimation based adaptive ensemble learning for handling non-stationarity in motor imagery related EEG-based brain-computer interface.",
+  "doi": "10.1016/j.neucom.2018.04.087",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Raza H, Rathee D, Zhou SM, Cecotti H, Prasad G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7086459/",
+  "paragraphs": 45
+ },
+ {
+  "pmcid": "PMC7181114",
+  "title": "Investigating the Use of Pretrained Convolutional Neural Network on Cross-Subject and Cross-Dataset EEG Emotion Recognition.",
+  "doi": "10.3390/s20072034",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Cimtay Y, Ekmekcioglu E.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7181114/",
+  "paragraphs": 40
+ },
+ {
+  "pmcid": "PMC7188358",
+  "title": "Cross-Dataset Variability Problem in EEG Decoding With Deep Learning.",
+  "doi": "10.3389/fnhum.2020.00103",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Xu L, Xu M, Ke Y, An X, Liu S, Ming D.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7188358/",
+  "paragraphs": 33
+ },
+ {
+  "pmcid": "PMC7199478",
+  "title": "Toward the Understanding of Topographical and Spectral Signatures of Infant Movement Artifacts in Naturalistic EEG.",
+  "doi": "10.3389/fnins.2020.00352",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Georgieva S, Lester S, Noreika V, Yilmaz MN, Wass S, Leong V.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7199478/",
+  "paragraphs": 57
+ },
+ {
+  "pmcid": "PMC7287136",
+  "title": "Simultaneous EEG-fMRI during a neurofeedback task, a brain imaging dataset for multimodal data integration.",
+  "doi": "10.1038/s41597-020-0498-3",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Lioi G, Cury C, Perronnet L, Mano M, Bannier E, Lécuyer A, Barillot C.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7287136/",
+  "paragraphs": 71
+ },
+ {
+  "pmcid": "PMC7297990",
+  "title": "Multicenter intracranial EEG dataset for classification of graphoelements and artifactual signals.",
+  "doi": "10.1038/s41597-020-0532-5",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Nejedly P, Kremen V, Sladky V, Cimbalnik J, Klimes P, Plesinger F, Mivalt F, Travnicek V, Viscor I, Pail M, Halamek J, Brinkmann BH, Brazdil M, Jurak P, Worrell G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7297990/",
+  "paragraphs": 13
+ },
+ {
+  "pmcid": "PMC7305171",
+  "title": "Multi-channel EEG recording during motor imagery of different joints from the same limb.",
+  "doi": "10.1038/s41597-020-0535-2",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ma X, Qiu S, He H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7305171/",
+  "paragraphs": 27
+ },
+ {
+  "pmcid": "PMC7344307",
+  "title": "Temporal Combination Pattern Optimization Based on Feature Selection Method for Motor Imagery BCIs.",
+  "doi": "10.3389/fnhum.2020.00231",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Jiang J, Wang C, Wu J, Qin W, Xu M, Yin E.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7344307/",
+  "paragraphs": 46
+ },
+ {
+  "pmcid": "PMC7403449",
+  "title": "Removal of the Sinusoidal Transorbital Alternating Current Stimulation Artifact From Simultaneous EEG Recordings: Effects of Simple Moving Average Parameters.",
+  "doi": "10.3389/fnins.2020.00735",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Żebrowska M, Dzwiniel P, Waleszczyk WJ.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7403449/",
+  "paragraphs": 57
+ },
+ {
+  "pmcid": "PMC7422491",
+  "title": "An EEG Database and Its Initial Benchmark Emotion Classification Performance.",
+  "doi": "10.1155/2020/8303465",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Seal A, Reddy PPN, Chaithanya P, Meghana A, Jahnavi K, Krejcar O, Hudak R.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7422491/",
+  "paragraphs": 30
+ },
+ {
+  "pmcid": "PMC7438792",
+  "title": "Predicting Motor Imagery Performance From Resting-State EEG Using Dynamic Causal Modeling.",
+  "doi": "10.3389/fnhum.2020.00321",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Lee M, Yoon JG, Lee SW.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7438792/",
+  "paragraphs": 40
+ },
+ {
+  "pmcid": "PMC7474427",
+  "title": "Data Augmentation for Motor Imagery Signal Classification Based on a Hybrid Neural Network.",
+  "doi": "10.3390/s20164485",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhang K, Xu G, Han Z, Ma K, Zheng X, Chen L, Duan N, Zhang S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7474427/",
+  "paragraphs": 51
+ },
+ {
+  "pmcid": "PMC7516530",
+  "title": "Conditional Adversarial Domain Adaptation Neural Network for Motor Imagery EEG Decoding.",
+  "doi": "10.3390/e22010096",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Tang X, Zhang X.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7516530/",
+  "paragraphs": 39
+ },
+ {
+  "pmcid": "PMC7530264",
+  "title": "Bi-Dimensional Approach Based on Transfer Learning for Alcoholism Pre-disposition Classification via EEG Signals.",
+  "doi": "10.3389/fnhum.2020.00365",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhang H, Silva FHS, Ohata EF, Medeiros AG, Rebouças Filho PP.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7530264/",
+  "paragraphs": 73
+ },
+ {
+  "pmcid": "PMC7554529",
+  "title": "Deep Learning Based Inter-subject Continuous Decoding of Motor Imagery for Practical Brain-Computer Interfaces.",
+  "doi": "10.3389/fnins.2020.00918",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Roy S, Chowdhury A, McCreadie K, Prasad G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7554529/",
+  "paragraphs": 39
+ },
+ {
+  "pmcid": "PMC7560919",
+  "title": "The influence of motor tasks and cut-off parameter selection on artifact subspace reconstruction in EEG recordings.",
+  "doi": "10.1007/s11517-020-02252-3",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Anders P, Müller H, Skjæret-Maroni N, Vereijken B, Baumeister J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7560919/",
+  "paragraphs": 56
+ },
+ {
+  "pmcid": "PMC7664219",
+  "title": "Application of Transfer Learning in EEG Decoding Based on Brain-Computer Interfaces: A Review.",
+  "doi": "10.3390/s20216321",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhang K, Xu G, Zheng X, Li H, Zhang S, Yu Y, Liang R.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7664219/",
+  "paragraphs": 54
+ },
+ {
+  "pmcid": "PMC7727848",
+  "title": "Interpretable Cross-Subject EEG-Based Emotion Recognition Using Channel-Wise Features.",
+  "doi": "10.3390/s20236719",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Jin L, Kim EY.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7727848/",
+  "paragraphs": 49
+ },
+ {
+  "pmcid": "PMC7732541",
+  "title": "Refinement of High-Gamma EEG Features From TBI Patients With Hemicraniectomy Using an ICA Informed by Simulated Myoelectric Artifacts.",
+  "doi": "10.3389/fnins.2020.599010",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Li Y, Wang PT, Vaidya MP, Flint RD, Liu CY, Slutzky MW, Do AH.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7732541/",
+  "paragraphs": 29
+ },
+ {
+  "pmcid": "PMC7755477",
+  "title": "Task Transfer Learning for EEG Classification in Motor Imagery-Based BCI System.",
+  "doi": "10.1155/2020/6056383",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zheng X, Li J, Ji H, Duan L, Li M, Pang Z, Zhuang J, Rongrong L, Tianhao G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7755477/",
+  "paragraphs": 40
+ },
+ {
+  "pmcid": "PMC7759669",
+  "title": "Parallel Spatial-Temporal Self-Attention CNN-Based Motor Imagery Classification for BCI.",
+  "doi": "10.3389/fnins.2020.587520",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Liu X, Shen Y, Liu J, Yang J, Xiong P, Lin F.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7759669/",
+  "paragraphs": 47
+ },
+ {
+  "pmcid": "PMC7766128",
+  "title": "Developing a Motor Imagery-Based Real-Time Asynchronous Hybrid BCI Controller for a Lower-Limb Exoskeleton.",
+  "doi": "10.3390/s20247309",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Choi J, Kim KT, Jeong JH, Kim L, Lee SJ, Kim H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7766128/",
+  "paragraphs": 36
+ },
+ {
+  "pmcid": "PMC7766235",
+  "title": "InstanceEasyTL: An Improved Transfer-Learning Method for EEG-Based Cross-Subject Fatigue Detection.",
+  "doi": "10.3390/s20247251",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zeng H, Zhang J, Zakaria W, Babiloni F, Gianluca B, Li X, Kong W.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7766235/",
+  "paragraphs": 39
+ },
+ {
+  "pmcid": "PMC7775555",
+  "title": "Signal-Space Projection Suppresses the tACS Artifact in EEG Recordings.",
+  "doi": "10.3389/fnhum.2020.536070",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Vosskuhl J, Mutanen TP, Neuling T, Ilmoniemi RJ, Herrmann CS.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7775555/",
+  "paragraphs": 63
+ },
+ {
+  "pmcid": "PMC7801642",
+  "title": "A dataset of EEG and EOG from an auditory EOG-based communication system for patients in locked-in state.",
+  "doi": "10.1038/s41597-020-00789-4",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Jaramillo-Gonzalez A, Wu S, Tonin A, Rana A, Ardali MK, Birbaumer N, Chaudhary U.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7801642/",
+  "paragraphs": 41
+ },
+ {
+  "pmcid": "PMC7805943",
+  "title": "High Classification Accuracy of a Motor Imagery Based Brain-Computer Interface for Stroke Rehabilitation Training.",
+  "doi": "10.3389/frobt.2018.00130",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Irimia DC, Ortner R, Poboroniuc MS, Ignat BE, Guger C.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7805943/",
+  "paragraphs": 42
+ },
+ {
+  "pmcid": "PMC7831109",
+  "title": "Real-Time Artifacts Reduction during TMS-EEG Co-Registration: A Comprehensive Review on Technologies and Procedures.",
+  "doi": "10.3390/s21020637",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Varone G, Hussain Z, Sheikh Z, Howard A, Boulila W, Mahmud M, Howard N, Morabito FC, Hussain A.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7831109/",
+  "paragraphs": 43
+ },
+ {
+  "pmcid": "PMC7835728",
+  "title": "Is Brain Dynamics Preserved in the EEG After Automated Artifact Removal? A Validation of the Fingerprint Method and the Automatic Removal of Cardiac Interference Approach Based on Microstate Analysis.",
+  "doi": "10.3389/fnins.2020.577160",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Tamburro G, Croce P, Zappasodi F, Comani S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7835728/",
+  "paragraphs": 55
+ },
+ {
+  "pmcid": "PMC7843194",
+  "title": "An Adaptive EEG Feature Extraction Method Based on Stacked Denoising Autoencoder for Mental Fatigue Connectivity.",
+  "doi": "10.1155/2021/3965385",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yu Z, Li L, Zhang W, Lv H, Liu Y, Khalique U.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7843194/",
+  "paragraphs": 28
+ },
+ {
+  "pmcid": "PMC7854906",
+  "title": "Two-Level Domain Adaptation Neural Network for EEG-Based Emotion Recognition.",
+  "doi": "10.3389/fnhum.2020.605246",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Bao G, Zhuang N, Tong L, Yan B, Shu J, Wang L, Zeng Y, Shen Z.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7854906/",
+  "paragraphs": 46
+ },
+ {
+  "pmcid": "PMC7865011",
+  "title": "The Cuban Human Brain Mapping Project, a young and middle age population-based EEG, MRI, and cognition dataset.",
+  "doi": "10.1038/s41597-021-00829-7",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Valdes-Sosa PA, Galan-Garcia L, Bosch-Bayard J, Bringas-Vega ML, Aubert-Vazquez E, Rodriguez-Gil I, Das S, Madjar C, Virues-Alba T, Mohades Z, MacIntyre LC, Rogers C, Brown S, Valdes-Urrutia L, Evans AC, Valdes-Sosa MJ.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7865011/",
+  "paragraphs": 53
+ },
+ {
+  "pmcid": "PMC7873899",
+  "title": "Electromyogram (EMG) Removal by Adding Sources of EMG (ERASE)-A Novel ICA-Based Algorithm for Removing Myoelectric Artifacts From EEG.",
+  "doi": "10.3389/fnins.2020.597941",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Li Y, Wang PT, Vaidya MP, Flint RD, Liu CY, Slutzky MW, Do AH.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7873899/",
+  "paragraphs": 53
+ },
+ {
+  "pmcid": "PMC7888301",
+  "title": "Cross-Subject EEG-Based Emotion Recognition Through Neural Networks With Stratified Normalization.",
+  "doi": "10.3389/fnins.2021.626277",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Fdez J, Guttenberg N, Witkowski O, Pasquali A.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7888301/",
+  "paragraphs": 68
+ },
+ {
+  "pmcid": "PMC7906969",
+  "title": "Quantifying Signal Quality From Unimodal and Multimodal Sources: Application to EEG With Ocular and Motion Artifacts.",
+  "doi": "10.3389/fnins.2021.566004",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Nahmias DO, Kontson KL.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7906969/",
+  "paragraphs": 68
+ },
+ {
+  "pmcid": "PMC7915824",
+  "title": "A Densely Connected Multi-Branch 3D Convolutional Neural Network for Motor Imagery EEG Decoding.",
+  "doi": "10.3390/brainsci11020197",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Liu T, Yang D.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7915824/",
+  "paragraphs": 76
+ },
+ {
+  "pmcid": "PMC7990774",
+  "title": "Data Augmentation: Using Channel-Level Recombination to Improve Classification Performance for Motor Imagery EEG.",
+  "doi": "10.3389/fnhum.2021.645952",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Pei Y, Luo Z, Yan Y, Yan H, Jiang J, Li W, Xie L, Yin E.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7990774/",
+  "paragraphs": 38
+ },
+ {
+  "pmcid": "PMC7991907",
+  "title": "Artifact Reduction in Simultaneous EEG-fMRI: A Systematic Review of Methods and Contemporary Usage.",
+  "doi": "10.3389/fneur.2021.622719",
+  "license": "http://creativecommons.org/licenses/by/4.0/",
+  "authors": "Bullock M, Jackson GD, Abbott DF.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7991907/",
+  "paragraphs": 77
+ },
+ {
+  "pmcid": "PMC8003721",
+  "title": "A Comprehensive Review on Critical Issues and Possible Solutions of Motor Imagery Based Electroencephalography Brain-Computer Interface.",
+  "doi": "10.3390/s21062173",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Singh A, Hussain AA, Lal S, Guesgen HW.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8003721/",
+  "paragraphs": 67
+ },
+ {
+  "pmcid": "PMC8019310",
+  "title": "The classification of EEG-based winking signals: a transfer learning and random forest pipeline.",
+  "doi": "10.7717/peerj.11182",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Mahendra Kumar JL, Rashid M, Muazu Musa R, Mohd Razman MA, Sulaiman N, Jailani R, P P Abdul Majeed A.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8019310/",
+  "paragraphs": 25
+ },
+ {
+  "pmcid": "PMC8036954",
+  "title": "An EEG-Based Transfer Learning Method for Cross-Subject Fatigue Mental State Prediction.",
+  "doi": "10.3390/s21072369",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zeng H, Li X, Borghini G, Zhao Y, Aricò P, Di Flumeri G, Sciaraffa N, Zakaria W, Kong W, Babiloni F.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8036954/",
+  "paragraphs": 48
+ },
+ {
+  "pmcid": "PMC8155082",
+  "title": "Eye-blink artifact removal from single channel EEG with k-means and SSA.",
+  "doi": "10.1038/s41598-021-90437-7",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Maddirala AK, Veluvolu KC.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8155082/",
+  "paragraphs": 44
+ },
+ {
+  "pmcid": "PMC8221183",
+  "title": "Cross-Subject EEG Emotion Recognition With Self-Organized Graph Neural Network.",
+  "doi": "10.3389/fnins.2021.611653",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Li J, Li S, Pan J, Wang F.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221183/",
+  "paragraphs": 46
+ },
+ {
+  "pmcid": "PMC8462357",
+  "title": "Identification of Epileptic EEG Signals Through TSK Transfer Learning Fuzzy System.",
+  "doi": "10.3389/fnins.2021.738268",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zheng Z, Dong X, Yao J, Zhou L, Ding Y, Chen A.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8462357/",
+  "paragraphs": 50
+ },
+ {
+  "pmcid": "PMC8465074",
+  "title": "A Fast Approach to Removing Muscle Artifacts for EEG with Signal Serialization Based Ensemble Empirical Mode Decomposition.",
+  "doi": "10.3390/e23091170",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Dai Y, Duan F, Feng F, Sun Z, Zhang Y, Caiafa CF, Marti-Puig P, Solé-Casals J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8465074/",
+  "paragraphs": 48
+ },
+ {
+  "pmcid": "PMC8473300",
+  "title": "Motor-Imagery EEG-Based BCIs in Wheelchair Movement and Control: A Systematic Literature Review.",
+  "doi": "10.3390/s21186285",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Palumbo A, Gramigna V, Calabrese B, Ielpo N.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8473300/",
+  "paragraphs": 99
+ },
+ {
+  "pmcid": "PMC8492790",
+  "title": "A transfer learning framework based on motor imagery rehabilitation for stroke.",
+  "doi": "10.1038/s41598-021-99114-1",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Xu F, Miao Y, Sun Y, Guo D, Xu J, Wang Y, Li J, Li H, Dong G, Rong F, Leng J, Zhang Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8492790/",
+  "paragraphs": 31
+ },
+ {
+  "pmcid": "PMC8498913",
+  "title": "Wireless Soft Scalp Electronics and Virtual Reality System for Motor Imagery-Based Brain-Machine Interfaces.",
+  "doi": "10.1002/advs.202101129",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Mahmood M, Kwon S, Kim H, Kim YS, Siriaraya P, Choi J, Otkhmezuri B, Kang K, Yu KJ, Jang YC, Ang CS, Yeo WH.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8498913/",
+  "paragraphs": 27
+ },
+ {
+  "pmcid": "PMC8519604",
+  "title": "Label-Based Alignment Multi-Source Domain Adaptation for Cross-Subject EEG Fatigue Mental State Evaluation.",
+  "doi": "10.3389/fnhum.2021.706270",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhao Y, Dai G, Borghini G, Zhang J, Li X, Zhang Z, Aricò P, Di Flumeri G, Babiloni F, Zeng H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8519604/",
+  "paragraphs": 60
+ },
+ {
+  "pmcid": "PMC8521924",
+  "title": "Unsupervised EEG Artifact Detection and Correction.",
+  "doi": "10.3389/fdgth.2020.608920",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Saba-Sadiya S, Chantland E, Alhanai T, Liu T, Ghassemi MM.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8521924/",
+  "paragraphs": 52
+ },
+ {
+  "pmcid": "PMC8523878",
+  "title": "Electroencephalogram (EEG) dataset with porn addiction and healthy teenagers under rest and executive function task.",
+  "doi": "10.1016/j.dib.2021.107467",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kang X, Agastya IMA, Handayani DOD, Kit MH, Rahman AWBA.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8523878/",
+  "paragraphs": 11
+ },
+ {
+  "pmcid": "PMC8551279",
+  "title": "Dataset of concurrent EEG, ECG, and behavior with multiple doses of transcranial electrical stimulation.",
+  "doi": "10.1038/s41597-021-01046-y",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Gebodh N, Esmaeilpour Z, Datta A, Bikson M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8551279/",
+  "paragraphs": 42
+ },
+ {
+  "pmcid": "PMC8659931",
+  "title": "Level-K Classification from EEG Signals Using Transfer Learning.",
+  "doi": "10.3390/s21237908",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Mizrahi D, Zuckerman I, Laufer I.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8659931/",
+  "paragraphs": 36
+ },
+ {
+  "pmcid": "PMC8688841",
+  "title": "MS-MDA: Multisource Marginal Distribution Adaptation for Cross-Subject and Cross-Session EEG Emotion Recognition.",
+  "doi": "10.3389/fnins.2021.778488",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Chen H, Jin M, Li Z, Fan C, Li J, He H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8688841/",
+  "paragraphs": 46
+ },
+ {
+  "pmcid": "PMC8699348",
+  "title": "Resting-State EEG Signal for Major Depressive Disorder Detection: A Systematic Validation on a Large and Diverse Dataset.",
+  "doi": "10.3390/bios11120499",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wu CT, Huang HC, Huang S, Chen IM, Liao SC, Chen CK, Lin C, Lee SH, Chen MH, Tsai CF, Weng CH, Ko LW, Jung TP, Liu YH.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8699348/",
+  "paragraphs": 63
+ },
+ {
+  "pmcid": "PMC8747566",
+  "title": "Artifacts in EEG-Based BCI Therapies: Friend or Foe?",
+  "doi": "10.3390/s22010096",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "McDermott EJ, Raggam P, Kirsch S, Belardinelli P, Ziemann U, Zrenner C.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8747566/",
+  "paragraphs": 40
+ },
+ {
+  "pmcid": "PMC8749216",
+  "title": "SAM 40: Dataset of 40 subject EEG recordings to monitor the induced-stress while performing Stroop color-word test, arithmetic task, and mirror image recognition task.",
+  "doi": "10.1016/j.dib.2021.107772",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ghosh R, Deb N, Sengupta K, Phukan A, Choudhury N, Kashyap S, Phadikar S, Saha R, Das P, Sinha N, Dutta P.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8749216/",
+  "paragraphs": 20
+ },
+ {
+  "pmcid": "PMC8766964",
+  "title": "The NMT Scalp EEG Dataset: An Open-Source Annotated Dataset of Healthy and Pathological EEG Recordings for Predictive Modeling.",
+  "doi": "10.3389/fnins.2021.755817",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Khan HA, Ul Ain R, Kamboh AM, Butt HT, Shafait S, Alamgir W, Stricker D, Shafait F.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8766964/",
+  "paragraphs": 40
+ },
+ {
+  "pmcid": "PMC8773854",
+  "title": "A Multibranch of Convolutional Neural Network Models for Electroencephalogram-Based Motor Imagery Classification.",
+  "doi": "10.3390/bios12010022",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Altuwaijri GA, Muhammad G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8773854/",
+  "paragraphs": 64
+ },
+ {
+  "pmcid": "PMC8786538",
+  "title": "Recognition of Ocular Artifacts in EEG Signal through a Hybrid Optimized Scheme.",
+  "doi": "10.1155/2022/4875399",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Sahoo SK, Mohapatra SK.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8786538/",
+  "paragraphs": 84
+ },
+ {
+  "pmcid": "PMC8800056",
+  "title": "A dataset of EEG recordings from 47 participants collected during a virtual reality working memory task where attention was cued by a social avatar and non-social stick cue.",
+  "doi": "10.1016/j.dib.2022.107827",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Gregory SEA, Wang H, Kessler K.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8800056/",
+  "paragraphs": 23
+ },
+ {
+  "pmcid": "PMC8805457",
+  "title": "Seizure Prediction in EEG Signals Using STFT and Domain Adaptation.",
+  "doi": "10.3389/fnins.2021.825434",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Peng P, Song Y, Yang L, Wei H.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8805457/",
+  "paragraphs": 55
+ },
+ {
+  "pmcid": "PMC8838657",
+  "title": "SSA with CWT and <i>k</i>-Means for Eye-Blink Artifact Removal from Single-Channel EEG Signals.",
+  "doi": "10.3390/s22030931",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Maddirala AK, Veluvolu KC.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8838657/",
+  "paragraphs": 33
+ },
+ {
+  "pmcid": "PMC8844234",
+  "title": "Thinking out loud, an open-access EEG-based BCI dataset for inner speech recognition.",
+  "doi": "10.1038/s41597-022-01147-2",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Nieto N, Peterson V, Rufiner HL, Kamienkowski JE, Spies R.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8844234/",
+  "paragraphs": 55
+ },
+ {
+  "pmcid": "PMC8858064",
+  "title": "Intelligent Method for Real-Time Portable EEG Artifact Annotation in Semiconstrained Environment Based on Computer Vision.",
+  "doi": "10.1155/2022/9590411",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Qian X, Wang M, Wang X, Wang Y, Dai W.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8858064/",
+  "paragraphs": 56
+ },
+ {
+  "pmcid": "PMC8865144",
+  "title": "Variability of EEG electrode positions and their underlying brain regions: visualizing gel artifacts from a simultaneous EEG-fMRI dataset.",
+  "doi": "10.1002/brb3.2476",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Scrivener CL, Reader AT.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8865144/",
+  "paragraphs": 23
+ },
+ {
+  "pmcid": "PMC8914841",
+  "title": "Auto-Denoising for EEG Signals Using Generative Adversarial Network.",
+  "doi": "10.3390/s22051750",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "An Y, Lam HK, Ling SH.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8914841/",
+  "paragraphs": 48
+ },
+ {
+  "pmcid": "PMC8950019",
+  "title": "An Unsupervised Deep-Transfer-Learning-Based Motor Imagery EEG Classification Scheme for Brain-Computer Interface.",
+  "doi": "10.3390/s22062241",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wang X, Yang R, Huang M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8950019/",
+  "paragraphs": 39
+ },
+ {
+  "pmcid": "PMC8960642",
+  "title": "EEG-fMRI: Ballistocardiogram Artifact Reduction by Surrogate Method for Improved Source Localization.",
+  "doi": "10.3389/fnins.2022.842420",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Rusiniak M, Bornfleth H, Cho JH, Wolak T, Ille N, Berg P, Scherg M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8960642/",
+  "paragraphs": 59
+ },
+ {
+  "pmcid": "PMC9021696",
+  "title": "Cross-Modal Transfer Learning From EEG to Functional Near-Infrared Spectroscopy for Classification Task in Brain-Computer Interface System.",
+  "doi": "10.3389/fpsyg.2022.833007",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wang Y, Yang Z, Ji H, Li J, Liu L, Zhuang J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9021696/",
+  "paragraphs": 50
+ },
+ {
+  "pmcid": "PMC9030243",
+  "title": "Automatic Muscle Artifacts Identification and Removal from Single-Channel EEG Using Wavelet Transform with Meta-Heuristically Optimized Non-Local Means Filter.",
+  "doi": "10.3390/s22082948",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Phadikar S, Sinha N, Ghosh R, Ghaderpour E.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9030243/",
+  "paragraphs": 51
+ },
+ {
+  "pmcid": "PMC9032940",
+  "title": "A Multi-Branch Convolutional Neural Network with Squeeze-and-Excitation Attention Blocks for EEG-Based Motor Imagery Signals Classification.",
+  "doi": "10.3390/diagnostics12040995",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Altuwaijri GA, Muhammad G, Altaheri H, Alsulaiman M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9032940/",
+  "paragraphs": 38
+ },
+ {
+  "pmcid": "PMC9102309",
+  "title": "Motion Artifacts Correction from Single-Channel EEG and fNIRS Signals Using Novel Wavelet Packet Decomposition in Combination with Canonical Correlation Analysis.",
+  "doi": "10.3390/s22093169",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Hossain MS, Chowdhury MEH, Reaz MBI, Ali SHM, Bakar AAA, Kiranyaz S, Khandakar A, Alhatou M, Habib R, Hossain MM.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9102309/",
+  "paragraphs": 66
+ },
+ {
+  "pmcid": "PMC9120550",
+  "title": "Zapline-plus: A Zapline extension for automatic and adaptive removal of frequency-specific noise artifacts in M/EEG.",
+  "doi": "10.1002/hbm.25832",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Klug M, Kloosterman NA.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9120550/",
+  "paragraphs": 44
+ },
+ {
+  "pmcid": "PMC9163298",
+  "title": "SRI-EEG: State-Based Recurrent Imputation for EEG Artifact Correction.",
+  "doi": "10.3389/fncom.2022.803384",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Liu Y, Höllerer T, Sra M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9163298/",
+  "paragraphs": 78
+ },
+ {
+  "pmcid": "PMC9228168",
+  "title": "Motor Imagery EEG Classification Based on Transfer Learning and Multi-Scale Convolution Network.",
+  "doi": "10.3390/mi13060927",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Chang Z, Zhang C, Li C.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9228168/",
+  "paragraphs": 21
+ },
+ {
+  "pmcid": "PMC9270361",
+  "title": "EEG Dataset for RSVP and P300 Speller Brain-Computer Interfaces.",
+  "doi": "10.1038/s41597-022-01509-w",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Won K, Kwon M, Ahn M, Jun SC.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9270361/",
+  "paragraphs": 22
+ },
+ {
+  "pmcid": "PMC9307149",
+  "title": "Classification of motor imagery EEG using deep learning increases performance in inefficient BCI users.",
+  "doi": "10.1371/journal.pone.0268880",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Tibrewal N, Leeuwis N, Alimardani M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9307149/",
+  "paragraphs": 51
+ },
+ {
+  "pmcid": "PMC9371038",
+  "title": "Characterizing and Removing Artifacts Using Dual-Layer EEG during Table Tennis.",
+  "doi": "10.3390/s22155867",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Studnicki A, Downey RJ, Ferris DP.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9371038/",
+  "paragraphs": 41
+ },
+ {
+  "pmcid": "PMC9383414",
+  "title": "SPD-CNN: A plain CNN-based model using the symmetric positive definite matrices for cross-subject EEG classification with meta-transfer-learning.",
+  "doi": "10.3389/fnbot.2022.958052",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Chen L, Yu Z, Yang J.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9383414/",
+  "paragraphs": 57
+ },
+ {
+  "pmcid": "PMC9392781",
+  "title": "EPIC: Annotated epileptic EEG independent components for artifact reduction.",
+  "doi": "10.1038/s41597-022-01524-x",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Lopes F, Leal A, Medeiros J, Pinto MF, Dourado A, Dümpelmann M, Teixeira C.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9392781/",
+  "paragraphs": 21
+ },
+ {
+  "pmcid": "PMC9420068",
+  "title": "On the Deep Learning Models for EEG-Based Brain-Computer Interface Using Motor Imagery.",
+  "doi": "10.1109/tnsre.2022.3198041",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zhu H, Forenzo D, He B.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9420068/",
+  "paragraphs": 34
+ },
+ {
+  "pmcid": "PMC9436944",
+  "title": "A large EEG dataset for studying cross-session variability in motor imagery brain-computer interface.",
+  "doi": "10.1038/s41597-022-01647-1",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Ma J, Yang B, Qiu W, Li Y, Gao S, Xia X.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9436944/",
+  "paragraphs": 28
+ },
+ {
+  "pmcid": "PMC9449652",
+  "title": "EEG artifact removal using sub-space decomposition, nonlinear dynamics, stationary wavelet transform and machine learning algorithms.",
+  "doi": "10.3389/fphys.2022.910368",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zangeneh Soroush M, Tahvilian P, Nasirpour MH, Maghooli K, Sadeghniiat-Haghighi K, Vahid Harandi S, Abdollahi Z, Ghazizadeh A, Jafarnia Dabanloo N.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9449652/",
+  "paragraphs": 62
+ },
+ {
+  "pmcid": "PMC9460664",
+  "title": "Remove Artifacts from a Single-Channel EEG Based on VMD and SOBI.",
+  "doi": "10.3390/s22176698",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Liu C, Zhang C.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9460664/",
+  "paragraphs": 46
+ },
+ {
+  "pmcid": "PMC9470564",
+  "title": "A test-retest resting, and cognitive state EEG dataset during multiple subject-driven states.",
+  "doi": "10.1038/s41597-022-01607-9",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wang Y, Duan W, Dong D, Ding L, Lei X.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9470564/",
+  "paragraphs": 39
+ },
+ {
+  "pmcid": "PMC9497745",
+  "title": "Cross-Subject Emotion Recognition Using Fused Entropy Features of EEG.",
+  "doi": "10.3390/e24091281",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Zuo X, Zhang C, Hämäläinen T, Gao H, Fu Y, Cong F.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9497745/",
+  "paragraphs": 33
+ },
+ {
+  "pmcid": "PMC9648831",
+  "title": "Emotion recognition while applying cosmetic cream using deep learning from EEG data; cross-subject analysis.",
+  "doi": "10.1371/journal.pone.0274203",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kim J, Hwang DU, Son EJ, Oh SH, Kim W, Kim Y, Kwon G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9648831/",
+  "paragraphs": 48
+ },
+ {
+  "pmcid": "PMC9673349",
+  "title": "Detection of K-complexes in EEG waveform images using faster R-CNN and deep transfer learning.",
+  "doi": "10.1186/s12911-022-02042-x",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Khasawneh N, Fraiwan M, Fraiwan L.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9673349/",
+  "paragraphs": 33
+ },
+ {
+  "pmcid": "PMC9693852",
+  "title": "A Deep Transfer Learning Framework for Sleep Stage Classification with Single-Channel EEG Signals.",
+  "doi": "10.3390/s22228826",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "ElMoaqet H, Eid M, Ryalat M, Penzel T.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9693852/",
+  "paragraphs": 61
+ },
+ {
+  "pmcid": "PMC9732370",
+  "title": "A time-frequency denoising method for single-channel event-related EEG.",
+  "doi": "10.3389/fnins.2022.991136",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yan W, Wu Y.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9732370/",
+  "paragraphs": 59
+ },
+ {
+  "pmcid": "PMC9757568",
+  "title": "Application of machine learning and complex network measures to an EEG dataset from ayahuasca experiments.",
+  "doi": "10.1371/journal.pone.0277257",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Alves CL, Cury RG, Roster K, Pineda AM, Rodrigues FA, Thielemann C, Ciba M.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9757568/",
+  "paragraphs": 53
+ },
+ {
+  "pmcid": "PMC9764861",
+  "title": "Predicting age from resting-state scalp EEG signals with deep convolutional neural networks on TD-brain dataset.",
+  "doi": "10.3389/fnagi.2022.1019869",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Khayretdinova M, Shovkun A, Degtyarev V, Kiryasov A, Pshonkovskaya P, Zakharov I.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9764861/",
+  "paragraphs": 58
+ },
+ {
+  "pmcid": "PMC9775005",
+  "title": "Few-Electrode EEG from the Wearable Devices Using Domain Adaptation for Depression Detection.",
+  "doi": "10.3390/bios12121087",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Wu W, Ma L, Lian B, Cai W, Zhao X.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9775005/",
+  "paragraphs": 22
+ },
+ {
+  "pmcid": "PMC9852920",
+  "title": "Outdoor walking: Mobile EEG dataset from walking during oddball task and walking synchronization task.",
+  "doi": "10.1016/j.dib.2022.108847",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Scanlon JEM, Jacobsen NSJ, Maack MC, Debener S.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9852920/",
+  "paragraphs": 13
+ },
+ {
+  "pmcid": "PMC9868963",
+  "title": "Ear-EEG sensitivity modeling for neural sources and ocular artifacts.",
+  "doi": "10.3389/fnins.2022.997377",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yarici MC, Thornton M, Mandic DP.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9868963/",
+  "paragraphs": 54
+ },
+ {
+  "pmcid": "PMC9869134",
+  "title": "Early-stage fusion of EEG and fNIRS improves classification of motor imagery.",
+  "doi": "10.3389/fnins.2022.1062889",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Li Y, Zhang X, Ming D.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9869134/",
+  "paragraphs": 41
+ },
+ {
+  "pmcid": "PMC9878684",
+  "title": "The ZuCo benchmark on cross-subject reading task classification with EEG and eye-tracking data.",
+  "doi": "10.3389/fpsyg.2022.1028824",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Hollenstein N, Tröndle M, Plomecka M, Kiegeland S, Özyurt Y, Jäger LA, Langer N.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9878684/",
+  "paragraphs": 65
+ },
+ {
+  "pmcid": "PMC9895838",
+  "title": "Dataset size considerations for robust acoustic and phonetic speech encoding models in EEG.",
+  "doi": "10.3389/fnhum.2022.1001171",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Desai M, Field AM, Hamilton LS.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9895838/",
+  "paragraphs": 40
+ },
+ {
+  "pmcid": "PMC9897212",
+  "title": "Quantitative artifact reduction and pharmacologic paralysis improve detection of EEG epileptiform activity in critically ill patients.",
+  "doi": "10.1016/j.clinph.2022.11.007",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Kulick-Soper CV, Shinohara RT, Ellis CA, Ganguly TM, Raghupathi R, Pathmanathan JS, Conrad EC.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9897212/",
+  "paragraphs": 28
+ },
+ {
+  "pmcid": "PMC9918545",
+  "title": "Open multi-session and multi-task EEG cognitive Dataset for passive brain-computer Interface Applications.",
+  "doi": "10.1038/s41597-022-01898-y",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Hinss MF, Jahanpour ES, Somon B, Pluchon L, Dehais F, Roy RN.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9918545/",
+  "paragraphs": 56
+ },
+ {
+  "pmcid": "PMC9921497",
+  "title": "Circulant Singular Spectrum Analysis and Discrete Wavelet Transform for Automated Removal of EOG Artifacts from EEG Signals.",
+  "doi": "10.3390/s23031235",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Yedukondalu J, Sharma LD.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921497/",
+  "paragraphs": 37
+ },
+ {
+  "pmcid": "PMC9968845",
+  "title": "Discrepancy between inter- and intra-subject variability in EEG-based motor imagery brain-computer interface: Evidence from multiple perspectives.",
+  "doi": "10.3389/fnins.2023.1122661",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "authors": "Huang G, Zhao Z, Zhang S, Hu Z, Fan J, Fu M, Chen J, Xiao Y, Wang J, Dan G.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9968845/",
+  "paragraphs": 48
+ }
+]
